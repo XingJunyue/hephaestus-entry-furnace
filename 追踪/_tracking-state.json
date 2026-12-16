@@ -3,21 +3,23 @@
   "characters": {
     "忒提斯": {
       "abilities_resources": [
-        "海神血脉"
+        "海神血脉",
+        "海底宫殿"
       ],
-      "goal": "救下并养大这个孩子",
+      "goal": "护着这个孩子长大",
       "identity": "海中女神",
       "knowledge": [
-        "孩子从奥林匹斯掉下来且还活着"
+        "孩子九岁就能拼出工匠做不出的轴芯"
       ],
-      "location": "海中",
+      "location": "海底宫殿露台",
       "open_threads": [
-        "日后为子求铠甲"
+        "日后为子求铠甲",
+        "是否放他去利姆诺斯"
       ],
       "relationships": [
-        "赫菲斯托斯的救命恩人"
+        "赫菲斯托斯的养母"
       ],
-      "state": "惊讶于孩子腿上的金光支架"
+      "state": "听他提出去人间，沉默良久"
     },
     "赫拉": {
       "abilities_resources": [
@@ -42,25 +44,26 @@
         "万物词条熔炉",
         "词条：不灭神躯·残",
         "词条：大地亲和·残",
-        "双腿词条支架",
+        "海族工坊材料渠道",
         "前世锻造经验"
       ],
-      "goal": "活下去，结清前世三笔账",
-      "identity": "锻造神，赫拉独生子，新生儿",
+      "goal": "去利姆诺斯建人间工坊，结清前世三笔账",
+      "identity": "锻造神，九岁，海底宫殿小殿下",
       "knowledge": [
-        "前世全部亲历账目",
-        "熔炉是这一世才有的变数"
+        "词条拼接有相性脾气，要试配比",
+        "海底材料人手炉子都不够"
       ],
-      "location": "海中，忒提斯怀里",
+      "location": "海底宫殿露台",
       "open_threads": [
         "熔炉来历不明",
-        "忒提斯恩情待还"
+        "忒提斯恩情待还",
+        "迁往利姆诺斯"
       ],
       "relationships": [
-        "赫拉之子（已被抛弃）",
-        "被忒提斯所救"
+        "被忒提斯养大",
+        "海族工匠改口叫小师傅"
       ],
-      "state": "重生觉醒熔炉，断腿已接回，虚弱"
+      "state": "瘸腿，支架金纹，眉毛燎掉半边"
     }
   },
   "context": {
@@ -77,11 +80,11 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第2章：快进海底九年，第一件造物当场验货打脸海族工匠，章末提出去利姆诺斯"
+      "第3章：迁利姆诺斯立工坊，立按手艺分账不按出身定价规矩，章末海面船影"
     ],
     "position": {
-      "scene": "海中，忒提斯怀里",
-      "story_time": "出生当日，坠海之后",
+      "scene": "海底宫殿露台",
+      "story_time": "海底九年后，夜里",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
@@ -89,6 +92,10 @@
       {
         "chapter": 1,
         "summary": "赫拉当众抛弃新生儿，赫菲斯托斯坠落中重生记忆与万物词条熔炉同时觉醒，拆断腿神血拼支架保命坠海，被忒提斯接住"
+      },
+      {
+        "chapter": 2,
+        "summary": "快进海底九年，赫菲斯托斯拆海兽骨轴芯与海怪残骸拼出新轴芯，当众验货合拢宫门，赢得海族工坊材料渠道，提出去利姆诺斯"
       }
     ]
   },
@@ -113,9 +120,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 1,
+  "last_committed_chapter": 2,
   "schema_version": 4,
-  "state_revision": 2,
+  "state_revision": 3,
   "timeline": {
     "E001": {
       "characters": [
@@ -131,6 +138,20 @@
       "reveal_status": "已揭示",
       "story_time": "出生当日",
       "updated_chapter": 1
+    },
+    "E002": {
+      "characters": [
+        "赫菲斯托斯",
+        "忒提斯"
+      ],
+      "first_recorded_chapter": 2,
+      "id": "E002",
+      "objective_fact": "赫菲斯托斯拼出词条轴芯合拢宫门，决定迁往利姆诺斯岛",
+      "reader_knowledge": "读者知道词条拼接要试相性配比，他缺材料人手炉子",
+      "reveal_chapter": 2,
+      "reveal_status": "已揭示",
+      "story_time": "海底九年后",
+      "updated_chapter": 2
     }
   },
   "wordcount_records": {
@@ -141,6 +162,18 @@
         "min": 2000
       },
       "body_sha256": "c44fad867e5e3f738553ec02e6ffb785a9d00c51d8aa0dbc43ec27732fa83e6e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "2": {
+      "actual": 2013,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "0c60ca7086fb999ddfb8377240fcaceb39c0d7f1b0eb2f7aa6753bd2d52a9408",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
