@@ -1,0 +1,10 @@
+{"story_time":"登岛半月后夜里","scene":"利姆诺斯工坊",
+"delta":{"result":"城邦税吏登岛重税征调并要没收青铜蟹，赫菲斯托斯摊账本按账交税、以匠户规矩顶回征调、岛民联名作保逼退税吏",
+"character_changes":[{"name":"赫菲斯托斯","change":"工坊自治第一次守住，定下让城邦船队离不开工坊钉子的策略"}],
+"foreshadow_changes":[],
+"timeline_events":[{"action":"upsert","id":"E008","story_time":"登岛半月后","objective_fact":"税吏按账收税，征调与没收被顶回，回去禀报议会","reader_knowledge":"读者知道议会不会善罢甘休","reveal_status":"已揭示","reveal_chapter":8,"characters":["赫菲斯托斯"]}],
+"constraints":[],"next_chapter_commitments":["第9章：海盗夜袭抢工坊图纸，傀儡守夜擒头子，审出有人出钱买图纸"],
+"retired_context_items":[],"retired_characters":[]},
+"snapshots":{"赫菲斯托斯":{"identity":"锻造神，九岁，利姆诺斯工坊主","location":"利姆诺斯工坊","goal":"让工坊值钱到议会只想合作","state":"逼退税吏，夜里记账",
+"abilities_resources":["万物词条熔炉","青铜蟹","工坊账本与岛民人心","沉船青铜料"],
+"relationships":["岛民联名作保","学徒忠诚"],"knowledge":["议会不会善罢甘休"],"open_threads":["熔炉来历不明","议会后续","残念压制之锁"]}}}

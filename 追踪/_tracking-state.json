@@ -42,26 +42,27 @@
     "赫菲斯托斯": {
       "abilities_resources": [
         "万物词条熔炉",
-        "天赋词条：深海之怒（未拼）",
-        "蒸汽动力草图",
-        "工坊与学徒"
+        "青铜蟹",
+        "排满的订单",
+        "岛民人心"
       ],
-      "goal": "重拼动力核心造青铜蟹",
+      "goal": "迎接山上来客，守住工坊筹码",
       "identity": "锻造神，九岁，利姆诺斯工坊主",
       "knowledge": [
-        "蒸汽可驱动造物",
-        "草图被陌生记忆补线"
+        "山上有人细问工坊",
+        "因果偏离前世"
       ],
-      "location": "利姆诺斯工坊里间",
+      "location": "利姆诺斯码头",
       "open_threads": [
+        "神使来意",
         "熔炉来历不明",
-        "青铜蟹核心待重拼"
+        "幕后买家"
       ],
       "relationships": [
-        "独眼少年受伤获赔",
-        "大汉副手"
+        "议会改谈合作",
+        "学徒忠诚"
       ],
-      "state": "炸炉后无伤，深夜描草图"
+      "state": "站直迎客，青铜蟹待命"
     }
   },
   "context": {
@@ -78,26 +79,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第7章：青铜蟹拼成下海打捞沉船材料并驱赶海兽，残念躁动被压制"
+      "第11章：神使登岛试探，工坊当面应对，海底与岛上两头跑"
     ],
     "position": {
-      "scene": "利姆诺斯工坊里间",
-      "story_time": "登岛数日后深夜",
+      "scene": "利姆诺斯码头",
+      "story_time": "登岛近一月黄昏",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 4,
-        "summary": "商队管事压价订货并以劣料抵款，赫菲斯托斯拆劣料精纯词条交货验货过关，当场分账兑现，管事挖学徒失败并警告税吏要来"
+        "chapter": 8,
+        "summary": "城邦税吏登岛重税征调并要没收青铜蟹，赫菲斯托斯摊账本按账交税、以匠户规矩顶回征调、岛民联名作保逼退税吏"
       },
       {
-        "chapter": 5,
-        "summary": "海族夜送深海巨兽残骸，赫菲斯托斯第一次拆出带名字的天赋词条深海之怒，磨残念一个时辰，熔炉闪过陌生锻造记忆，决定造青铜蟹"
+        "chapter": 9,
+        "summary": "海盗夜袭抢图纸绑工坊主，青铜蟹守夜擒头子，审出有人出钱买图纸，接头者是衣着极好的仆从，因果已偏离前世"
       },
       {
-        "chapter": 6,
-        "summary": "试拼火水相克词条做青铜蟹核心炸炉伤学徒，赫菲斯托斯救治赔账立工伤规矩，从炸炉摸到蒸汽动力门道画草图，草图多出陌生线条"
+        "chapter": 10,
+        "summary": "审问海盗追查买家无果，赫菲斯托斯决定不躲放风抬价，订单排满议会改谈合作，章末神光落外海神使将至"
       }
     ]
   },
@@ -131,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 6,
+  "last_committed_chapter": 10,
   "schema_version": 4,
-  "state_revision": 7,
+  "state_revision": 11,
   "timeline": {
     "E001": {
       "characters": [
@@ -215,6 +216,58 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛数日后",
       "updated_chapter": 6
+    },
+    "E007": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 7,
+      "id": "E007",
+      "objective_fact": "青铜蟹下海打捞并驱赶海兽救渔民",
+      "reader_knowledge": "读者知道残念躁动是傀儡隐患",
+      "reveal_chapter": 7,
+      "reveal_status": "已揭示",
+      "story_time": "登岛十余日后",
+      "updated_chapter": 7
+    },
+    "E008": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 8,
+      "id": "E008",
+      "objective_fact": "税吏按账收税，征调与没收被顶回，回去禀报议会",
+      "reader_knowledge": "读者知道议会不会善罢甘休",
+      "reveal_chapter": 8,
+      "reveal_status": "已揭示",
+      "story_time": "登岛半月后",
+      "updated_chapter": 8
+    },
+    "E009": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 9,
+      "id": "E009",
+      "objective_fact": "海盗夜袭被傀儡守夜击退，幕后买家通过仆从出钱买图纸",
+      "reader_knowledge": "读者知道山上的人提前投来目光",
+      "reveal_chapter": 9,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛半月后夜里",
+      "updated_chapter": 9
+    },
+    "E010": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 10,
+      "id": "E010",
+      "objective_fact": "工坊放风抬价订单排满，神光落利姆诺斯外海",
+      "reader_knowledge": "读者知道山上来客身份未明",
+      "reveal_chapter": 10,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛近一月",
+      "updated_chapter": 10
     }
   },
   "wordcount_records": {
@@ -285,6 +338,54 @@
         "min": 2000
       },
       "body_sha256": "7680e2b9549a9a6bc37ca6a16b88bdf0b1e12c8477a7e0bc20703a68beb07b41",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "7": {
+      "actual": 2086,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "723fa0d57f76d9bd263261be2f33466da33be38cda825154ede672f634d80238",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "8": {
+      "actual": 2014,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "673905f6f5055004484f00c5fc1b2b1f4ee1227cd6e294fce43c9b521a318b15",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "9": {
+      "actual": 2017,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "825f0be4299bad828d9001c37a771f4aeb591f80a29afccbff45993a33dff4b6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "10": {
+      "actual": 2016,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "1dd5d15f2d82f9a55f1411aa87af716eb0d59c5e8eb136392b3f791daa4a1068",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",

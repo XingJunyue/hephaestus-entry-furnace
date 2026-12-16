@@ -1,0 +1,10 @@
+{"story_time":"登岛十余日后夜里","scene":"利姆诺斯工坊门口",
+"delta":{"result":"青铜蟹拼成下海打捞沉船青铜，驱赶海兽救下渔船，残念躁动被压制，岛民人心归附，税吏将至",
+"character_changes":[{"name":"赫菲斯托斯","change":"第一只傀儡青铜蟹实战成功，材料与人心双收"}],
+"foreshadow_changes":[],
+"timeline_events":[{"action":"upsert","id":"E007","story_time":"登岛十余日后","objective_fact":"青铜蟹下海打捞并驱赶海兽救渔民","reader_knowledge":"读者知道残念躁动是傀儡隐患","reveal_status":"已揭示","reveal_chapter":7,"characters":["赫菲斯托斯"]}],
+"constraints":[],"next_chapter_commitments":["第8章：城邦税吏登岛征税征调，摊账本顶回，岛民联名作保"],
+"retired_context_items":[],"retired_characters":[]},
+"snapshots":{"赫菲斯托斯":{"identity":"锻造神，九岁，利姆诺斯工坊主","location":"利姆诺斯工坊","goal":"守住工坊自治，应对税吏","state":"压残念后虚弱，鼻血刚止",
+"abilities_resources":["万物词条熔炉","青铜蟹傀儡","沉船青铜料","工坊学徒与岛民人心"],
+"relationships":["渔民承诺头筐鱼送工坊","学徒忠诚"],"knowledge":["残念需锁死之法","税吏将至"],"open_threads":["熔炉来历不明","残念压制之锁","税吏登岛"]}}}

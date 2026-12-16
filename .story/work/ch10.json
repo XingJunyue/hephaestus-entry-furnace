@@ -1,0 +1,10 @@
+{"story_time":"登岛近一月黄昏","scene":"利姆诺斯码头",
+"delta":{"result":"审问海盗追查买家无果，赫菲斯托斯决定不躲放风抬价，订单排满议会改谈合作，章末神光落外海神使将至",
+"character_changes":[{"name":"赫菲斯托斯","change":"主动站到明处抬价，迎接奥林匹斯来客"}],
+"foreshadow_changes":[],
+"timeline_events":[{"action":"upsert","id":"E010","story_time":"登岛近一月","objective_fact":"工坊放风抬价订单排满，神光落利姆诺斯外海","reader_knowledge":"读者知道山上来客身份未明","reveal_status":"部分揭示","reveal_chapter":10,"characters":["赫菲斯托斯"]}],
+"constraints":[],"next_chapter_commitments":["第11章：神使登岛试探，工坊当面应对，海底与岛上两头跑"],
+"retired_context_items":[],"retired_characters":[]},
+"snapshots":{"赫菲斯托斯":{"identity":"锻造神，九岁，利姆诺斯工坊主","location":"利姆诺斯码头","goal":"迎接山上来客，守住工坊筹码","state":"站直迎客，青铜蟹待命",
+"abilities_resources":["万物词条熔炉","青铜蟹","排满的订单","岛民人心"],
+"relationships":["议会改谈合作","学徒忠诚"],"knowledge":["山上有人细问工坊","因果偏离前世"],"open_threads":["神使来意","熔炉来历不明","幕后买家"]}}}
