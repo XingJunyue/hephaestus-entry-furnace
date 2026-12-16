@@ -42,28 +42,26 @@
     "赫菲斯托斯": {
       "abilities_resources": [
         "万物词条熔炉",
-        "利姆诺斯铁匠铺",
-        "十四名学徒",
-        "海族工坊材料渠道",
-        "前世锻造经验"
+        "天赋词条：深海之怒（未拼）",
+        "蒸汽动力草图",
+        "工坊与学徒"
       ],
-      "goal": "把工坊做成造物与人心的根基，结清前世三笔账",
+      "goal": "重拼动力核心造青铜蟹",
       "identity": "锻造神，九岁，利姆诺斯工坊主",
       "knowledge": [
-        "岛上穷，人肯为手艺拼命",
-        "夜里有船盯岛"
+        "蒸汽可驱动造物",
+        "草图被陌生记忆补线"
       ],
-      "location": "利姆诺斯工坊",
+      "location": "利姆诺斯工坊里间",
       "open_threads": [
         "熔炉来历不明",
-        "忒提斯恩情待还",
-        "盯岛船只来历"
+        "青铜蟹核心待重拼"
       ],
       "relationships": [
-        "忒提斯养大",
-        "本地铁匠大汉为副手"
+        "独眼少年受伤获赔",
+        "大汉副手"
       ],
-      "state": "瘸腿，眉毛缺半边，夜里算账"
+      "state": "炸炉后无伤，深夜描草图"
     }
   },
   "context": {
@@ -80,26 +78,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第4章：工坊开张第一单，分账兑现，商队管事挖人失败并警告税吏要来"
+      "第7章：青铜蟹拼成下海打捞沉船材料并驱赶海兽，残念躁动被压制"
     ],
     "position": {
-      "scene": "利姆诺斯工坊",
-      "story_time": "登岛当日夜里",
+      "scene": "利姆诺斯工坊里间",
+      "story_time": "登岛数日后深夜",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 1,
-        "summary": "赫拉当众抛弃新生儿，赫菲斯托斯坠落中重生记忆与万物词条熔炉同时觉醒，拆断腿神血拼支架保命坠海，被忒提斯接住"
+        "chapter": 4,
+        "summary": "商队管事压价订货并以劣料抵款，赫菲斯托斯拆劣料精纯词条交货验货过关，当场分账兑现，管事挖学徒失败并警告税吏要来"
       },
       {
-        "chapter": 2,
-        "summary": "快进海底九年，赫菲斯托斯拆海兽骨轴芯与海怪残骸拼出新轴芯，当众验货合拢宫门，赢得海族工坊材料渠道，提出去利姆诺斯"
+        "chapter": 5,
+        "summary": "海族夜送深海巨兽残骸，赫菲斯托斯第一次拆出带名字的天赋词条深海之怒，磨残念一个时辰，熔炉闪过陌生锻造记忆，决定造青铜蟹"
       },
       {
-        "chapter": 3,
-        "summary": "赫菲斯托斯登上利姆诺斯，修锣验货赢下铁匠铺，立按手艺分账不按出身定价规矩，收第一批学徒，夜里海面有船盯岛"
+        "chapter": 6,
+        "summary": "试拼火水相克词条做青铜蟹核心炸炉伤学徒，赫菲斯托斯救治赔账立工伤规矩，从炸炉摸到蒸汽动力门道画草图，草图多出陌生线条"
       }
     ]
   },
@@ -121,12 +119,21 @@
       "status": "已埋",
       "summary": "忒提斯养育之恩，日后她会为儿子阿喀琉斯求铠甲",
       "updated_chapter": 1
+    },
+    "F003": {
+      "id": "F003",
+      "importance": "高",
+      "planned_resolution_chapter": null,
+      "planted_chapter": 5,
+      "status": "已埋",
+      "summary": "天赋与权柄词条带原主残念，拆得越强背得越重",
+      "updated_chapter": 5
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 3,
+  "last_committed_chapter": 6,
   "schema_version": 4,
-  "state_revision": 4,
+  "state_revision": 7,
   "timeline": {
     "E001": {
       "characters": [
@@ -169,6 +176,45 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛当日",
       "updated_chapter": 3
+    },
+    "E004": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 4,
+      "id": "E004",
+      "objective_fact": "工坊第一单交货分账，管事警告城邦税吏迟早登岛",
+      "reader_knowledge": "读者知道他税照交人一个不给的底线",
+      "reveal_chapter": 4,
+      "reveal_status": "已揭示",
+      "story_time": "登岛次日",
+      "updated_chapter": 4
+    },
+    "E005": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 5,
+      "id": "E005",
+      "objective_fact": "拆出天赋词条深海之怒，熔炉闪过陌生锻造记忆",
+      "reader_knowledge": "读者知道天赋词条活且带残念，熔炉来历更可疑",
+      "reveal_chapter": 5,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛数日后",
+      "updated_chapter": 5
+    },
+    "E006": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 6,
+      "id": "E006",
+      "objective_fact": "火水相克炸炉，蒸汽动力草图画成，草图出现陌生线条",
+      "reader_knowledge": "读者知道蒸汽线开启，熔炉记忆在干预",
+      "reveal_chapter": 6,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛数日后",
+      "updated_chapter": 6
     }
   },
   "wordcount_records": {
@@ -203,6 +249,42 @@
         "min": 2000
       },
       "body_sha256": "491944849f946d1c16c534cb981f3457ac5be8d5ddbfc5a7dada8d2970e8913b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "4": {
+      "actual": 2035,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "eb15986e8c0083a8c16cab1deed59789b8b86250947d2a0dda8302bab35aab67",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "5": {
+      "actual": 2017,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "0d59d56dfd52dca73d0729178f951bbb784808574a99667beda72b2e0ad9fb07",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "6": {
+      "actual": 2146,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "7680e2b9549a9a6bc37ca6a16b88bdf0b1e12c8477a7e0bc20703a68beb07b41",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",

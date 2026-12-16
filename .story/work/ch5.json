@@ -1,0 +1,10 @@
+{"story_time":"登岛数日后清晨","scene":"利姆诺斯工坊",
+"delta":{"result":"海族夜送深海巨兽残骸，赫菲斯托斯第一次拆出带名字的天赋词条深海之怒，磨残念一个时辰，熔炉闪过陌生锻造记忆，决定造青铜蟹",
+"character_changes":[{"name":"赫菲斯托斯","change":"拆出天赋词条深海之怒，意识到残念代价与熔炉藏有他人记忆"}],
+"foreshadow_changes":[{"action":"upsert","id":"F003","summary":"天赋与权柄词条带原主残念，拆得越强背得越重","planted_chapter":5,"planned_resolution_chapter":null,"status":"已埋","importance":"高"}],
+"timeline_events":[{"action":"upsert","id":"E005","story_time":"登岛数日后","objective_fact":"拆出天赋词条深海之怒，熔炉闪过陌生锻造记忆","reader_knowledge":"读者知道天赋词条活且带残念，熔炉来历更可疑","reveal_status":"部分揭示","reveal_chapter":5,"characters":["赫菲斯托斯"]}],
+"constraints":[],"next_chapter_commitments":["第6章：试拼火水相克词条炸炉伤学徒，救治赔账，摸到蒸汽动力门道画草图"],
+"retired_context_items":[],"retired_characters":[]},
+"snapshots":{"赫菲斯托斯":{"identity":"锻造神，九岁，利姆诺斯工坊主","location":"利姆诺斯工坊","goal":"造青铜蟹守夜打捞，把工坊做成根基","state":"磨残念后虚弱，鼻血刚止",
+"abilities_resources":["万物词条熔炉","天赋词条：深海之怒（未拼）","材料词条若干","利姆诺斯工坊与学徒"],
+"relationships":["忒提斯送残骸","学徒守门一夜"],"knowledge":["天赋词条带残念需压制","熔炉藏有他人锻造记忆"],"open_threads":["熔炉来历不明","残念压制之锁待研","青铜蟹待造"]}}}

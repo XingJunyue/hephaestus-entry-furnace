@@ -1,0 +1,10 @@
+{"story_time":"登岛次日夜里","scene":"利姆诺斯工坊",
+"delta":{"result":"商队管事压价订货并以劣料抵款，赫菲斯托斯拆劣料精纯词条交货验货过关，当场分账兑现，管事挖学徒失败并警告税吏要来",
+"character_changes":[{"name":"赫菲斯托斯","change":"工坊第一单盈利，分账规矩兑现，学徒人心立住"}],
+"foreshadow_changes":[],
+"timeline_events":[{"action":"upsert","id":"E004","story_time":"登岛次日","objective_fact":"工坊第一单交货分账，管事警告城邦税吏迟早登岛","reader_knowledge":"读者知道他税照交人一个不给的底线","reveal_status":"已揭示","reveal_chapter":4,"characters":["赫菲斯托斯"]}],
+"constraints":[],"next_chapter_commitments":["第5章：海族夜送海怪残骸，第一次拆怪物天赋词条，残念冲击，陌生锻造记忆闪过"],
+"retired_context_items":[],"retired_characters":[]},
+"snapshots":{"赫菲斯托斯":{"identity":"锻造神，九岁，利姆诺斯工坊主","location":"利姆诺斯工坊","goal":"把工坊做成根基，结清前世三笔账","state":"第一单盈利，学徒人心立住",
+"abilities_resources":["万物词条熔炉","利姆诺斯铁匠铺","十余名学徒","商队货路","海族材料渠道"],
+"relationships":["忒提斯养大","大汉为副手","独眼少年等学徒忠诚"],"knowledge":["城邦税吏迟早登岛","劣料可拆精纯词条"],"open_threads":["熔炉来历不明","税吏登岛","盯岛船只已靠岸是商队"]}}}
