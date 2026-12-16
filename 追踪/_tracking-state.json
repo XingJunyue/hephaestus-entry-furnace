@@ -115,7 +115,7 @@
   "imported_through_chapter": 0,
   "last_committed_chapter": 1,
   "schema_version": 4,
-  "state_revision": 1,
+  "state_revision": 2,
   "timeline": {
     "E001": {
       "characters": [
@@ -135,12 +135,12 @@
   },
   "wordcount_records": {
     "1": {
-      "actual": 2087,
+      "actual": 2085,
       "author_range": {
         "max": 2500,
         "min": 2000
       },
-      "body_sha256": "9a400834651992608b2a9f4fc34da27b9414dca6ee994f40160ba997a0c2c427",
+      "body_sha256": "c44fad867e5e3f738553ec02e6ffb785a9d00c51d8aa0dbc43ec27732fa83e6e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
