@@ -42,28 +42,28 @@
     "赫菲斯托斯": {
       "abilities_resources": [
         "万物词条熔炉",
-        "词条：不灭神躯·残",
-        "词条：大地亲和·残",
+        "利姆诺斯铁匠铺",
+        "十四名学徒",
         "海族工坊材料渠道",
         "前世锻造经验"
       ],
-      "goal": "去利姆诺斯建人间工坊，结清前世三笔账",
-      "identity": "锻造神，九岁，海底宫殿小殿下",
+      "goal": "把工坊做成造物与人心的根基，结清前世三笔账",
+      "identity": "锻造神，九岁，利姆诺斯工坊主",
       "knowledge": [
-        "词条拼接有相性脾气，要试配比",
-        "海底材料人手炉子都不够"
+        "岛上穷，人肯为手艺拼命",
+        "夜里有船盯岛"
       ],
-      "location": "海底宫殿露台",
+      "location": "利姆诺斯工坊",
       "open_threads": [
         "熔炉来历不明",
         "忒提斯恩情待还",
-        "迁往利姆诺斯"
+        "盯岛船只来历"
       ],
       "relationships": [
-        "被忒提斯养大",
-        "海族工匠改口叫小师傅"
+        "忒提斯养大",
+        "本地铁匠大汉为副手"
       ],
-      "state": "瘸腿，支架金纹，眉毛燎掉半边"
+      "state": "瘸腿，眉毛缺半边，夜里算账"
     }
   },
   "context": {
@@ -80,11 +80,11 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第3章：迁利姆诺斯立工坊，立按手艺分账不按出身定价规矩，章末海面船影"
+      "第4章：工坊开张第一单，分账兑现，商队管事挖人失败并警告税吏要来"
     ],
     "position": {
-      "scene": "海底宫殿露台",
-      "story_time": "海底九年后，夜里",
+      "scene": "利姆诺斯工坊",
+      "story_time": "登岛当日夜里",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
@@ -96,6 +96,10 @@
       {
         "chapter": 2,
         "summary": "快进海底九年，赫菲斯托斯拆海兽骨轴芯与海怪残骸拼出新轴芯，当众验货合拢宫门，赢得海族工坊材料渠道，提出去利姆诺斯"
+      },
+      {
+        "chapter": 3,
+        "summary": "赫菲斯托斯登上利姆诺斯，修锣验货赢下铁匠铺，立按手艺分账不按出身定价规矩，收第一批学徒，夜里海面有船盯岛"
       }
     ]
   },
@@ -120,9 +124,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 2,
+  "last_committed_chapter": 3,
   "schema_version": 4,
-  "state_revision": 3,
+  "state_revision": 4,
   "timeline": {
     "E001": {
       "characters": [
@@ -152,6 +156,19 @@
       "reveal_status": "已揭示",
       "story_time": "海底九年后",
       "updated_chapter": 2
+    },
+    "E003": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 3,
+      "id": "E003",
+      "objective_fact": "赫菲斯托斯赢下岛上铁匠铺并立工坊规矩，夜里不明船只停在礁石外侧",
+      "reader_knowledge": "读者知道规矩是主题落地，船只来历未明",
+      "reveal_chapter": 3,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛当日",
+      "updated_chapter": 3
     }
   },
   "wordcount_records": {
@@ -174,6 +191,18 @@
         "min": 2000
       },
       "body_sha256": "0c60ca7086fb999ddfb8377240fcaceb39c0d7f1b0eb2f7aa6753bd2d52a9408",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "3": {
+      "actual": 2165,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "491944849f946d1c16c534cb981f3457ac5be8d5ddbfc5a7dada8d2970e8913b",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
