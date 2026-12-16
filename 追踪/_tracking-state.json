@@ -1,0 +1,150 @@
+{
+  "book_title": "被扔下奥林匹斯后我造神",
+  "characters": {
+    "忒提斯": {
+      "abilities_resources": [
+        "海神血脉"
+      ],
+      "goal": "救下并养大这个孩子",
+      "identity": "海中女神",
+      "knowledge": [
+        "孩子从奥林匹斯掉下来且还活着"
+      ],
+      "location": "海中",
+      "open_threads": [
+        "日后为子求铠甲"
+      ],
+      "relationships": [
+        "赫菲斯托斯的救命恩人"
+      ],
+      "state": "惊讶于孩子腿上的金光支架"
+    },
+    "赫拉": {
+      "abilities_resources": [
+        "天后权柄"
+      ],
+      "goal": "维护体面与完美继承人",
+      "identity": "天后，宙斯之妻",
+      "knowledge": [
+        "以为弃子已死"
+      ],
+      "location": "奥林匹斯山巅",
+      "open_threads": [
+        "金椅局的账在后面"
+      ],
+      "relationships": [
+        "赫菲斯托斯之母"
+      ],
+      "state": "已当众抛弃亲生儿子"
+    },
+    "赫菲斯托斯": {
+      "abilities_resources": [
+        "万物词条熔炉",
+        "词条：不灭神躯·残",
+        "词条：大地亲和·残",
+        "双腿词条支架",
+        "前世锻造经验"
+      ],
+      "goal": "活下去，结清前世三笔账",
+      "identity": "锻造神，赫拉独生子，新生儿",
+      "knowledge": [
+        "前世全部亲历账目",
+        "熔炉是这一世才有的变数"
+      ],
+      "location": "海中，忒提斯怀里",
+      "open_threads": [
+        "熔炉来历不明",
+        "忒提斯恩情待还"
+      ],
+      "relationships": [
+        "赫拉之子（已被抛弃）",
+        "被忒提斯所救"
+      ],
+      "state": "重生觉醒熔炉，断腿已接回，虚弱"
+    }
+  },
+  "context": {
+    "active_character_names": [
+      "赫菲斯托斯",
+      "赫拉",
+      "忒提斯"
+    ],
+    "continuity_risks": [],
+    "long_term_constraints": [
+      "熔炉四条硬约束不放松",
+      "重生记忆随因果偏离逐渐失效",
+      "婚姻账第二卷才兑现",
+      "雅典娜单女主慢热同盟"
+    ],
+    "next_chapter_commitments": [
+      "第2章：快进海底九年，第一件造物当场验货打脸海族工匠，章末提出去利姆诺斯"
+    ],
+    "position": {
+      "scene": "海中，忒提斯怀里",
+      "story_time": "出生当日，坠海之后",
+      "volume": "第一卷 坠海之火",
+      "volume_start_chapter": 1
+    },
+    "recent_chapters": [
+      {
+        "chapter": 1,
+        "summary": "赫拉当众抛弃新生儿，赫菲斯托斯坠落中重生记忆与万物词条熔炉同时觉醒，拆断腿神血拼支架保命坠海，被忒提斯接住"
+      }
+    ]
+  },
+  "foreshadow": {
+    "F001": {
+      "id": "F001",
+      "importance": "高",
+      "planned_resolution_chapter": null,
+      "planted_chapter": 1,
+      "status": "已埋",
+      "summary": "熔炉来历不明，炉身纹路前世从未见过",
+      "updated_chapter": 1
+    },
+    "F002": {
+      "id": "F002",
+      "importance": "高",
+      "planned_resolution_chapter": null,
+      "planted_chapter": 1,
+      "status": "已埋",
+      "summary": "忒提斯养育之恩，日后她会为儿子阿喀琉斯求铠甲",
+      "updated_chapter": 1
+    }
+  },
+  "imported_through_chapter": 0,
+  "last_committed_chapter": 1,
+  "schema_version": 4,
+  "state_revision": 1,
+  "timeline": {
+    "E001": {
+      "characters": [
+        "赫菲斯托斯",
+        "赫拉",
+        "忒提斯"
+      ],
+      "first_recorded_chapter": 1,
+      "id": "E001",
+      "objective_fact": "赫拉将赫菲斯托斯扔下奥林匹斯，他坠海被忒提斯接住",
+      "reader_knowledge": "读者知道他本尊重生带前世记忆并觉醒熔炉，众神只当弃子已死",
+      "reveal_chapter": 1,
+      "reveal_status": "已揭示",
+      "story_time": "出生当日",
+      "updated_chapter": 1
+    }
+  },
+  "wordcount_records": {
+    "1": {
+      "actual": 2087,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "9a400834651992608b2a9f4fc34da27b9414dca6ee994f40160ba997a0c2c427",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    }
+  }
+}
