@@ -57,7 +57,7 @@
       "relationships": [
         "学徒分组"
       ],
-      "state": "拒商会独家，山上海底商会三渠道鼎立，神殿订单准时交货验货过关"
+      "state": "雅典娜按牌价付钱带走编号造物样品并评估他是变量，夜里神血矿砂权柄气息躁动"
     }
   },
   "context": {
@@ -74,7 +74,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第40章：火的因果，普罗米修斯锁链记账"
+      "查神血矿砂来历与炸炉旧账，污染段开启"
     ],
     "position": {
       "scene": "利姆诺斯工坊",
@@ -84,16 +84,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 37,
-        "summary": "山上材料延后十日卡脖子，改设计秘银减半保交期，决定下海寻潮汐银替代"
+        "chapter": 43,
+        "summary": "雅典娜同行巡岛看渠道打捞与渔民生活并警告更硬试探将至"
       },
       {
-        "chapter": 38,
-        "summary": "回海底开潮汐银矿，傀儡拖走巨鳗不伤生灵，海族三成工坊七成，潮汐银替代秘银"
+        "chapter": 44,
+        "summary": "近海神血矿砂多方争夺，他以按功绩分配规矩破局，雅典娜见证并在道理上输半分"
       },
       {
-        "chapter": 39,
-        "summary": "拒商会独家，山上海底商会三渠道鼎立，神殿订单准时交货验货过关"
+        "chapter": 45,
+        "summary": "雅典娜按牌价付钱带走编号造物样品并评估他是变量，夜里神血矿砂权柄气息躁动"
       }
     ]
   },
@@ -127,9 +127,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 39,
+  "last_committed_chapter": 45,
   "schema_version": 4,
-  "state_revision": 40,
+  "state_revision": 46,
   "timeline": {
     "E001": {
       "characters": [
@@ -641,6 +641,84 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余",
       "updated_chapter": 39
+    },
+    "E040": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 40,
+      "id": "E040",
+      "objective_fact": "老人讲普罗米修斯盗火，闪回前世锻锁链记账，山上材料补齐，雅典娜以观摩官身份登岛",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 40,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 40
+    },
+    "E041": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 41,
+      "id": "E041",
+      "objective_fact": "雅典娜按规矩观摩三日，问分账分工核心失控，他以账本事实作答守核心",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 41,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 41
+    },
+    "E042": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 42,
+      "id": "E042",
+      "objective_fact": "雅典娜指出产能材料存续三真问题，他承认并亮预案，道理赢半分",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 42,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 42
+    },
+    "E043": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 43,
+      "id": "E043",
+      "objective_fact": "雅典娜同行巡岛看渠道打捞与渔民生活并警告更硬试探将至",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 43,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 43
+    },
+    "E044": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 44,
+      "id": "E044",
+      "objective_fact": "近海神血矿砂多方争夺，他以按功绩分配规矩破局，雅典娜见证并在道理上输半分",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 44,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 44
+    },
+    "E045": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 45,
+      "id": "E045",
+      "objective_fact": "雅典娜按牌价付钱带走编号造物样品并评估他是变量，夜里神血矿砂权柄气息躁动",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 45,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 45
     }
   },
   "wordcount_records": {
@@ -1107,6 +1185,78 @@
         "min": 2000
       },
       "body_sha256": "79b68c64133e50d409a63d2b55792b897fce09534a2eb23dd1d4ab25313330ca",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "40": {
+      "actual": 2001,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "0841e632b2952c18abb6ff3c7b72e35df16d60e8d6ba8dc38d09853916e5b5f5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "41": {
+      "actual": 2000,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "44b12d49eeb5b7c06e9115ffbbf2b5e893bec5cd63b5c5358c8129a81c22e9a4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "42": {
+      "actual": 2018,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "5befd14e0197a6e2738452ddc839794bd6f26ae808f0eea44b759fc7b9b5f35f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "43": {
+      "actual": 2442,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "3639ec7097a0ef312988f300c0b3d6b88194990e9b97f774c1c827ed5329231d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "44": {
+      "actual": 2493,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d5a17cf2dc480bfb4257d2aa0ffb6d97d77c3327cf63f872d81d4359b8f21bba",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "45": {
+      "actual": 2136,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "07fe9ec7ec104e3657dee897387b2d729218aadedc7f3987b6a7d8fa0a645228",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
