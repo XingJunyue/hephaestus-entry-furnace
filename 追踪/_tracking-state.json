@@ -44,7 +44,8 @@
         "排期表与登记册",
         "旧坊扩产",
         "半神权柄碎片封存",
-        "双人签到与警铃编号"
+        "双人签到与警铃编号",
+        "证据副本异地封存"
       ],
       "goal": "守自治产能条文，婚姻账照账本走，山上立足",
       "identity": "锻造神，利姆诺斯工坊主，婚后居奥林匹斯分院",
@@ -66,7 +67,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "扩产水渠通水第二炉点火，赐宴夜时辰差添进证据册"
+      "state": "证据副本异地封存见证人签字成套空白第二例浮现"
     }
   },
   "context": {
@@ -83,7 +84,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第171章订单交付周与军需验收"
+      "第176章空白格第二例复核"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -93,16 +94,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 168,
-        "summary": "众神订单竞价只竞加急格，定价牌挂墙"
+        "chapter": 173,
+        "summary": "尼科斯补签逾期成绩作废重考排期工时照结"
       },
       {
-        "chapter": 169,
-        "summary": "宙斯赐宴恩宠升级，赐物登记入公账封顶不变"
+        "chapter": 174,
+        "summary": "婚姻账季度对账公私分列签字落定"
       },
       {
-        "chapter": 170,
-        "summary": "扩产水渠通水第二炉点火，赐宴夜时辰差添进证据册"
+        "chapter": 175,
+        "summary": "证据副本异地封存见证人签字成套空白第二例浮现"
       }
     ]
   },
@@ -136,9 +137,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 170,
+  "last_committed_chapter": 175,
   "schema_version": 4,
-  "state_revision": 172,
+  "state_revision": 177,
   "timeline": {
     "E001": {
       "characters": [
@@ -2353,6 +2354,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 170
+    },
+    "E171": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 171,
+      "id": "E171",
+      "objective_fact": "三份加急订单同日交付验货尾款结清",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 171,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 171
+    },
+    "E172": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 172,
+      "id": "E172",
+      "objective_fact": "军需二期验收达蒙签字阿瑞斯照牌出价",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 172,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 172
+    },
+    "E173": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 173,
+      "id": "E173",
+      "objective_fact": "尼科斯补签逾期成绩作废重考排期工时照结",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 173,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 173
+    },
+    "E174": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 174,
+      "id": "E174",
+      "objective_fact": "婚姻账季度对账公私分列签字落定",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 174,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 174
+    },
+    "E175": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 175,
+      "id": "E175",
+      "objective_fact": "证据副本异地封存见证人签字成套空白第二例浮现",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 175,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 175
     }
   },
   "wordcount_records": {
@@ -4391,6 +4457,66 @@
         "min": 2000
       },
       "body_sha256": "2610a3559c748213ff080f12398109ba8dad17e027d320a645013b28b2150315",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "171": {
+      "actual": 2099,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "7b5f2d5dbd1624519dc44e9f097de37f7b91c5a08858d9403556dab9d960cc7a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "172": {
+      "actual": 2110,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "c1a81cc27a5175aeacab7ef85e00fbed51a2dae21c3d8d7b83ec2f1bb61d59c1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "173": {
+      "actual": 2012,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "48c81ccf91efb0e2e807c19bd00d306717ce1df9168c016cf6364a66dbeb8405",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "174": {
+      "actual": 2026,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "b8453d0a930b665db7eda1a379fbb1f485f0e9240181b03bc46e2f4b536dfb94",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "175": {
+      "actual": 2008,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "9ba18c883557e8d44b4d30645354b48423e6297d0536d8787bcc62a8b5e60ce5",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
