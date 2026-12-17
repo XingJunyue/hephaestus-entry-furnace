@@ -41,23 +41,28 @@
       "abilities_resources": [
         "万物词条熔炉",
         "两只青铜蟹",
-        "海底材料渠道"
+        "海底材料渠道",
+        "落印婚姻条文"
       ],
-      "goal": "扩产立足，逼退试探",
+      "goal": "守自治产能条文，婚姻账照账本走",
       "identity": "锻造神，九岁，利姆诺斯工坊主",
       "knowledge": [
-        "山上盯梢"
+        "山上盯梢",
+        "婚姻双方交易摆明"
       ],
-      "location": "利姆诺斯工坊",
+      "location": "奥林匹斯客院",
       "open_threads": [
-        "神使再访",
+        "婚仪筹备",
+        "军团大单产能之争",
         "熔炉来历",
         "残念累积"
       ],
       "relationships": [
-        "学徒分组"
+        "学徒五十留守照表转",
+        "阿佛洛狄忒名义夫妻条件登记",
+        "阿瑞斯压力线初现"
       ],
-      "state": "宙斯赐婚阿佛洛狄忒文书到岛逐项算账回文条件，第一卷完婚姻账开盘"
+      "state": "婚仪清单出资空白逐项填数落印，安防造物登记，军团大单压排期"
     }
   },
   "context": {
@@ -74,26 +79,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第二卷金网：上山回归谈判婚姻条文落印，阿佛洛狄忒正式出场"
+      "第96章产能之争婚仪与军需抢三成"
     ],
     "position": {
-      "scene": "利姆诺斯工坊",
-      "story_time": "登岛一月余",
+      "scene": "奥林匹斯客院",
+      "story_time": "登岛一月余后，上山谈判",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 88,
-        "summary": "自治盘点五十学徒订单渠道公账公示，忒提斯捎话封存匣换水伏笔结算"
+        "chapter": 93,
+        "summary": "阿佛洛狄忒正式出场私下摊牌，双方条件登记交易摆明"
       },
       {
-        "chapter": 89,
-        "summary": "雅典娜同行巡坊卷末小结只讲道理，评估改措辞，虹光金筒忽至"
+        "chapter": 94,
+        "summary": "阿瑞斯正式出场军需压产能，排期表与工时账顶回订单排队"
       },
       {
-        "chapter": 90,
-        "summary": "宙斯赐婚阿佛洛狄忒文书到岛逐项算账回文条件，第一卷完婚姻账开盘"
+        "chapter": 95,
+        "summary": "婚仪清单出资空白逐项填数落印，安防造物登记，军团大单压排期"
       }
     ]
   },
@@ -127,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 90,
+  "last_committed_chapter": 95,
   "schema_version": 4,
-  "state_revision": 92,
+  "state_revision": 97,
   "timeline": {
     "E001": {
       "characters": [
@@ -1304,6 +1309,71 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余",
       "updated_chapter": 90
+    },
+    "E091": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 91,
+      "id": "E091",
+      "objective_fact": "回批四条落印留两条面谈，安排留守携账本上山登殿，爱神战神气息压殿",
+      "reader_knowledge": "读者跟进婚姻账局面",
+      "reveal_chapter": 91,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判",
+      "updated_chapter": 91
+    },
+    "E092": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 92,
+      "id": "E092",
+      "objective_fact": "殿内谈判婚姻条文逐项落印，自治产能查账当众认下，婚仪担三成",
+      "reader_knowledge": "读者跟进婚姻账局面",
+      "reveal_chapter": 92,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判",
+      "updated_chapter": 92
+    },
+    "E093": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 93,
+      "id": "E093",
+      "objective_fact": "阿佛洛狄忒正式出场私下摊牌，双方条件登记交易摆明",
+      "reader_knowledge": "读者跟进婚姻账局面",
+      "reveal_chapter": 93,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判",
+      "updated_chapter": 93
+    },
+    "E094": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 94,
+      "id": "E094",
+      "objective_fact": "阿瑞斯正式出场军需压产能，排期表与工时账顶回订单排队",
+      "reader_knowledge": "读者跟进婚姻账局面",
+      "reveal_chapter": 94,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判",
+      "updated_chapter": 94
+    },
+    "E095": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 95,
+      "id": "E095",
+      "objective_fact": "婚仪清单出资空白逐项填数落印，安防造物登记，军团大单压排期",
+      "reader_knowledge": "读者跟进婚姻账局面",
+      "reveal_chapter": 95,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判",
+      "updated_chapter": 95
     }
   },
   "wordcount_records": {
@@ -2382,6 +2452,66 @@
         "min": 2000
       },
       "body_sha256": "321f3e4cffad61a83d3c04e4aa910b0757486ecc2e23be7016057e7c3d5ec035",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "91": {
+      "actual": 2071,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "aa8455a349fe3649903c26bafc8357d73a9aebdc6e64599c4aa71b153f928e5c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "92": {
+      "actual": 2012,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d62a5600246081ae44eeda189d69739acd1cfdac5058079f39641ce91e493a2f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "93": {
+      "actual": 2074,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "74b8120e81d00056f25e500ad1f5026984b2939151556b9f5e929147e5555830",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "94": {
+      "actual": 2012,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "18916046ddd406b1d4593163a325263866112c6ffed6db2facf647bd8292d566",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "95": {
+      "actual": 2026,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "464aa8e4f376212dd881840b1c15377b98c3c466e9d330e9c9b15c6030bac077",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
