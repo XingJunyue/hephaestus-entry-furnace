@@ -42,17 +42,19 @@
         "万物词条熔炉",
         "两只青铜蟹",
         "海底材料渠道",
-        "落印婚姻条文"
+        "落印婚姻条文",
+        "排期表与登记册"
       ],
       "goal": "守自治产能条文，婚姻账照账本走",
       "identity": "锻造神，九岁，利姆诺斯工坊主",
       "knowledge": [
         "山上盯梢",
-        "婚姻双方交易摆明"
+        "婚姻双方交易摆明",
+        "产能三成封顶照条文"
       ],
       "location": "奥林匹斯客院",
       "open_threads": [
-        "婚仪筹备",
+        "婚仪筹备下月望日",
         "军团大单产能之争",
         "熔炉来历",
         "残念累积"
@@ -60,9 +62,10 @@
       "relationships": [
         "学徒五十留守照表转",
         "阿佛洛狄忒名义夫妻条件登记",
-        "阿瑞斯压力线初现"
+        "阿瑞斯压力线推进",
+        "达蒙军团对账人"
       ],
-      "state": "婚仪清单出资空白逐项填数落印，安防造物登记，军团大单压排期"
+      "state": "百格节点盘点双批交付验收，山腰旧坊选址登记，分院图安防改动未登记"
     }
   },
   "context": {
@@ -79,26 +82,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第96章产能之争婚仪与军需抢三成"
+      "第101章婚仪临近，分院图改动经手人查清，山上工坊实地验看"
     ],
     "position": {
       "scene": "奥林匹斯客院",
-      "story_time": "登岛一月余后，上山谈判",
+      "story_time": "登岛一月余后，上山谈判，婚仪筹备",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 93,
-        "summary": "阿佛洛狄忒正式出场私下摊牌，双方条件登记交易摆明"
+        "chapter": 98,
+        "summary": "三册对齐查出虚报一百二十副，阿瑞斯军法处置经手人，真实追加照排"
       },
       {
-        "chapter": 94,
-        "summary": "阿瑞斯正式出场军需压产能，排期表与工时账顶回订单排队"
+        "chapter": 99,
+        "summary": "内廷破例提议被评估续页与轮班表顶回否决登记，残甲封存待拆"
       },
       {
-        "chapter": 95,
-        "summary": "婚仪清单出资空白逐项填数落印，安防造物登记，军团大单压排期"
+        "chapter": 100,
+        "summary": "百格节点盘点双批交付验收，山腰旧坊选址登记，分院图安防改动未登记"
       }
     ]
   },
@@ -132,9 +135,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 95,
+  "last_committed_chapter": 100,
   "schema_version": 4,
-  "state_revision": 97,
+  "state_revision": 102,
   "timeline": {
     "E001": {
       "characters": [
@@ -1374,6 +1377,71 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余后，上山谈判",
       "updated_chapter": 95
+    },
+    "E096": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 96,
+      "id": "E096",
+      "objective_fact": "军团追加翻倍照排期分级排，加急价落纸登记，产能三成未破",
+      "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+      "reveal_chapter": 96,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+      "updated_chapter": 96
+    },
+    "E097": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 97,
+      "id": "E097",
+      "objective_fact": "爱神验货挑中偏纹铰链认账返工，不借婚姻压单条文顶回提前，加急签字",
+      "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+      "reveal_chapter": 97,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+      "updated_chapter": 97
+    },
+    "E098": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 98,
+      "id": "E098",
+      "objective_fact": "三册对齐查出虚报一百二十副，阿瑞斯军法处置经手人，真实追加照排",
+      "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+      "reveal_chapter": 98,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+      "updated_chapter": 98
+    },
+    "E099": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 99,
+      "id": "E099",
+      "objective_fact": "内廷破例提议被评估续页与轮班表顶回否决登记，残甲封存待拆",
+      "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+      "reveal_chapter": 99,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+      "updated_chapter": 99
+    },
+    "E100": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 100,
+      "id": "E100",
+      "objective_fact": "百格节点盘点双批交付验收，山腰旧坊选址登记，分院图安防改动未登记",
+      "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+      "reveal_chapter": 100,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+      "updated_chapter": 100
     }
   },
   "wordcount_records": {
@@ -2512,6 +2580,66 @@
         "min": 2000
       },
       "body_sha256": "464aa8e4f376212dd881840b1c15377b98c3c466e9d330e9c9b15c6030bac077",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "96": {
+      "actual": 2151,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "1bacb3e3d13cfffb137628a98e07140775f52fbef90e2c01fb81034082b86192",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "97": {
+      "actual": 2143,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "4ebdadcbd798c8c1eded51a424d673ea9fbe437351fddf9a5b1c2a4ff3b0b077",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "98": {
+      "actual": 2105,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "4d31a9e42dce4ee1699bdc0e3d0a018a418f75d1a856059e2a4e2658558ee05f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "99": {
+      "actual": 2023,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "8fe91b6a9d0a71823355fb6837be79e0e26fbe3e351a8c65df25e58e59389f6c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "100": {
+      "actual": 2078,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "e1b2412b068f1dfcb075bb535ae9d926bf26ff45717eb5cd07d2cf13212d30c3",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
