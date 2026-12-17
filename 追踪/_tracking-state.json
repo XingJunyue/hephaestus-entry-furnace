@@ -40,32 +40,30 @@
     "赫菲斯托斯": {
       "abilities_resources": [
         "万物词条熔炉",
-        "傀儡武装",
-        "工坊与工业网",
-        "登记册与价目墙"
+        "青铜蟹傀儡",
+        "工业网五册",
+        "压制法成册"
       ],
-      "goal": "推进神代工业，守定价规矩与工匠自治",
-      "identity": "锻造神，利姆诺斯工坊主",
+      "goal": "推进神代工业，守定价规矩与工匠自治，锁链因果改道只探不硬救",
+      "identity": "锻造神，利姆诺斯工坊主，工业网定价规矩立者",
       "knowledge": [
-        "定价规矩立住",
-        "划界文书生效",
-        "英雄投资双线落定",
-        "暗红矿石流向指向旧战场"
+        "敲击声与鹰食时辰同源",
+        "余烬证据链指向旧战场",
+        "前世记忆持续衰减"
       ],
-      "location": "第三城议事厅封存库节点盘点",
+      "location": "锁链方向驿站",
       "open_threads": [
         "熔炉来历",
-        "残念污染",
         "普罗米修斯锁链",
-        "忒提斯铠甲胚料封存",
-        "暗红矿石提坦余烬"
+        "忒提斯铠甲",
+        "残念污染"
       ],
       "relationships": [
-        "雅典娜同盟雏形",
-        "忒提斯养母",
-        "赫拉克勒斯装备命脉契约"
+        "雅典娜并肩同行立场松动",
+        "忒提斯恩情账第一页",
+        "赫拉母子冷账"
       ],
-      "state": "第400章《成网》节点五册合册工业网再扩余烬封存敲击声钩401"
+      "state": "他按旧例称重留底，改道只换路线与时辰，鹰照常取食，锁链方向的巡逻人第一次没有挨啄"
     }
   },
   "context": {
@@ -82,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第401章样品匣敲击声与鹰食时辰对照对账"
+      "老人说鹰今日多叼走一块肉，往锁链那边飞时故意绕了个圈"
     ],
     "position": {
-      "scene": "第三城议事厅封存库节点盘点",
+      "scene": "锁链方向驿站",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 398,
-        "summary": "第398章《复核》划界文书季度复核过关巡逻加派锁链数据回册钩399"
+        "chapter": 403,
+        "summary": "第403章《失踪者》他当众念清驮运路线与抚恤记录，家属拿到补查文书，登记席排起长队补旧单"
       },
       {
-        "chapter": 399,
-        "summary": "第399章《旧痕》余烬证据链四格收束来源指向旧战场只埋不爆钩400"
+        "chapter": 404,
+        "summary": "第404章《私货》他请市集众人当场过秤验封，私货暗记与工坊封条逐项分开，三车货当场放行"
       },
       {
-        "chapter": 400,
-        "summary": "第400章《成网》节点五册合册工业网再扩余烬封存敲击声钩401"
+        "chapter": 405,
+        "summary": "第405章《鹰食》他按旧例称重留底，改道只换路线与时辰，鹰照常取食，锁链方向的巡逻人第一次没有挨啄"
       }
     ]
   },
@@ -135,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 400,
+  "last_committed_chapter": 405,
   "schema_version": 4,
-  "state_revision": 404,
+  "state_revision": 409,
   "timeline": {
     "E201": {
       "characters": [
@@ -2738,6 +2736,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 400
+    },
+    "E401": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 401,
+      "id": "E401",
+      "objective_fact": "第401章《三下》他让三班人分开记时辰、风向与鹰影，敲击与鹰食供给三日全对齐，证据从传闻变成可复核的数据",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 401,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 401
+    },
+    "E402": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 402,
+      "id": "E402",
+      "objective_fact": "第402章《铜羽》他只触碰羽根外侧测反应，熔炉浮起残缺的御风感，证明材料来自高空造物且沾过余烬",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 402,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 402
+    },
+    "E403": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 403,
+      "id": "E403",
+      "objective_fact": "第403章《失踪者》他当众念清驮运路线与抚恤记录，家属拿到补查文书，登记席排起长队补旧单",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 403,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 403
+    },
+    "E404": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 404,
+      "id": "E404",
+      "objective_fact": "第404章《私货》他请市集众人当场过秤验封，私货暗记与工坊封条逐项分开，三车货当场放行",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 404,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 404
+    },
+    "E405": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 405,
+      "id": "E405",
+      "objective_fact": "第405章《鹰食》他按旧例称重留底，改道只换路线与时辰，鹰照常取食，锁链方向的巡逻人第一次没有挨啄",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 405,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 405
     }
   },
   "wordcount_records": {
@@ -5016,6 +5079,46 @@
     "400": {
       "actual": 2065,
       "body_sha256": "0fd98de6c7328444e25e7143ff509ea4a1eb18b601143b96e790042c2e7d5cc0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "401": {
+      "actual": 2213,
+      "body_sha256": "225ab410a62ae71a52a71095d35950ec3702be19b9998773757d66742f112289",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "402": {
+      "actual": 2132,
+      "body_sha256": "ac9faa0c4b79c030b79d909dbddc4b549ae58d4eb3556cf1543499ae1e6381ca",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "403": {
+      "actual": 2169,
+      "body_sha256": "7b7a1c5a0adfd5edfdcf5ce0dbb8908402dfc9fe908c72b1fe79e1fb1d34a98d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "404": {
+      "actual": 2095,
+      "body_sha256": "e57d8acb24daba7d0abb9e5797a911ef8fea0966f01e01c6263aba096e34978b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "405": {
+      "actual": 2050,
+      "body_sha256": "8e9ee8780aefd372fde91d6eb52c522621dd55be253e411ff0925b25e0642d85",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
