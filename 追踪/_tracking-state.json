@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "见证人五席跨方锁定，三方就位"
+      "state": "证据第二十格成串，夜宴名单落定"
     }
   },
   "context": {
@@ -79,7 +79,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第266章接续"
+      "第271章接续"
     ],
     "position": {
       "scene": "奥林匹斯分院与工坊",
@@ -89,16 +89,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 263,
-        "summary": "阿佛洛狄忒摊开算盘，照自己的账走"
+        "chapter": 268,
+        "summary": "经手人变动顶回，克洛伊留任经手链不断"
       },
       {
-        "chapter": 264,
-        "summary": "安防四路联动演练，误报认赔改阈值"
+        "chapter": 269,
+        "summary": "赫尔墨斯传话，照婚姻条文回复落印"
       },
       {
-        "chapter": 265,
-        "summary": "见证人五席跨方锁定，三方就位"
+        "chapter": 270,
+        "summary": "证据第二十格成串，夜宴名单落定"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 265,
+  "last_committed_chapter": 270,
   "schema_version": 4,
-  "state_revision": 267,
+  "state_revision": 272,
   "timeline": {
     "E001": {
       "characters": [
@@ -3584,6 +3584,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网深化",
       "updated_chapter": 265
+    },
+    "E266": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 266,
+      "id": "E266",
+      "objective_fact": "内廷突击查账顶回，重复报销划掉",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 266,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 266
+    },
+    "E267": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 267,
+      "id": "E267",
+      "objective_fact": "亲卫探外廊被双签拦下，达蒙约束留痕",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 267,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 267
+    },
+    "E268": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 268,
+      "id": "E268",
+      "objective_fact": "经手人变动顶回，克洛伊留任经手链不断",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 268,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 268
+    },
+    "E269": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 269,
+      "id": "E269",
+      "objective_fact": "赫尔墨斯传话，照婚姻条文回复落印",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 269,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 269
+    },
+    "E270": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 270,
+      "id": "E270",
+      "objective_fact": "证据第二十格成串，夜宴名单落定",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 270,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 270
     }
   },
   "wordcount_records": {
@@ -6762,6 +6827,66 @@
         "min": 2000
       },
       "body_sha256": "a28c97f86b0332994bc64884a3ecf112d13e756792b750d8678cd932ba07c8a6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "266": {
+      "actual": 2289,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "0e719b432ea15dd3d84fe0fd42ffd830a885a2289b71acde678f89b364470938",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "267": {
+      "actual": 2078,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "b56085009d0c9d7a56fd3cc596ac52d66a44088363c7b4c21a52b78884b8f6ce",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "268": {
+      "actual": 2036,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "549ec8267bcd977c7d7fb7ad2c51b5d23acfd9dd7339505ed17b69ec1defd407",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "269": {
+      "actual": 2001,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "ef4db57c86e6836e1f71c594a7024f0a0ec29b7276b8122ba47243a660c07aa2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "270": {
+      "actual": 2003,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a062c9879a72be24667c450de89c513bd4445c25c56182b00764c433dbcd44bb",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
