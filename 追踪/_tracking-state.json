@@ -57,7 +57,7 @@
       "relationships": [
         "学徒分组"
       ],
-      "state": "赫尔墨斯摊宙斯三项算盘逐条压价，主角让口径措辞不让记录与自治"
+      "state": "首单逐项报价定金过秤入账，牌匾刻字抠定，谈判收官基本落定只剩最后一齿"
     }
   },
   "context": {
@@ -74,7 +74,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "谈判收官解扣条件成形，接第76章"
+      "牌匾刻成与首单交付倒计时，解扣全开留卷末，接第81章"
     ],
     "position": {
       "scene": "利姆诺斯工坊",
@@ -84,16 +84,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 73,
-        "summary": "自治与渠道条文逐字抠定，雅典娜评估可执行，落印先后之争起"
+        "chapter": 78,
+        "summary": "登记查账边界抠定，试查查出旧料缺保管人当场认赔补登"
       },
       {
-        "chapter": 74,
-        "summary": "分步落印解扣机制成形，草案定稿送山，赫拉言语分化未成"
+        "chapter": 79,
+        "summary": "登记查账落印齿排只剩一齿，最后一齿绑定牌匾刻成与首单交付，使者立场结算"
       },
       {
-        "chapter": 75,
-        "summary": "自治明文落印，试松一齿赫拉手腕能动，宙斯最后一项条件待摊"
+        "chapter": 80,
+        "summary": "首单逐项报价定金过秤入账，牌匾刻字抠定，谈判收官基本落定只剩最后一齿"
       }
     ]
   },
@@ -127,9 +127,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 75,
+  "last_committed_chapter": 80,
   "schema_version": 4,
-  "state_revision": 77,
+  "state_revision": 82,
   "timeline": {
     "E001": {
       "characters": [
@@ -1109,6 +1109,71 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余",
       "updated_chapter": 75
+    },
+    "E076": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 76,
+      "id": "E076",
+      "objective_fact": "宙斯最后一项条件摊开，名分订单抠定四句，渠道印船到港",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 76,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 76
+    },
+    "E077": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 77,
+      "id": "E077",
+      "objective_fact": "渠道条文落印，解第二序松半边，神殿材料进港登记三栏开册",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 77,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 77
+    },
+    "E078": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 78,
+      "id": "E078",
+      "objective_fact": "登记查账边界抠定，试查查出旧料缺保管人当场认赔补登",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 78,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 78
+    },
+    "E079": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 79,
+      "id": "E079",
+      "objective_fact": "登记查账落印齿排只剩一齿，最后一齿绑定牌匾刻成与首单交付，使者立场结算",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 79,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 79
+    },
+    "E080": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 80,
+      "id": "E080",
+      "objective_fact": "首单逐项报价定金过秤入账，牌匾刻字抠定，谈判收官基本落定只剩最后一齿",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 80,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 80
     }
   },
   "wordcount_records": {
@@ -2007,6 +2072,66 @@
         "min": 2000
       },
       "body_sha256": "68375310d665f5ba7f6066550020973c742083e65b805d0426e4100a7b40b189",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "76": {
+      "actual": 2164,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a887694fcf5903795b2b5355111325cc4708fe231acd42c9ec3a93919a5a0b99",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "77": {
+      "actual": 2172,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "c527f885a955ffdf2af28e17fa5871660fa51d9de48c3bc8297f95ecb0883a99",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "78": {
+      "actual": 2143,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "71789b8fbbcf52413d5643b5f8dadde4a13b9fb41ce12362c40faecab304e208",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "79": {
+      "actual": 2135,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "b98e449f48834a4231723d57ad14ad024089db79f2920eb92922419595a4dc88",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "80": {
+      "actual": 2184,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "837afc505d77ca1fe74e65f848aa6717403c979729ec13e56e112b89d7dc539e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
