@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "锁链方向山道",
+      "location": "山腰驿站",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "他照常走驿站路线，数据当面摊开，她看完只问代价付了多少"
+      "state": "他签字前先问代价，她说代价她自己付，文书落印"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "远处锁链方向传来鹰唳，雅典娜停步听了很久"
+      "文书落印当夜，样品匣敲击声恢复三下，节奏稳得反常"
     ],
     "position": {
-      "scene": "锁链方向山道",
+      "scene": "山腰驿站",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 438,
-        "summary": "第438章《点火》第一批船钉当场验货，弯折不断，价牌挂上墙，订单排到两个月后"
+        "chapter": 443,
+        "summary": "第443章《问账》他抱着五册副本入殿，价牌与代价逐项摊开，先算账后谈人"
       },
       {
-        "chapter": 439,
-        "summary": "第439章《挡毒》可替换外层当场换下，猎队靠傀儡与火攻逼退蛇群，装备命脉的账又兑现一笔"
+        "chapter": 444,
+        "summary": "第444章《价牌还挂》他答价牌照挂，账照算，赫拉点头离去，没有多余的话"
       },
       {
-        "chapter": 440,
-        "summary": "第440章《同行看锁》他照常走驿站路线，数据当面摊开，她看完只问代价付了多少"
+        "chapter": 445,
+        "summary": "第445章《见证人》他签字前先问代价，她说代价她自己付，文书落印"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 440,
+  "last_committed_chapter": 445,
   "schema_version": 4,
-  "state_revision": 444,
+  "state_revision": 449,
   "timeline": {
     "E201": {
       "characters": [
@@ -3256,6 +3256,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 440
+    },
+    "E441": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 441,
+      "id": "E441",
+      "objective_fact": "第441章《记账》他把锁链账副本分三处封存，应对质询的文书提前备好",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 441,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 441
+    },
+    "E442": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 442,
+      "id": "E442",
+      "objective_fact": "第442章《召见令》他当众登记召见时辰与随行名单，账本副本留城邦，轻装上山",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 442,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 442
+    },
+    "E443": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 443,
+      "id": "E443",
+      "objective_fact": "第443章《问账》他抱着五册副本入殿，价牌与代价逐项摊开，先算账后谈人",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 443,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 443
+    },
+    "E444": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 444,
+      "id": "E444",
+      "objective_fact": "第444章《价牌还挂》他答价牌照挂，账照算，赫拉点头离去，没有多余的话",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 444,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 444
+    },
+    "E445": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 445,
+      "id": "E445",
+      "objective_fact": "第445章《见证人》他签字前先问代价，她说代价她自己付，文书落印",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 445,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 445
     }
   },
   "wordcount_records": {
@@ -5854,6 +5919,46 @@
     "440": {
       "actual": 2037,
       "body_sha256": "301082b75f437a947b2633149ba1bba68540350efe9ff77f09bf13b172ad9bcc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "441": {
+      "actual": 2169,
+      "body_sha256": "8126244aec32a0b10ffe2d145f3c6a4bf6b8a03d3d4ab615386ae2eb1522b9a9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "442": {
+      "actual": 2088,
+      "body_sha256": "f34b03db85f48c0d4601760b40c22b0b7939b9f6fd979b27da5e0f1d1be3143f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "443": {
+      "actual": 2149,
+      "body_sha256": "8f29991c8a54fd61b68a81f083ad28adf569d7b28a7a04531d6a7047032ae05d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "444": {
+      "actual": 2076,
+      "body_sha256": "e534bbc2de4a00651547cc6cf7a1baef4721a1d56eb926650304e604238737f7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "445": {
+      "actual": 2030,
+      "body_sha256": "a6aa27a4551f8dde129e6ef708671a00a23603af23121d9a6c0309df01f768fe",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
