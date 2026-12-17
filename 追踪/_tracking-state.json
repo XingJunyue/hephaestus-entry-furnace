@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "众神宙斯到场，公开对质开场"
+      "state": "阿瑞斯挣网爆发，第一轮压制兑现"
     }
   },
   "context": {
@@ -79,7 +79,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第286章接续"
+      "第291章接续"
     ],
     "position": {
       "scene": "奥林匹斯分院与工坊",
@@ -89,16 +89,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 283,
-        "summary": "日照与报数对时，证据链第一轮闭合"
+        "chapter": 288,
+        "summary": "宙斯压体面私了被照账顶回"
       },
       {
-        "chapter": 284,
-        "summary": "阿佛洛狄忒体面陈述，退路文书呈上"
+        "chapter": 289,
+        "summary": "雅典娜公开只讲道理，见证有效落定"
       },
       {
-        "chapter": 285,
-        "summary": "众神宙斯到场，公开对质开场"
+        "chapter": 290,
+        "summary": "阿瑞斯挣网爆发，第一轮压制兑现"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 285,
+  "last_committed_chapter": 290,
   "schema_version": 4,
-  "state_revision": 287,
+  "state_revision": 292,
   "timeline": {
     "E001": {
       "characters": [
@@ -3844,6 +3844,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网收网对质",
       "updated_chapter": 285
+    },
+    "E286": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 286,
+      "id": "E286",
+      "objective_fact": "婚姻条文逐项念读对印",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 286,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 286
+    },
+    "E287": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 287,
+      "id": "E287",
+      "objective_fact": "登记册二十格对账，克洛伊认经手",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 287,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 287
+    },
+    "E288": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 288,
+      "id": "E288",
+      "objective_fact": "宙斯压体面私了被照账顶回",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 288,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 288
+    },
+    "E289": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 289,
+      "id": "E289",
+      "objective_fact": "雅典娜公开只讲道理，见证有效落定",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 289,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 289
+    },
+    "E290": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 290,
+      "id": "E290",
+      "objective_fact": "阿瑞斯挣网爆发，第一轮压制兑现",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 290,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 290
     }
   },
   "wordcount_records": {
@@ -7262,6 +7327,66 @@
         "min": 2000
       },
       "body_sha256": "a2d5cf2524078a8b63ac82affc9c9627c9cf64ecf6d6afeaf90b4656afa92ef4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "286": {
+      "actual": 2128,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "aaec1fed7cab2e1fa9535fe5d59c4bb303d410225946c941be567e9b3f003724",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "287": {
+      "actual": 2158,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "014275b7615773146160729794817cbe4c93ee8ae7daa863c36b4e65fb1e2707",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "288": {
+      "actual": 2015,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "eaa34252f476ca75efeb2974a6f9ec0a9e141b16dcf58517024ab8269e0a5673",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "289": {
+      "actual": 2007,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "34d6da31a65eef71b1c9e1c8b1a9b62130d84ebdbb3f9d70ad125264f394fe54",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "290": {
+      "actual": 2035,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "439f98b0eb8ae29842842523913075b4aa7770de5c9e354193d6f3d2892372b5",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
