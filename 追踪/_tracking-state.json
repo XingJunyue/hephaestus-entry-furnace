@@ -58,8 +58,7 @@
       "open_threads": [
         "金网证据链",
         "熔炉来历",
-        "残念累积",
-        "买图纸仆从影子"
+        "残念累积"
       ],
       "relationships": [
         "阿佛洛狄忒名义夫妻对等登记",
@@ -67,7 +66,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "扩产节点兑现证据册合册盘点新线头浮现"
+      "state": "通传双签合规抢格规矩立墙"
     }
   },
   "context": {
@@ -84,7 +83,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第181章新订单与新痕迹"
+      "第186章碎片实测"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -94,16 +93,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 178,
-        "summary": "赫拉完美继承人程序施压照册顶回"
+        "chapter": 183,
+        "summary": "招募分级扩围阿加莎头名尼科斯落格"
       },
       {
-        "chapter": 179,
-        "summary": "雅典娜条文评估只讲道理缺口照改"
+        "chapter": 184,
+        "summary": "爱神殿审计克洛伊呈重复项公私账稳格"
       },
       {
-        "chapter": 180,
-        "summary": "扩产节点兑现证据册合册盘点新线头浮现"
+        "chapter": 185,
+        "summary": "通传双签合规抢格规矩立墙"
       }
     ]
   },
@@ -137,9 +136,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 180,
+  "last_committed_chapter": 185,
   "schema_version": 4,
-  "state_revision": 182,
+  "state_revision": 187,
   "timeline": {
     "E001": {
       "characters": [
@@ -2484,6 +2483,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 180
+    },
+    "E181": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 181,
+      "id": "E181",
+      "objective_fact": "新订单三册对照溢价退回第六格登记",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 181,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 181
+    },
+    "E182": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 182,
+      "id": "E182",
+      "objective_fact": "炉房吊梁裂纹剖开停工敲检立规",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 182,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 182
+    },
+    "E183": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 183,
+      "id": "E183",
+      "objective_fact": "招募分级扩围阿加莎头名尼科斯落格",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 183,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 183
+    },
+    "E184": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 184,
+      "id": "E184",
+      "objective_fact": "爱神殿审计克洛伊呈重复项公私账稳格",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 184,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 184
+    },
+    "E185": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 185,
+      "id": "E185",
+      "objective_fact": "通传双签合规抢格规矩立墙",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 185,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 185
     }
   },
   "wordcount_records": {
@@ -4642,6 +4706,66 @@
         "min": 2000
       },
       "body_sha256": "32aa8d0d4e24caa3ff1509b3dff0f6394ccecd53b9d9d1a456511d7c8fb6f633",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "181": {
+      "actual": 2148,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "970c35a0829c6bb687e5909d38e7bbf2284c7f511c0ec9883f1c46543d9e1115",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "182": {
+      "actual": 2105,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "02a569ada6310d8260d0ba6f86426dd37bd88bb0c306337e8c76aca8f0986da5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "183": {
+      "actual": 2014,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "c1c165d9eed8b94984a950b644fd8e588c7c2b7f4704c06e6849ddacd234d331",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "184": {
+      "actual": 2049,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "24762d3b3340a2a7c3a065ae25610bd9fd4edc0796262beb7736b66ed18b4d40",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "185": {
+      "actual": 2022,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "fac3b520933354e179ea5584fa89bcfa4354b4282f10c2c074941f8a2b833a93",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
