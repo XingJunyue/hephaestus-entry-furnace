@@ -57,7 +57,7 @@
       "relationships": [
         "学徒分组"
       ],
-      "state": "自治默契谈成"
+      "state": "名声传上奥林匹斯"
     }
   },
   "context": {
@@ -74,7 +74,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第35章：名声传上山"
+      "第36章：试探段开启"
     ],
     "position": {
       "scene": "利姆诺斯工坊",
@@ -84,16 +84,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 32,
-        "summary": "招安拉锯"
-      },
-      {
         "chapter": 33,
         "summary": "试探底线守住"
       },
       {
         "chapter": 34,
         "summary": "自治默契谈成"
+      },
+      {
+        "chapter": 35,
+        "summary": "名声传上奥林匹斯"
       }
     ]
   },
@@ -127,9 +127,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 34,
+  "last_committed_chapter": 35,
   "schema_version": 4,
-  "state_revision": 35,
+  "state_revision": 36,
   "timeline": {
     "E001": {
       "characters": [
@@ -576,6 +576,19 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余",
       "updated_chapter": 34
+    },
+    "E035": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 35,
+      "id": "E035",
+      "objective_fact": "名声传上奥林匹斯",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 35,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 35
     }
   },
   "wordcount_records": {
@@ -982,6 +995,18 @@
         "min": 2000
       },
       "body_sha256": "ab97c7a77b2e7482d885a84ef08eae92644c2b01bdf4ac389fd8175f012bd938",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "35": {
+      "actual": 2006,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "92aa1292a6f1ca8fb9af3198c67e4bc5d87bb7a327bd3c8039737458d46b0fce",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
