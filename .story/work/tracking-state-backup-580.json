@@ -1,0 +1,3924 @@
+{
+  "book_title": "被扔下奥林匹斯后我造神",
+  "characters": {
+    "忒提斯": {
+      "abilities_resources": [
+        "海底宫殿与材料"
+      ],
+      "goal": "护孩子长大",
+      "identity": "海中女神，养母",
+      "knowledge": [
+        "山上动作快"
+      ],
+      "location": "海底宫殿露台",
+      "open_threads": [
+        "将来开口求铠甲"
+      ],
+      "relationships": [
+        "赫菲斯托斯承诺在先"
+      ],
+      "state": "望水出神"
+    },
+    "赫拉": {
+      "abilities_resources": [
+        "天后权柄"
+      ],
+      "goal": "维护体面与完美继承人",
+      "identity": "天后，宙斯之妻",
+      "knowledge": [
+        "以为弃子已死"
+      ],
+      "location": "奥林匹斯山巅",
+      "open_threads": [
+        "金椅局的账在后面"
+      ],
+      "relationships": [
+        "赫菲斯托斯之母"
+      ],
+      "state": "已当众抛弃亲生儿子"
+    },
+    "赫菲斯托斯": {
+      "abilities_resources": [
+        "万物词条熔炉",
+        "傀儡军团",
+        "六城工业网",
+        "污染压制法"
+      ],
+      "goal": "推进神代工业，守定价规矩与工匠自治，锁链因果改道只探不硬救",
+      "identity": "锻造神，利姆诺斯工坊主，工业网定价规矩立者",
+      "knowledge": [
+        "余烬与锁链敲击同律",
+        "旧战场双锁封存",
+        "前世记忆持续衰减"
+      ],
+      "location": "节点小盘点，新规矩首月运转逐项过账；夜半提坦余烬暗红矿石封存处共振敲击，钩581。",
+      "open_threads": [
+        "熔炉来历",
+        "普罗米修斯锁链",
+        "忒提斯铠甲",
+        "残念污染",
+        "提坦余烬"
+      ],
+      "relationships": [
+        "雅典娜并肩同行立场松动",
+        "忒提斯恩情账第一页",
+        "赫拉母子冷账"
+      ],
+      "state": "节点小盘点，新规矩首月运转逐项过账；夜半提坦余烬暗红矿石封存处共振敲击，钩581。"
+    }
+  },
+  "context": {
+    "active_character_names": [
+      "赫菲斯托斯",
+      "赫拉",
+      "忒提斯"
+    ],
+    "continuity_risks": [],
+    "long_term_constraints": [
+      "熔炉四条硬约束不放松",
+      "重生记忆随因果偏离逐渐失效",
+      "婚姻账第二卷才兑现",
+      "雅典娜单女主慢热同盟"
+    ],
+    "next_chapter_commitments": [
+      "接第581章推进听证裁定后新规矩与余烬锁链线。"
+    ],
+    "position": {
+      "scene": "节点小盘点，新规矩首月运转逐项过账；夜半提坦余烬暗红矿石封存处共振敲击，钩581。",
+      "story_time": "第三卷神代工业明面摊牌",
+      "volume": "第一卷 坠海之火",
+      "volume_start_chapter": 1
+    },
+    "recent_chapters": [
+      {
+        "chapter": 578,
+        "summary": "第578章《鹰食登记》锁链改道关键一步：鹰食供给在新规矩下合法登记，敲击回应清晰，普罗米修斯石片传新话；只探不硬救，长期账付下去。"
+      },
+      {
+        "chapter": 579,
+        "summary": "第579章《首夜抽查》污染压制新规首夜：分核轮值与山上抽查并行，残念躁动被压下，轮值与材料代价入账。"
+      },
+      {
+        "chapter": 580,
+        "summary": "第580章《五百八十》节点小盘点，新规矩首月运转逐项过账；夜半提坦余烬暗红矿石封存处共振敲击，钩581。"
+      }
+    ]
+  },
+  "foreshadow": {
+    "F001": {
+      "id": "F001",
+      "importance": "高",
+      "planned_resolution_chapter": null,
+      "planted_chapter": 1,
+      "status": "已埋",
+      "summary": "熔炉来历不明，草图陌生线与熔炉太合身令人不安",
+      "updated_chapter": 15
+    },
+    "F002": {
+      "id": "F002",
+      "importance": "高",
+      "planned_resolution_chapter": null,
+      "planted_chapter": 1,
+      "status": "已埋",
+      "summary": "忒提斯养育之恩，承诺已记账本第一页，日后她会为儿子阿喀琉斯求铠甲",
+      "updated_chapter": 12
+    },
+    "F003": {
+      "id": "F003",
+      "importance": "高",
+      "planned_resolution_chapter": null,
+      "planted_chapter": 5,
+      "status": "已埋",
+      "summary": "天赋与权柄词条带原主残念，完整天赋残念强十倍，拆得越强背得越重",
+      "updated_chapter": 14
+    }
+  },
+  "imported_through_chapter": 0,
+  "last_committed_chapter": 580,
+  "schema_version": 4,
+  "state_revision": 584,
+  "timeline": {
+    "E401": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 401,
+      "id": "E401",
+      "objective_fact": "第401章《三下》他让三班人分开记时辰、风向与鹰影，敲击与鹰食供给三日全对齐，证据从传闻变成可复核的数据",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 401,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 401
+    },
+    "E402": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 402,
+      "id": "E402",
+      "objective_fact": "第402章《铜羽》他只触碰羽根外侧测反应，熔炉浮起残缺的御风感，证明材料来自高空造物且沾过余烬",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 402,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 402
+    },
+    "E403": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 403,
+      "id": "E403",
+      "objective_fact": "第403章《失踪者》他当众念清驮运路线与抚恤记录，家属拿到补查文书，登记席排起长队补旧单",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 403,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 403
+    },
+    "E404": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 404,
+      "id": "E404",
+      "objective_fact": "第404章《私货》他请市集众人当场过秤验封，私货暗记与工坊封条逐项分开，三车货当场放行",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 404,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 404
+    },
+    "E405": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 405,
+      "id": "E405",
+      "objective_fact": "第405章《鹰食》他按旧例称重留底，改道只换路线与时辰，鹰照常取食，锁链方向的巡逻人第一次没有挨啄",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 405,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 405
+    },
+    "E406": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 406,
+      "id": "E406",
+      "objective_fact": "第406章《绕圈》他把鹰影、风口与车辙叠在同一张图上，避开的正是旧战场余烬气息最重的一段山坳",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 406,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 406
+    },
+    "E407": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 407,
+      "id": "E407",
+      "objective_fact": "第407章《铜铃》他只问铜铃出库记录，队长查册发现三日前有人借走未还，神殿内部先乱了阵脚",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 407,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 407
+    },
+    "E408": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 408,
+      "id": "E408",
+      "objective_fact": "第408章《连笔》雅典娜以查失踪人口为由封存废纸，练字纸上找到同一连笔的草稿，线索指向行会会长的小儿子",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 408,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 408
+    },
+    "E409": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 409,
+      "id": "E409",
+      "objective_fact": "第409章《泄密》他当众拔掉一半木桩改走对岸滩涂，水力稍差却避开坐地起价，地主的牌子挂了三日无人问",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 409,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 409
+    },
+    "E410": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 410,
+      "id": "E410",
+      "objective_fact": "第410章《船坞》他把船坞租金、学徒名额与渔具维修价逐项念明，年轻人当场算出自家省下的钱，堵路的人散了大半",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 410,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 410
+    },
+    "E411": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 411,
+      "id": "E411",
+      "objective_fact": "第411章《邀约》他回函只接受公开价牌与先付定金，祭典供货照接，定价权不让",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 411,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 411
+    },
+    "E412": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 412,
+      "id": "E412",
+      "objective_fact": "第412章《压价》他让分厂改用回收料与海底料混配，验货强度照旧，行会低价货反而被商人抢去囤积",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 412,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 412
+    },
+    "E413": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 413,
+      "id": "E413",
+      "objective_fact": "第413章《夜班表》他只派傀儡守外围记录车辙与时辰，三夜数据攒满，马车路线与旧战场驿道重合",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 413,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 413
+    },
+    "E414": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 414,
+      "id": "E414",
+      "objective_fact": "第414章《缺页》雅典娜提出先封账本再办祭典，工坊供货照常，查账时辰写进决议，贵族找不到反对的理由",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 414,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 414
+    },
+    "E415": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 415,
+      "id": "E415",
+      "objective_fact": "第415章《求援》他验过毒蚀痕迹，开出以蛇毒样本与猎队护送换新护臂的价，信使当场按下手印",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 415,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 415
+    },
+    "E416": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 416,
+      "id": "E416",
+      "objective_fact": "第416章《蛇颈》他指挥众人用石灰与冷铁槽隔离，亲手触碰蛇颈断口，拆出完整低阶的再生·残缺天赋",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 416,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 416
+    },
+    "E417": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 417,
+      "id": "E417",
+      "objective_fact": "第417章《再生》他当众立规矩，完整天赋先测残念衰减，伤员用药照旧，词条不拿人命试",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 417,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 417
+    },
+    "E418": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 418,
+      "id": "E418",
+      "objective_fact": "第418章《多一钱》他把称重、温度与敲击时辰并册，发现增重与鹰食供给同刻发生，线索与样品匣敲击并成一条",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 418,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 418
+    },
+    "E419": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 419,
+      "id": "E419",
+      "objective_fact": "第419章《喂食》他反问神殿保管的封存册敢不敢公开，代表拿不出旧例，封存物继续留工坊双锁",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 419,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 419
+    },
+    "E420": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 420,
+      "id": "E420",
+      "objective_fact": "第420章《石片》他核对环数与松动数据，石片记的正是第七环，传信渠道成立却不能硬闯",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 420,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 420
+    },
+    "E421": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 421,
+      "id": "E421",
+      "objective_fact": "第421章《旧记号》他把记号与供给改道数据交叉核对，确认传信人懂旧约，决定只回送食物与药品不回送工具",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 421,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 421
+    },
+    "E422": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 422,
+      "id": "E422",
+      "objective_fact": "第422章《联名》他公开目录的类别与数量，编号与位置留册，贵族拿到交代，底牌仍在双锁后",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 422,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 422
+    },
+    "E423": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 423,
+      "id": "E423",
+      "objective_fact": "第423章《下海》他摊开材料账，海底料只占三成且价钱照牌，工匠头领当场续了供货约",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 423,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 423
+    },
+    "E424": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 424,
+      "id": "E424",
+      "objective_fact": "第424章《胚料》他翻开账本第一页，恩情与料钱分列，承诺当面重申，胚料继续封存等她开口那日",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 424,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 424
+    },
+    "E425": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 425,
+      "id": "E425",
+      "objective_fact": "第425章《欧律诺墨》他把目录公开的边界讲清，她收回海印并交出联名发起人的名单",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 425,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 425
+    },
+    "E426": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 426,
+      "id": "E426",
+      "objective_fact": "第426章《名单》他决定祭典照常供货，证据分三处封存，角力摆到明面反而好算账",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 426,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 426
+    },
+    "E427": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 427,
+      "id": "E427",
+      "objective_fact": "第427章《验货官》他接受加刻却要求价牌同刻工坊编号，验货官请示半日后点头",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 427,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 427
+    },
+    "E428": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 428,
+      "id": "E428",
+      "objective_fact": "第428章《祭器响》他当众拆开外层查验，敲击来自祭器与余烬碎矿同仓共振，碎矿正是行会低价货混入的",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 428,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 428
+    },
+    "E429": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 429,
+      "id": "E429",
+      "objective_fact": "第429章《大祭司》他交出数据副本，正本封存，祭典照常，神殿欠工坊一个人情写进登记册",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 429,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 429
+    },
+    "E430": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 430,
+      "id": "E430",
+      "objective_fact": "第430章《鹰过城》他站在价牌下不动，鹰爪下垂着回送包裹的空绳结，传信渠道在众目睽睽下跑通",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 430,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 430
+    },
+    "E431": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 431,
+      "id": "E431",
+      "objective_fact": "第431章《站位》她只说祭器验货合规，话短却够分量，贵族联名的气势散了大半",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 431,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 431
+    },
+    "E432": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 432,
+      "id": "E432",
+      "objective_fact": "第432章《内廷印》他回函只谈祭器验货与价牌规矩，不提母子旧账，文书礼数周全得挑不出错",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 432,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 432
+    },
+    "E433": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 433,
+      "id": "E433",
+      "objective_fact": "第433章《账房》他只给轮值与消耗数据，核心手法留册不外传，账房算完账承认工坊没虚报神火",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 433,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 433
+    },
+    "E434": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 434,
+      "id": "E434",
+      "objective_fact": "第434章《五下》他对照鹰食新时辰，五下对应供给加量，山上在给锁链方向加餐，封存物只是共振放大",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 434,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 434
+    },
+    "E435": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 435,
+      "id": "E435",
+      "objective_fact": "第435章《加餐》他按加量后的时辰重排回送，药品加倍，工具仍不回送，边界守住",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 435,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 435
+    },
+    "E436": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 436,
+      "id": "E436",
+      "objective_fact": "第436章《松一环》他改用傀儡接力传信，人不进巡逻圈，数据照样回册",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 436,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 436
+    },
+    "E437": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 437,
+      "id": "E437",
+      "objective_fact": "第437章《药品》他验药无毒后登记来源不明，药品照转锁链方向，人情账记在无名页",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 437,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 437
+    },
+    "E438": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 438,
+      "id": "E438",
+      "objective_fact": "第438章《点火》第一批船钉当场验货，弯折不断，价牌挂上墙，订单排到两个月后",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 438,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 438
+    },
+    "E439": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 439,
+      "id": "E439",
+      "objective_fact": "第439章《挡毒》可替换外层当场换下，猎队靠傀儡与火攻逼退蛇群，装备命脉的账又兑现一笔",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 439,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 439
+    },
+    "E440": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 440,
+      "id": "E440",
+      "objective_fact": "第440章《同行看锁》他照常走驿站路线，数据当面摊开，她看完只问代价付了多少",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 440,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 440
+    },
+    "E441": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 441,
+      "id": "E441",
+      "objective_fact": "第441章《记账》他把锁链账副本分三处封存，应对质询的文书提前备好",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 441,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 441
+    },
+    "E442": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 442,
+      "id": "E442",
+      "objective_fact": "第442章《召见令》他当众登记召见时辰与随行名单，账本副本留城邦，轻装上山",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 442,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 442
+    },
+    "E443": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 443,
+      "id": "E443",
+      "objective_fact": "第443章《问账》他抱着五册副本入殿，价牌与代价逐项摊开，先算账后谈人",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 443,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 443
+    },
+    "E444": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 444,
+      "id": "E444",
+      "objective_fact": "第444章《价牌还挂》他答价牌照挂，账照算，赫拉点头离去，没有多余的话",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 444,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 444
+    },
+    "E445": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 445,
+      "id": "E445",
+      "objective_fact": "第445章《见证人》他签字前先问代价，她说代价她自己付，文书落印",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 445,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 445
+    },
+    "E446": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 446,
+      "id": "E446",
+      "objective_fact": "第446章《报名》他按规矩收下报名表，考核照常，身份不加分也不扣分",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 446,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 446
+    },
+    "E447": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 447,
+      "id": "E447",
+      "objective_fact": "第447章《盘点》他逐册对账，代价栏逐项念明，质询被数据一一顶回，雅典娜以见证人身份确认无误",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 447,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 447
+    },
+    "E448": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 448,
+      "id": "E448",
+      "objective_fact": "第448章《常驻》他答应常驻，条件是常驻者也守价牌与登记规矩，监视与被监视同册记录",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 448,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 448
+    },
+    "E449": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 449,
+      "id": "E449",
+      "objective_fact": "第449章《补账》他登记药品来源为常驻者补账，人情记无名页，规矩与人情分开算",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 449,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 449
+    },
+    "E450": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 450,
+      "id": "E450",
+      "objective_fact": "第450章《合册》他提笔签字，雅典娜以见证人落印，工业网、锁链、英雄、压制、余烬五线合册",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 450,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 450
+    },
+    "E451": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 451,
+      "id": "E451",
+      "objective_fact": "第451章《回音》合册当夜封存库两声敲击后久久无第三声，他压住回敲冲动，次日以惰性铜板、空匣与样品匣三方对照做静置测试，常驻巡逻队长全程在场逐项登记",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 451,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 451
+    },
+    "E452": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 452,
+      "id": "E452",
+      "objective_fact": "第452章《移匣》将封存样品移入新匣、旧匣留原地，敲击随材料走，证明显残念共振；他以神火压制躁动，左腿发烫，主动停掉一炉已排订单赔付定金",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 452,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 452
+    },
+    "E453": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 453,
+      "id": "E453",
+      "objective_fact": "第453章《队长》常驻巡逻队长正式入驻工坊（命名注：队长名「奥瑞斯」，与已有「塞琉斯」区分，勿混用）；他对锁链行旧礼源于早年巡逻同伴死于鹰食改道事故；双方互换登记册、划定可看与不可看的边界",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 453,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 453
+    },
+    "E454": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 454,
+      "id": "E454",
+      "objective_fact": "第454章《驿站》锁链驿站供给账送达工坊核对，鹰食、巡逻、药品三本账的时辰互相错位；克洛伊与奥瑞斯逐行对表，找出一处可合法调整的换班空窗",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 454,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 454
+    },
+    "E455": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 455,
+      "id": "E455",
+      "objective_fact": "第455章《回敲》借换班空窗以小傀儡隔墙回敲一下，封存样品残念短暂安静，远处鹰群改道；普罗米修斯因果改道迈出小步，代价为熔炉躁动且常驻记录须如实上报",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 455,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 455
+    },
+    "E456": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 456,
+      "id": "E456",
+      "objective_fact": "第456章《季报》第一次季度报账，常驻审计查出海底供货一笔真实差额，源于潮汐损耗未单列；他当场认账，补列损耗栏并自罚停一单，雅典娜只讲账理不护短",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 456,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 456
+    },
+    "E457": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 457,
+      "id": "E457",
+      "objective_fact": "第457章《第五城》第五城选址在水源、炭路、码头三处候选间抉择，贵族抬地价、行会怕抢活；他公开测算后选次优地，付更高运费换工坊自治",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 457,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 457
+    },
+    "E458": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 458,
+      "id": "E458",
+      "objective_fact": "第458章《价牌》价牌挂进第五城，本地铁匠围堵怕压价；他公布等级价与学徒名额，本地匠人可考级入网，明确拒绝低价倾销",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 458,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 458
+    },
+    "E459": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 459,
+      "id": "E459",
+      "objective_fact": "第459章《学校》工匠学校在第五城招生，寡妇、伤残老兵、贵族庶子同场考手稳；神殿质疑出身，他以盲考编号回应，只认手上的活",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 459,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 459
+    },
+    "E460": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 460,
+      "id": "E460",
+      "objective_fact": "第460章《点火》第五城首炉点火，硫井水经沉淀过滤处理，炭质不稳致首批胚料开裂；查明本地炭商以次充好且工坊验收有疏漏，双方担责、改验收规矩",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 460,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 460
+    },
+    "E461": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 461,
+      "id": "E461",
+      "objective_fact": "第461章《猎队》沼泽边猎披甲毒兽，傀儡探路、护具挡毒牙，伤员靠药品与抚恤活命，完整尸体运回",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 461,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 461
+    },
+    "E462": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 462,
+      "id": "E462",
+      "objective_fact": "第462章《拆毒》亲手触碰拆出完整低阶天赋【避毒·完整】，残念污染升级，鼻血幻听；守匣人手抖，改短班次付工钱",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 462,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 462
+    },
+    "E463": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 463,
+      "id": "E463",
+      "objective_fact": "第463章《护臂》赫拉克勒斯带裂护臂回来，毒液腐蚀数据齐全；免费修换实测记录，他留猎队训练一天",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 463,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 463
+    },
+    "E464": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 464,
+      "id": "E464",
+      "objective_fact": "第464章《下海》回海底见忒提斯，恩情账第一页，铠甲胚料讨论；她只问儿子将来求甲时他是否亲手打",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 464,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 464
+    },
+    "E465": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 465,
+      "id": "E465",
+      "objective_fact": "第465章《海价》欧律诺墨与海族工匠谈入网，材料价牌、损耗、潮汐排程；给海底自治席位",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 465,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 465
+    },
+    "E466": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 466,
+      "id": "E466",
+      "objective_fact": "第466章《祭器》神殿订祭器，祭司懂行，要求纯度与工期；公开验货胜在稳定，祭司提维修价牌试点",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 466,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 466
+    },
+    "E467": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 467,
+      "id": "E467",
+      "objective_fact": "第467章《水权》贵族凭旧契约卡第五城水权；买废弃引水渠雇本地人修，成本高绕开垄断",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 467,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 467
+    },
+    "E468": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 468,
+      "id": "E468",
+      "objective_fact": "第468章《夜谈》行会会长夜谈，怕工坊也怕神殿贵族两头压；达成考级互认、最低价底线、学徒流动规矩",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 468,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 468
+    },
+    "E469": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 469,
+      "id": "E469",
+      "objective_fact": "第469章《毕业》工匠学校首届毕业，凡人学徒拿等级牌与工钱，雅典娜亲眼看改命；毕业生被贵族挖角",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 469,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 469
+    },
+    "E470": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 470,
+      "id": "E470",
+      "objective_fact": "第470章《常驻报》奥瑞斯季度常驻报告送山上，内容真实：工业网扩、敲击、锁链空窗；宙斯回批不禁扩张但加审计与召见预警",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 470,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 470
+    },
+    "E471": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 471,
+      "id": "E471",
+      "objective_fact": "第471章《赫尔墨斯》常驻报告递上山后，信使神按约登门，笑谈间逐项探问工业网规模天花板——城邦数、傀儡存量、猎队编制；主角迎谈判，条件唯有一条：所有承诺写进条文、盖印存档",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 471,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 471
+    },
+    "E472": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 472,
+      "id": "E472",
+      "objective_fact": "第472章《还价》条文逐条过：季度报账、常驻审计、危险材料登记三项主角点头；规模天花板一项推回，交换筹码摆上桌——城邦灾后抢修包干、军需供货给优先价",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 472,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 472
+    },
+    "E473": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 473,
+      "id": "E473",
+      "objective_fact": "第473章《赴站》队伍启程去锁链驿站核供给改革，路上过补给点、撞上巡逻换班；奥瑞斯同行，守旧礼的缘由在界石前再揭一层",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 473,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 473
+    },
+    "E474": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 474,
+      "id": "E474",
+      "objective_fact": "第474章《鹰食》主角按驿站规矩调整鹰食供给量与巡逻时辰，全部走登记流程，合法合规地给崖上那位留出恢复空窗；隔崖对话，对方提醒改道切莫改成另一副枷锁",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 474,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 474
+    },
+    "E475": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 475,
+      "id": "E475",
+      "objective_fact": "第475章《第七环》第七环松动一格的证据当场落地，量具、拓印、见证人齐备；代价随即找上门——样品残念回涌、神火透支、工坊停工三日",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 475,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 475
+    },
+    "E476": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 476,
+      "id": "E476",
+      "objective_fact": "第476章《余烬片》停工三日里查火纹鳞来历，与引水渠挖出的青铜片比对纹路、材质、残温，确认同源；提坦余烬线推进一格，主角只登记封存，拒绝贪拆",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 476,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 476
+    },
+    "E477": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 477,
+      "id": "E477",
+      "objective_fact": "第477章《伏击》猎队运料途中遭拾荒团伏击，对方摸清傀儡关节与能源弱点；靠预备路线与新护具反制，俘虏供出买家只问旧战场图",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 477,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 477
+    },
+    "E478": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 478,
+      "id": "E478",
+      "objective_fact": "第478章《守厂》第五城分厂夜里遭纵火试探，守厂傀儡与学徒消防演练立功，火势压在料棚外；查明贵族管事雇人，贵族本人出面切割并赔偿，主角留后手",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 478,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 478
+    },
+    "E479": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 479,
+      "id": "E479",
+      "objective_fact": "第479章《回涌》污染回涌夜，主角幻听前世锻锁声，雅典娜守夜只递水、记时辰，守住分寸；主角在清醒间隙摸出压制新法雏形——残念分时段封存",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 479,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 479
+    },
+    "E480": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 480,
+      "id": "E480",
+      "objective_fact": "第480章《二季报》第二季度报账审计开场，扩张、成本、伤亡、抚恤全摊开在长案上；审计官逐项挑刺挑不出大错，工业网观察期获延续",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 480,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 480
+    },
+    "E481": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 481,
+      "id": "E481",
+      "objective_fact": "第481章《英雄账》二季报通过后山上审计索要英雄装备账，想把英雄装备收归神殿统一调度；他摆出赫拉克勒斯契约、维修记录与实测数据，以自愿签约和所有权归使用者顶住，代价是英雄线账目从此季度公开、维修排程受审计抽查",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 481,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 481
+    },
+    "E482": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 482,
+      "id": "E482",
+      "objective_fact": "第482章《胚甲》忒提斯铠甲胚料开锻前准备：神铁残词条与海底材料拼接试验，第一炉拼接开裂报废，付料记账；只做胚、只试拼接，离交付还隔着整套锻打与试穿",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 482,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 482
+    },
+    "E483": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 483,
+      "id": "E483",
+      "objective_fact": "第483章《海猎》海底猎队与青铜蟹协同猎低阶海兽，完整天赋拆解只取低阶天赋用于护具，残念代价以压制轮值与封存分时承担；猎获护具当场试穿挡住毒刺",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 483,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 483
+    },
+    "E484": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 484,
+      "id": "E484",
+      "objective_fact": "第484章《分校》学校分校由首届毕业生任教，家长质疑教学质量，公开考核定级：毕业生教师与老匠人同场授课、学生作品盲评；凡人教师站上讲台，代价是分校前两季学费减免、总校派督学",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 484,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 484
+    },
+    "E485": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 485,
+      "id": "E485",
+      "objective_fact": "第485章《诉讼》贵族以地契与税额起诉第五城，证据真实有力；他认下部分旧税，分期偿付，换长期契约与水权确认；代价是现金流吃紧、两处扩厂推迟",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 485,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 485
+    },
+    "E486": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 486,
+      "id": "E486",
+      "objective_fact": "第486章《验货日》公开验货：工坊工具、行会工具、神殿旧器同场耐久测试，胜负分项，行会锉刀一项更好，他当场按价采购并挂牌说明；代价是采购支出与自家短板公开",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 486,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 486
+    },
+    "E487": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 487,
+      "id": "E487",
+      "objective_fact": "第487章《神殿价》神殿维修价牌试点，祭司与工坊共同定价，祭品损耗透明化触动既得利益，中间人施压；祭司顶住压力保住价牌，代价是祭司被调离肥缺、试点范围缩小",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 487,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 487
+    },
+    "E488": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 488,
+      "id": "E488",
+      "objective_fact": "第488章《纠错》山上使者当众误述工业网数据，雅典娜公开纠正事实，逐项报出正确数字，不讲私情；立场松动明显，只到同行；代价是她回山要面对质询，他欠下公开的人情账",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 488,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 488
+    },
+    "E489": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 489,
+      "id": "E489",
+      "objective_fact": "第489章《锁链信》普罗米修斯经鹰传回石片，警告宙斯在拟禁令、余烬借旧战场图找路；他决定提前囤料与分散封存，代价是囤料占用现金、分散封存增加守值人手",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 489,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 489
+    },
+    "E490": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 490,
+      "id": "E490",
+      "objective_fact": "第490章《静默》封存库敲击停了，样品变冷，众人反而不安；排查发现残念转入分时封存的傀儡核心，压制法意外进阶但风险未知；代价是傀儡核心隔离观察、压制轮值加倍",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 490,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 490
+    },
+    "E491": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 491,
+      "id": "E491",
+      "objective_fact": "第491章《换防》常驻席位轮换，继任审计官吕西马科斯到任，账目功底扎实、立场强硬；奥瑞斯交接时主动呈上历年巡逻旧账，两人以职业规矩互相致意。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 491,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 491
+    },
+    "E492": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 492,
+      "id": "E492",
+      "objective_fact": "第492章《突查》吕西马科斯清晨突查账房，揪出一笔材料款与入库单对不上，线索指向工坊内部经手人；主角拒绝全线停工，改为冻结涉事批次、其余产线照常，自查与审计并行。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 492,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 492
+    },
+    "E493": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 493,
+      "id": "E493",
+      "objective_fact": "第493章《反查》反查查清贵族账房欧多罗斯以塔索斯家人债务相胁，逼他改单套款；塔索斯认错受罚，家人获工坊庇护与债务重谈，账房漏洞补上双人复核；贵族切割欧多罗斯，主角留存全部证据副本。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 493,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 493
+    },
+    "E494": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 494,
+      "id": "E494",
+      "objective_fact": "第494章《投产》第五城分厂三条产线全面开工，农具、船钉、护具同日出货，本地雇工与墙上价牌逐项兑现；利润摊薄、炭路吃紧的代价摆上季报。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 494,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 494
+    },
+    "E495": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 495,
+      "id": "E495",
+      "objective_fact": "第495章《赫拉信》赫拉遣使者送来亲笔信，措辞体面克制，问金椅旧账如何了结、工坊规矩凭何立住，并提醒山上风向渐紧；母子之间只算冷账，场面保持体面。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 495,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 495
+    },
+    "E496": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 496,
+      "id": "E496",
+      "objective_fact": "第496章《回信》主角回信只谈账目与规矩，附价牌拓印与季报摘要，措辞平直；雅典娜读完判断此信会在山上引起争论；赫拉随后回赠一段旧金链残段，主角登记封存、拒绝拆解。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 496,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 496
+    },
+    "E497": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 497,
+      "id": "E497",
+      "objective_fact": "第497章《旧金》旧金链残段勾起出生闪回，他压住拆解冲动，将其登记为冷账物证单独封存；熔炉中陌生手影再度浮现，只埋不揭。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 497,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 497
+    },
+    "E498": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 498,
+      "id": "E498",
+      "objective_fact": "第498章《分核》污染压制新法实测——残念分核封存进多只傀儡核心轮值看守，压制有效；副作用是傀儡行动出现短暂迟滞，成本与风险逐项登记入册。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 498,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 498
+    },
+    "E499": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 499,
+      "id": "E499",
+      "objective_fact": "第499章《禁令稿》赫尔墨斯携禁令草稿来探口风，草稿拟限制新城入网、要求英雄装备登记、危险材料上缴；主角逐条还价，雅典娜指出草稿与已签条文的冲突处。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 499,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 499
+    },
+    "E500": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 500,
+      "id": "E500",
+      "objective_fact": "第500章《五百》五百章节点盘点工业网——入网城邦、分厂、工匠学校、猎队、价牌、季报与常驻审计逐项成形；锁链方向敲击三下得到回应；雅典娜决定明日同行去听禁令宣读；正式禁令送达，火漆为宙斯印。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 500,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 500
+    },
+    "E501": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 501,
+      "id": "E501",
+      "objective_fact": "第501章《宣读》辰时议事厅正式宣读禁令，宙斯印火漆当众验封拆读三条；宣读神使带审计副手有备而来，逐字留痕；雅典娜同行只讲条文道理；赫菲斯托斯先听完、签收、再摆已签条文与五百页盘点册，要求逐条议。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 501,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 501
+    },
+    "E502": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 502,
+      "id": "E502",
+      "objective_fact": "第502章《第一条》逐条还价第一条新城入网限制：神使守暂停令，主角摆邻城已递文书、五城民生数据与炭路码头投入，谈出过渡期——已递文书者照规矩审、新递者排队待定，第六城暂缓；神使换得书面承诺与审结期限。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 502,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 502
+    },
+    "E503": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 503,
+      "id": "E503",
+      "objective_fact": "第503章《登记》第二条英雄装备登记还价：主角当场应下并亮出现成登记册，神使与审计副手追问威力分级与持有者核验，主角以副本三处、去向登记与猎队护具账回应，谈成登记格式与核验抽查；代价是装备账向山上开放副本、接受抽查。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 503,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 503
+    },
+    "E504": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 504,
+      "id": "E504",
+      "objective_fact": "第504章《托管》第三条危险材料上缴最难谈：神使守上缴令，主角与雅典娜以已签条文、压制法运行记录、吕西马科斯常驻记录与运输风险账谈托管——材料封存工坊、审计常驻、双锁双签、山上随时查；神使换得托管库升级与季度复核。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 504,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 504
+    },
+    "E505": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 505,
+      "id": "E505",
+      "objective_fact": "第505章《落印》附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文程序、审计扩员只查账不干产线；过渡期、登记、托管逐项签认，第六城暂缓写明；禁令正式落地，工坊照常开工。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 505,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 505
+    },
+    "E506": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 506,
+      "id": "E506",
+      "objective_fact": "第506章《造册》登记造册现场：猎队队长携装备首批核验，持有者留印、实测双写、审计抽查流程当众走通；扩员审计到岗磨合，查账不干产线落到实处。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 506,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 506
+    },
+    "E507": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 507,
+      "id": "E507",
+      "objective_fact": "第507章《托管库》危险材料托管库升级动工：双锁交接、墙体加厚、值守加倍，压制照常；审计全程在场登记，施工与压制互不干扰；夜里敲击异动照册登记平息。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 507,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 507
+    },
+    "E508": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 508,
+      "id": "E508",
+      "objective_fact": "第508章《挡回》行会与神殿借禁令施压，要求停供行会外工匠、祭器加价、装备优先供应；主角以细则、价牌与登记册合规挡回，审计在场作证，施压方有算盘有退路，谈成照规矩排队。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 508,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 508
+    },
+    "E509": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 509,
+      "id": "E509",
+      "objective_fact": "第509章《价牌照常》禁令落地后的日常：学徒上课、工匠赶工、价牌照常、审查队出发、审计查账与产线并行；民生小事里见规矩运转，人物口语对话推进。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 509,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 509
+    },
+    "E510": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 510,
+      "id": "E510",
+      "objective_fact": "第510章《审计下》工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁令执行账；雅典娜同行看运转，只讲条文；山上复核信到，定下复核时辰。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 510,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 510
+    },
+    "E511": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 511,
+      "id": "E511",
+      "objective_fact": "第511章《敲击成律》禁令过渡期首月，锁链敲击连成规律，傀儡记号音往来成固定问答；主角只探不硬救，命克洛伊把时辰、间隔、回应编成律表，吕西马科斯旁观登记。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 511,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 511
+    },
+    "E512": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 512,
+      "id": "E512",
+      "objective_fact": "第512章《鹰迟》鹰食时辰异动，鹰来早又迟疑盘旋，锁链敲击借隙多传一组记号；主角登记异动与当夜五城炉火分布的对应，提出改道猜想。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 512,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 512
+    },
+    "E513": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 513,
+      "id": "E513",
+      "objective_fact": "第513章《炉火图》五城工匠炉火与人间火种分布绘成一图，改道路径显形：火越旺处因果线越偏；主角定小步试点，调夜班炉次而非加码神力。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 513,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 513
+    },
+    "E514": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 514,
+      "id": "E514",
+      "objective_fact": "第514章《猎队归》猎队材料线推进，带回锁链纹兽骨与新材料，护具损耗与抚恤当场结算；兽骨纹路与敲击律表互证，材料入托管登记。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 514,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 514
+    },
+    "E515": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 515,
+      "id": "E515",
+      "objective_fact": "第515章《改道账》试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登记，拒绝扩大试点，锁链线转入长期账。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 515,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 515
+    },
+    "E516": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 516,
+      "id": "E516",
+      "objective_fact": "第516章《命脉》赫拉克勒斯亲至谈装备命脉：护具与武器维护契约，英雄本人开条件、验工艺、拒人情价；主角以价牌与维护周期应答，投资兑现开局。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 516,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 516
+    },
+    "E517": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 517,
+      "id": "E517",
+      "objective_fact": "第517章《契约》维护契约逐条落字：交付节点、维护周期、损坏分级、登记配合、违约条款；赫拉克勒斯亲改两条，主角让步有价，契约三方副本。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 517,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 517
+    },
+    "E518": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 518,
+      "id": "E518",
+      "objective_fact": "第518章《登记》装备登记禁令下合规核验：逐件编号、材料来源、维护记录全摆明，吕西马科斯突查式核验，主角以托管副本与季报互证过关。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 518,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 518
+    },
+    "E519": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 519,
+      "id": "E519",
+      "objective_fact": "第519章《截胡》贵族以双倍价与人情截胡装备，契约违约条款与登记去向双挡，赫拉克勒斯亲自表态守约；贵族体面退场，转求入网谈判。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 519,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 519
+    },
+    "E520": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 520,
+      "id": "E520",
+      "objective_fact": "第520章《交付》装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改道与英雄两线同夜推进，贵族入网帖送到。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 520,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 520
+    },
+    "E521": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 521,
+      "id": "E521",
+      "objective_fact": "第521章《回海》禁令宣读后过渡期托管下五城运转，主角分公务私事下海见忒提斯，雅典娜同行到码头；海底重逢，提出只备铠甲胚、交付由她定。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 521,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 521
+    },
+    "E522": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 522,
+      "id": "E522",
+      "objective_fact": "第522章《选胚》料房私存选材：冷铁主材、鳞衬里、骨做筋；试拼小样词条只显半行，明确只做胚不交付、不刻名字，恩情与料价分账。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 522,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 522
+    },
+    "E523": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 523,
+      "id": "E523",
+      "objective_fact": "第523章《海账》裂纹定性为冷却太急；与欧律诺墨谈海底渠道报备、船期窗口、料目大类、海族工匠抚恤入册；巡查提前三日信到。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 523,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 523
+    },
+    "E524": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 524,
+      "id": "E524",
+      "objective_fact": "第524章《封胚》巡查提前仍先开炉：胸甲背甲两块胚成形、温砂慢冷却、三把钥匙封匣留海底，匣面只刻日期料目与未交付。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 524,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 524
+    },
+    "E525": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 525,
+      "id": "E525",
+      "objective_fact": "第525章《灯下》母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟滞过上限急报。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 525,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 525
+    },
+    "E526": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 526,
+      "id": "E526",
+      "objective_fact": "第526章《迟滞》回工坊治理迟滞：查载重与清晨规律，空载热身、载重分档、巡逻双组错开，成本单列备巡查；猎队风暴鳗脊骨夜到。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 526,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 526
+    },
+    "E527": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 527,
+      "id": "E527",
+      "objective_fact": "第527章《轮值》核心轮换表：六核三班、上岗休整各四时辰、交接签字、看守夜班加钱；雅典娜定明早巡查同行。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 527,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 527
+    },
+    "E528": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 528,
+      "id": "E528",
+      "objective_fact": "第528章《躁动》托管首轮巡查实测过关（压制与海底渠道）；夜里电激残念躁动实测，定拆解时核心远离、停产半日。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 528,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 528
+    },
+    "E529": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 529,
+      "id": "E529",
+      "objective_fact": "第529章《拆解》风暴鳗脊骨拆解守熔炉四条：触碰拆解、槽位相克、神火消耗、残念污染；半行带电词条入槽不跳档，护具升级供猎队。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 529,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 529
+    },
+    "E530": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 530,
+      "id": "E530",
+      "objective_fact": "第530章《入账》压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、冷铁边角料记恩情栏；锁链敲击回应。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 530,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 530
+    },
+    "E531": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 531,
+      "id": "E531",
+      "objective_fact": "第531章《价牌席》禁令过渡期登记窗口开启，城邦工匠行会借「合规审查」要求价牌改价须经行会副署，意图夺回定价话语权；赫菲斯托斯以公开账与旧契约挡回副署权，让出一席审计观察席作代价。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 531,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 531
+    },
+    "E532": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 532,
+      "id": "E532",
+      "objective_fact": "第532章《祭器份》神殿借禁令中「祭器登记」条款要求祭器专营、工坊祭器须经神殿验印方可出售；主角以信众实际购买账与旧供货契约挡回专营，让出三成神殿验印份额并承担验印工时。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 532,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 532
+    },
+    "E533": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 533,
+      "id": "E533",
+      "objective_fact": "第533章《入股书》三家贵族借登记过渡期资金审查，要求入股分厂换取「合规担保」；主角拒绝股权，改以公开账抵押的定息借贷应对，代价是利息高于市价且贵族得审计查阅权。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 533,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 533
+    },
+    "E534": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 534,
+      "id": "E534",
+      "objective_fact": "第534章《自治票》行会、神殿、贵族三方文书措辞雷同，联手以登记截止日施压，要求三项让步打包通过；主角启动工匠自治投票与分厂联署，以契约程序逐项拆包，代价是过渡期产能让出一成排程给合规改造。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 534,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 534
+    },
+    "E535": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 535,
+      "id": "E535",
+      "objective_fact": "第535章《合规约》合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价牌、祭器公开线、分厂股权三条红线写入约文；各方各得一口、各让一步，过渡期运转落定。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 535,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 535
+    },
+    "E536": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 536,
+      "id": "E536",
+      "objective_fact": "第536章《残段》旧金料箱经材料渠道流入工坊，其中一段金链残段纹路与冷账一号拓印吻合；主角按规矩登记、称重、溯源，查明经手链条止于一家旧货商，来源栏空白。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 536,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 536
+    },
+    "E537": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 537,
+      "id": "E537",
+      "objective_fact": "第537章《残念》残段为市面购入的无主旧料，符合拆解规矩；主角只拆一节验词条，残念碎片涌入——赫拉多年间命人修补、称重、封存这条链的画面一闪而过，他当场停手封存余段。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 537,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 537
+    },
+    "E538": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 538,
+      "id": "E538",
+      "objective_fact": "第538章《定价》山上中间人闻讯上门，愿以十倍金价回购残段、要求不登记；主角按旧金牌价定价、坚持登记入账，体面与定价当面相撞，中间人带价而回。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 538,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 538
+    },
+    "E539": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 539,
+      "id": "E539",
+      "objective_fact": "第539章《冷账》付款凭证按牌价一分不差，附条件：残段封存、不得展出、不得再拆；主角逐条回函——封存可以，条件须登记，价钱照牌、规矩照册，母子之间只剩账面往来。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 539,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 539
+    },
+    "E540": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 540,
+      "id": "E540",
+      "objective_fact": "第540章《双匣》修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角不追责、只登记，残段封入冷账二号匣，与一号匣并排，母子冷账暂告段落，线埋下不断。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 540,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 540
+    },
+    "E541": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 541,
+      "id": "E541",
+      "objective_fact": "第541章《供货契约》第六城代表在禁令限制下求入网被拒，转而签「供货契约不入网」——照价牌买货、自建仓房、自担运输，工坊只供货、供维修手册与培训名额；常驻审计逐条核对禁令原文，确认供货贸易在禁令条文之外，签字见证。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 541,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 541
+    },
+    "E542": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 542,
+      "id": "E542",
+      "objective_fact": "第542章《第一车货》第六城首批供货在途遇雨路断，靠工业网五城互供与水路备选方案改道送达；总厂一座炉检修，邻城分厂补货顶上，工业网韧性在实事里显形；第六城学徒抵达总厂入学。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 542,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 542
+    },
+    "E543": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 543,
+      "id": "E543",
+      "objective_fact": "第543章《季报上山》审计季报编制送山上——出货、雇工、工钱、利润、第六城供货契约与互供调度逐项入册，常驻审计签字封匣，赫尔墨斯携报上山；工坊内部为听证提前一月做准备，账目自查先行。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 543,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 543
+    },
+    "E544": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 544,
+      "id": "E544",
+      "objective_fact": "第544章《山上评估》季报在奥林匹斯议事殿宣读，宙斯一方评估工业网——雇工规模、五城互供、第六城供货变通、英雄装备登记逐项摆上台面；赫拉言辞克制而分量重，雅典娜以条文与事实说话；宙斯定下听证基调，明面摊牌临近。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 544,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 544
+    },
+    "E545": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 545,
+      "id": "E545",
+      "objective_fact": "第545章《锁链回应》听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山传来锁链环扣松动的回响；主角只登记、只探路，克制硬救冲动，听证名单定稿。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 545,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 545
+    },
+    "E546": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 546,
+      "id": "E546",
+      "objective_fact": "第546章《同行视察》雅典娜同行视察工匠学校与猎队抚恤册，亲眼看凡人工匠改命——首届毕业生当教习、猎队家属靠抚恤册立住、第六城学徒入学；她立场明显松动，主动提出听证时同行上山，只到非他不可的同行，不落点。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 546,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 546
+    },
+    "E547": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 547,
+      "id": "E547",
+      "objective_fact": "第547章《站在这一侧》视察下半场看产线、库房与封存库，神殿祭司当面质疑工业网侵夺祭器生意与神殿体面，雅典娜以条文与价牌事实回应，公开站到陈述人这一侧；行会与贵族闻风调整姿态。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 547,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 547
+    },
+    "E548": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 548,
+      "id": "E548",
+      "objective_fact": "第548章《过渡期将满》过渡期将满，市面出现抢购与观望，工坊以价牌不变、库存公示、契约照常稳住人心；五城分厂与第六城供货点同步贴出告示，听证前夜的准备逐项落定。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 548,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 548
+    },
+    "E549": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 549,
+      "id": "E549",
+      "objective_fact": "第549章《听证前夜》听证前夜山上议程传来——危险材料清单、英雄装备总册、第六城契约审查三项摆明；雅典娜夜来对条文，行会、神殿、贵族表态文书先后送到，博弈在明处展开；陈述人队伍整装。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 549,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 549
+    },
+    "E550": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 550,
+      "id": "E550",
+      "objective_fact": "第550章《五百五十》五百五十章节点盘点收束——五城入网、一城供货、学校猎队价牌季报审计逐项更新入册；陈述人队伍登山抵议事殿，雅典娜同行站在陈述人一侧，赫拉目光复杂克制；殿门开启，明面摊牌临近，强钩接第551章听证正式开场。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 550,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 550
+    },
+    "E551": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 551,
+      "id": "E551",
+      "objective_fact": "第551章《殿上定调》宙斯开场定调：先夸工业网之功，再把三项议程与定价权捆在一起试探底线；主角只答议程、不接招安话头，守住答话范围。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 551,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 551
+    },
+    "E552": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 552,
+      "id": "E552",
+      "objective_fact": "第552章《分核双锁》危险材料清单对质：分核封存、双锁双签、登记副本三处；山上质疑残念污染扩散，主角照册答压制记录并当殿认代价（迟滞、神火消耗、封存上限）。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 552,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 552
+    },
+    "E553": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 553,
+      "id": "E553",
+      "objective_fact": "第553章《只念条文》雅典娜只讲条文道理：逐条念禁令与合规记录，程序合规，不讲私情；诸神试探她立场，她以条文出处回绝。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 553,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 553
+    },
+    "E554": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 554,
+      "id": "E554",
+      "objective_fact": "第554章《总册与回信》英雄装备总册对质：赫拉克勒斯契约、装备命脉照册；山上质疑私结英雄，主角以契约价牌答，呈英雄本人回信文书表态独立。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 554,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 554
+    },
+    "E555": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 555,
+      "id": "E555",
+      "objective_fact": "第555章《冷账体面》赫拉体面发问：冷账与定价之争——价牌压低神殿祭器体面、工匠工钱抬高凡人身份；主角以账答账，不和解、不煽情。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 555,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 555
+    },
+    "E556": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 556,
+      "id": "E556",
+      "objective_fact": "第556章《供货不入网》第六城契约审查：供货不入网的条文依据逐条对质；行会、神殿、贵族表态文书当殿呈验，山上算动网代价。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 556,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 556
+    },
+    "E557": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 557,
+      "id": "E557",
+      "objective_fact": "第557章《册子说话》陈述人逐个说话：工匠代表工钱册、学徒代表作业本、猎队抚恤册、农会价牌抄本，凡人改命现场摆上殿。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 557,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 557
+    },
+    "E558": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 558,
+      "id": "E558",
+      "objective_fact": "第558章《收编与还价》宙斯抛收编方案：工业网归山上定价、设总管；主角还价守价牌自治，付代价接受核验队下山、审计扩员。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 558,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 558
+    },
+    "E559": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 559,
+      "id": "E559",
+      "objective_fact": "第559章《十日核验》听证休会核验：十日核验期、核验队名单当殿定下；山上各方各自盘算，队伍准备下山迎检。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 559,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 559
+    },
+    "E560": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 560,
+      "id": "E560",
+      "objective_fact": "第560章《下山随行》队伍下山，核验队随行；工坊迎检布置，锁链方向敲击新记号传来，钩561。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 560,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 560
+    },
+    "E561": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 561,
+      "id": "E561",
+      "objective_fact": "第561章《验货上产线》核验队进工坊查产线与价牌，核验官狄奥克勒斯上手掂敲量、抽查损耗与工时，现场验货对上价牌；工坊付配合停线抽检的产能代价。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 561,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 561
+    },
+    "E562": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 562,
+      "id": "E562",
+      "objective_fact": "第562章《学徒算账》核验队查工匠学校与学徒分账，学徒尼卡诺尔当场拨算盘算工钱、食宿、工具折旧与结余，凡人改命落在册页上；学校付公开分账细目的代价。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 562,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 562
+    },
+    "E563": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 563,
+      "id": "E563",
+      "objective_fact": "第563章《双锁双签》核验队查猎队抚恤册与危险材料托管，双锁双签当场实测开匣，残念敲击传出，压制代价显形在守匣人手上；主角付压制加码的神火代价。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 563,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 563
+    },
+    "E564": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 564,
+      "id": "E564",
+      "objective_fact": "第564章《表态与反悔》行会神殿借核验发难，先前表态文书有人兑现、有人反悔，工坊以合规条文与表态原件挡回；付排程让步代价，祭器档期后挪。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 564,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 564
+    },
+    "E565": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 565,
+      "id": "E565",
+      "objective_fact": "第565章《敲击新律》锁链敲击新律深化傀儡记号问答，鹰迟数据入册，供给改道小步推进，只探不硬救；主角付傀儡长途损耗与神火遥控代价。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 565,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 565
+    },
+    "E566": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 566,
+      "id": "E566",
+      "objective_fact": "第566章《守匣新规》污染压制迭代，分核轮值升级为错峰、短班与守匣新规，六只傀儡核心轮换加密；主角付神火透支代价，支架发烫、手抖入册。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 566,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 566
+    },
+    "E567": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 567,
+      "id": "E567",
+      "objective_fact": "第567章《照价交付》赫拉克勒斯新装备交付当场验货，契约照价结算，英雄表态只认契约不站队；工坊付赶工与保修承诺的成本代价。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 567,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 567
+    },
+    "E568": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 568,
+      "id": "E568",
+      "objective_fact": "第568章《海底胚料》忒提斯铠甲胚料海底复核，只备胚不交付，恩情与料钱分列两册，母子灯下对账；主角付胚料养护与神火封存代价。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 568,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 568
+    },
+    "E569": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 569,
+      "id": "E569",
+      "objective_fact": "第569章《报告成形》核验队内部算盘摊开，有人想压价收编、有人认账，吕西马科斯照实签字，报告成形封匣；主角付等待与信息不对称的代价。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 569,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 569
+    },
+    "E570": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 570,
+      "id": "E570",
+      "objective_fact": "第570章《鹰群异动》核验报告上山，听证复会通知到，锁链方向鹰群异动，敲击记号急促；主角付复会准备与改道加速抉择的代价。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 570,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 570
+    },
+    "E571": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 571,
+      "id": "E571",
+      "objective_fact": "第571章《核验宣读》听证复会，核验报告逐项宣读：五城价牌、库存、抚恤、季报数据照实；诸神各怀算盘，宙斯听完不置可否，裁定草案将出。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 571,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 571
+    },
+    "E572": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 572,
+      "id": "E572",
+      "objective_fact": "第572章《裁定草案》宙斯草案承认工业网合法，同时设扩张上限、设总管收编定价权；主角逐条还价，认审计认登记，守价牌自治。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 572,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 572
+    },
+    "E573": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 573,
+      "id": "E573",
+      "objective_fact": "第573章《条文与城》雅典娜公开讲定价规矩与城邦存续，只讲条文道理，站在陈述人一侧并肩，不落私人立场；诸神听进去了几分。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 573,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 573
+    },
+    "E574": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 574,
+      "id": "E574",
+      "objective_fact": "第574章《赫拉一句》赫拉一句定调：体面与价牌，冷账不和解；话里不给收编背书，宙斯顺势收回总管一条，改谈条件。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 574,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 574
+    },
+    "E575": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 575,
+      "id": "E575",
+      "objective_fact": "第575章《新规落印》新规矩落印：价牌自治保留、危险材料托管双锁、英雄装备登记、季报审计常驻、第六城入网开条件审核；代价逐项落账：军需优先价、危险材料抽查、产能份额让步。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 575,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 575
+    },
+    "E576": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 576,
+      "id": "E576",
+      "objective_fact": "第576章《贴墙》下山传令五城，新规矩贴墙公示，市面、行会、神殿各自适应；价牌照常，军需优先价先落到订单上。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 576,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 576
+    },
+    "E577": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 577,
+      "id": "E577",
+      "objective_fact": "第577章《审核启动》第六城入网审核启动，条件逐项核：价牌墙、学徒、抚恤、危险材料登记；城主与贵族各算各的账。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 577,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 577
+    },
+    "E578": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 578,
+      "id": "E578",
+      "objective_fact": "第578章《鹰食登记》锁链改道关键一步：鹰食供给在新规矩下合法登记，敲击回应清晰，普罗米修斯石片传新话；只探不硬救，长期账付下去。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 578,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 578
+    },
+    "E579": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 579,
+      "id": "E579",
+      "objective_fact": "第579章《首夜抽查》污染压制新规首夜：分核轮值与山上抽查并行，残念躁动被压下，轮值与材料代价入账。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 579,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 579
+    },
+    "E580": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 580,
+      "id": "E580",
+      "objective_fact": "第580章《五百八十》节点小盘点，新规矩首月运转逐项过账；夜半提坦余烬暗红矿石封存处共振敲击，钩581。",
+      "reader_knowledge": "读者跟进听证裁定、工业网、锁链与余烬局面",
+      "reveal_chapter": 580,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业明面摊牌",
+      "updated_chapter": 580
+    }
+  },
+  "wordcount_records": {
+    "401": {
+      "actual": 2213,
+      "body_sha256": "225ab410a62ae71a52a71095d35950ec3702be19b9998773757d66742f112289",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "402": {
+      "actual": 2132,
+      "body_sha256": "ac9faa0c4b79c030b79d909dbddc4b549ae58d4eb3556cf1543499ae1e6381ca",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "403": {
+      "actual": 2169,
+      "body_sha256": "7b7a1c5a0adfd5edfdcf5ce0dbb8908402dfc9fe908c72b1fe79e1fb1d34a98d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "404": {
+      "actual": 2095,
+      "body_sha256": "e57d8acb24daba7d0abb9e5797a911ef8fea0966f01e01c6263aba096e34978b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "405": {
+      "actual": 2050,
+      "body_sha256": "8e9ee8780aefd372fde91d6eb52c522621dd55be253e411ff0925b25e0642d85",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "406": {
+      "actual": 2180,
+      "body_sha256": "ac85731d17173a346e4d0d8b4977405dc5785cc699321e3be4ad92c57d0308c8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "407": {
+      "actual": 2142,
+      "body_sha256": "460e866e5e80e4e42da20e397079f06b8190b4b39b3dea6578b34804e44a379e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "408": {
+      "actual": 2179,
+      "body_sha256": "bd0bc9c8aa98d8b57925b7ebca705a629bc5fd03ace667640e7b343d9a4cbf6e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "409": {
+      "actual": 2120,
+      "body_sha256": "b37ebfc188e31f04dbd6538195f8051b5a85f1536f256bbcca96ca41e6c704ce",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "410": {
+      "actual": 2042,
+      "body_sha256": "da1cd25eed9b057181b64b2830cf1be52bf7975cc6d79ed7385da5efcdf4feac",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "411": {
+      "actual": 2191,
+      "body_sha256": "91cfec71799753708f8c4475cb5addc2455edd1e8a6407728d882941a461d0e0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "412": {
+      "actual": 2096,
+      "body_sha256": "bf6b59b764bbab3320d47c876568d2f2c70d26b613e3579cbc87455ed6461bfc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "413": {
+      "actual": 2149,
+      "body_sha256": "cb3e6b7c0b207a529b06461e218896523878b785f157fe3e841f940dbfdae964",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "414": {
+      "actual": 2111,
+      "body_sha256": "ee8440c1b43a09942b5e6d77e13f3804b9f086f53656f0780971271f2407f842",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "415": {
+      "actual": 2060,
+      "body_sha256": "58f2e183d35b174456ebc4f0ef033fb3109035f314bc551dd38cf1761a40af62",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "416": {
+      "actual": 2189,
+      "body_sha256": "25d79fa390ac4dfda5993c0e2fd38986b1092698bcc5a4551070809ed74c5093",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "417": {
+      "actual": 2106,
+      "body_sha256": "bb9536ae0a277c2539fb90c55ed643527295c9a1fbeb1f6712dd8c43c89a2f6c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "418": {
+      "actual": 2139,
+      "body_sha256": "77414efac0bd234a7caad82c98884ac8755e4270529f3d2c485fb614746300a9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "419": {
+      "actual": 2107,
+      "body_sha256": "37bf466da8229fe29ca2bc75159db31cf6e7f5d5c3f4648434448836c9731957",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "420": {
+      "actual": 2023,
+      "body_sha256": "f0864fabd533c6346cc6558eb7256b15927dfe6ba55580a9f163765170d3cf84",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "421": {
+      "actual": 2183,
+      "body_sha256": "4e19baa91192fbb43ce2c90c20f0595bcc337d2ef4742724638c32011d64120d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "422": {
+      "actual": 2095,
+      "body_sha256": "8ac00302a56ec2896f15c7d2d26920e85a3b4f7e7be5efd49ec1cad902902684",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "423": {
+      "actual": 2164,
+      "body_sha256": "12b9461676ef6551d507d48e63918191026f51a0bd39d5c1e7165129bb3cb001",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "424": {
+      "actual": 2114,
+      "body_sha256": "fe2e8ecb3847989e36e3ce0e8001e42dd9efe52b8cc2264a4f066b050b9f875c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "425": {
+      "actual": 2033,
+      "body_sha256": "8e0b235f18a8d64904b41d287423eecee782603be2ac0056965dbeb103c341be",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "426": {
+      "actual": 2151,
+      "body_sha256": "8d41649985c0ea1aec74b43e6136bd71131ce975403a28d83616235b59dc1405",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "427": {
+      "actual": 2114,
+      "body_sha256": "3102586e0501c4075e0073c2de72ebcc4296514a19e8191a0d3d966d20facbb2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "428": {
+      "actual": 2117,
+      "body_sha256": "0001bd5323f9e73d8fe363a9e1af8cff3b123f68adbb94f0afb7fcc84d1e98ad",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "429": {
+      "actual": 2102,
+      "body_sha256": "6d0164470a9789f9766b2f9713040240c5df65284b0d21fac8dea36e0e81adfb",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "430": {
+      "actual": 2014,
+      "body_sha256": "43df84867ecdcb73346814ebddf20f09547cdbc01120fbfdd63391761a42c471",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "431": {
+      "actual": 2182,
+      "body_sha256": "422293ebe6bed5fefc3ce531aff4da96f304fa0fe07e000be73b50cb383c5bb6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "432": {
+      "actual": 2118,
+      "body_sha256": "420ae6eac0189082d8afe01dc60adca8abd68dc0b99bef46fee63a07048691c0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "433": {
+      "actual": 2137,
+      "body_sha256": "c2e53df4a3646601d58222d64c7cd4beee24e1953334e76d210fa8550a98626d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "434": {
+      "actual": 2089,
+      "body_sha256": "6d11fa5572ce6711343a2f021b46704f4176f01f1093741eaca94a6eb7b98a59",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "435": {
+      "actual": 2031,
+      "body_sha256": "ffb8e90dc5e2892ed0ce64d9a5c1d9822709340b2c4de3a34fe6a97d8aae3269",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "436": {
+      "actual": 2146,
+      "body_sha256": "50ff8d348732e232c7138cc09020c98c013146ec62f34b85c55ce627dcff8f9a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "437": {
+      "actual": 2095,
+      "body_sha256": "2487cf52fcef7b65163c55e1e28995aade70d4417db6f550b5645bf0bf376d80",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "438": {
+      "actual": 2134,
+      "body_sha256": "a9ab617442aec469cdde0178151e67faf8c0fabb03f46d53a822c03c36e4d017",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "439": {
+      "actual": 2119,
+      "body_sha256": "7bdb13e73498b6b7ee3e7b8823210f8eee2bc632b919ddddf3cdf9b9e02abaee",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "440": {
+      "actual": 2037,
+      "body_sha256": "301082b75f437a947b2633149ba1bba68540350efe9ff77f09bf13b172ad9bcc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "441": {
+      "actual": 2169,
+      "body_sha256": "8126244aec32a0b10ffe2d145f3c6a4bf6b8a03d3d4ab615386ae2eb1522b9a9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "442": {
+      "actual": 2088,
+      "body_sha256": "f34b03db85f48c0d4601760b40c22b0b7939b9f6fd979b27da5e0f1d1be3143f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "443": {
+      "actual": 2149,
+      "body_sha256": "8f29991c8a54fd61b68a81f083ad28adf569d7b28a7a04531d6a7047032ae05d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "444": {
+      "actual": 2076,
+      "body_sha256": "e534bbc2de4a00651547cc6cf7a1baef4721a1d56eb926650304e604238737f7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "445": {
+      "actual": 2030,
+      "body_sha256": "a6aa27a4551f8dde129e6ef708671a00a23603af23121d9a6c0309df01f768fe",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "446": {
+      "actual": 2173,
+      "body_sha256": "602e06a9023bd46502273cb41fb20e1145f44754adcb92f09b00e7bb1b563c13",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "447": {
+      "actual": 2128,
+      "body_sha256": "29521a0671495cc625fdf6ea13ee5699507ec36bb620f453cb21cf4665e9dfed",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "448": {
+      "actual": 2158,
+      "body_sha256": "5cdc61e97c0b48ce02741782cb9dde78c57f09f10cc064e060aa392272835fc1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "449": {
+      "actual": 2091,
+      "body_sha256": "85ad08dee91f440bbcda261b91924e2761382da00a67ac24764607d988855a55",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "450": {
+      "actual": 2039,
+      "body_sha256": "2d92b9f329efb01d8858077d73ac2abf5a17832472021d35fc38882ea39b9441",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "451": {
+      "actual": 2114,
+      "body_sha256": "51e2f353d80fb415d529748141b7db32ec2f996db1f11dbec3ca557302796b8d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "452": {
+      "actual": 2053,
+      "body_sha256": "a109bca7799e84378d3d6235cd8ee2842762f0be82575efb0893bbe9a461d541",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "453": {
+      "actual": 2048,
+      "body_sha256": "7700dee04ba716d58eb11e9cc77614246f09059a3f1e7c7736a0d7645e343f77",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "454": {
+      "actual": 2105,
+      "body_sha256": "9a8cbc36f905f49e79a7b0289d119e9a854191a490646e595775176622907bdc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "455": {
+      "actual": 2120,
+      "body_sha256": "17417f373fe393ea7173baa15a7f72b20174cd883001d12fb976726387d4fc59",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "456": {
+      "actual": 2112,
+      "body_sha256": "e02114093adbaad9e08cd5c44334e718ff457038eb2cb907bc0ab38973530c73",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "457": {
+      "actual": 2125,
+      "body_sha256": "7a5068f85418b2e5e637483dffcc87f7282d80e6c396fe396d3a24b7ef42a994",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "458": {
+      "actual": 2040,
+      "body_sha256": "ed346da38d08b6b41edb4db064a586e2fb4ad7d1b384bedf9238ac3305446b25",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "459": {
+      "actual": 2159,
+      "body_sha256": "4a544972f5ba2cd233d513f33921327b1ae8a7a0c9579469962d4aa45484ab5b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "460": {
+      "actual": 2034,
+      "body_sha256": "f3d9b66c7fa7026c91a726954435096c8d9f2c83387d9c78c0bd5fe2ef273c8f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "461": {
+      "actual": 2499,
+      "body_sha256": "d2cc62c01d93fb03c11fa2b303cf0480453710251635ccd7531b4298138746ef",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "borderline",
+      "target": 2200
+    },
+    "462": {
+      "actual": 2471,
+      "body_sha256": "9643cd4ee7863aec23330243f05c70080617fb7d2d578b03d547083654102ce3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "borderline",
+      "target": 2200
+    },
+    "463": {
+      "actual": 2388,
+      "body_sha256": "01af1333e08d7c865b5a73ed3f82187a2962503733fc8c36b82ffbdaa17be89e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "464": {
+      "actual": 2422,
+      "body_sha256": "dc254021ef3da1d701c38d70cda53388adae70f604858af8eb7cbf7b75222652",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "465": {
+      "actual": 2431,
+      "body_sha256": "993835fba7e453eaca0d743d49173970d09528eb0616bf33b30c9523a4851afd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "466": {
+      "actual": 2434,
+      "body_sha256": "a313431897cf5de6eb37ea5e98c5f8b408166047236be2d1e7b8c63fa8d72fde",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "467": {
+      "actual": 2419,
+      "body_sha256": "4b826a85b9eb6878b2ea5810dc93a074f85ddf9659aac2ee0930edf2b913bdf4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "468": {
+      "actual": 2415,
+      "body_sha256": "a1c39c75251f937b6e28628dad8511c230f48532c45020eff8ca30feae01ae05",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "469": {
+      "actual": 2415,
+      "body_sha256": "ec50115399e488758c65e797332c74b165d592a6ec072bfcf6d80dd51dfa8b76",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "470": {
+      "actual": 2400,
+      "body_sha256": "d600f39f78712fd83e41632d21f68eb0d30e570bf8ee2a9ae06bee58a438cab2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "471": {
+      "actual": 2214,
+      "body_sha256": "5c913205ed69b1c84529cb4ac4c8f0ece19cc6e1fb8f21ffb85822f5ec67c7e0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "472": {
+      "actual": 2114,
+      "body_sha256": "0cdac20a3e3776cd4e9c21275ce5c395c99b10253c3f8c0c552cabff1dde39a8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "473": {
+      "actual": 2206,
+      "body_sha256": "3135334b5c1e635257724bb4e90f22639160f08a38de234a19a084a946657eb9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "474": {
+      "actual": 2225,
+      "body_sha256": "a13a5b0ec076e29633e7eced34863b266f244147fb7b8515c4ae8ab448afea21",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "475": {
+      "actual": 2070,
+      "body_sha256": "8668d83a7858fe1948fc23e7308bbeb42c812ae342c4322d66e090d4351bb2d7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "476": {
+      "actual": 2106,
+      "body_sha256": "597e69abfb1e5e057616ecac3a8c333feae3301c151521416cee36553e1cb750",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "477": {
+      "actual": 2065,
+      "body_sha256": "a4a3bff49a0c3a0ac10b0434a7074213bc2aac7d3f7e22403955b8a47838138c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "478": {
+      "actual": 2083,
+      "body_sha256": "a4e04969c00ecfbb0ffa7cf269e0066ab220e5e4f4a48530b032ac9e2a38ad39",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "479": {
+      "actual": 2013,
+      "body_sha256": "00ccb8173db9b4be2dc34d21e0a5b4fd49f34caeb55f2efad649d96907e104c5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "480": {
+      "actual": 2015,
+      "body_sha256": "45331a8bf5dda93f3e813cb2dd09f260c284228f5dfac6fbe4b5679a4d66eae9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "481": {
+      "actual": 2216,
+      "body_sha256": "e02975637e220fa0c1d63a370990e0fbfd1647e08f6aa93cd5c6011f0fb698d6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "482": {
+      "actual": 2329,
+      "body_sha256": "7369a54eeceb9e6dda393397c38bbef1d5d8875f943f467c1f2e6da14823662d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "483": {
+      "actual": 2335,
+      "body_sha256": "20d03cb28111ed35e5cea9d922e0809821fd36dd0007082135b83764fa4adf96",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "484": {
+      "actual": 2095,
+      "body_sha256": "5ad066e11dce57fcd6c51293b2626d86ee16c32d33912ee81e329901565b9681",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "485": {
+      "actual": 2065,
+      "body_sha256": "e65fb44e60c0e9677cb653cfc0e17a8e5882b3b20806fd6b4c4c09e5efed218a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "486": {
+      "actual": 2035,
+      "body_sha256": "bc76e069e0a1647aa588133ada42fd55dd2ef7bf4e8b7c0c81fce805f189679e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "487": {
+      "actual": 2011,
+      "body_sha256": "0ea7d41a8ecf30c016c4ef1306b071314398c01b4b676c71da46c6a8a6a4ecee",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "488": {
+      "actual": 2026,
+      "body_sha256": "bf6cc792da52d7c8b01210513e10d3a199cb9e2f9f4bc57126154954252e73c1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "489": {
+      "actual": 2034,
+      "body_sha256": "4292655d8cda89045ee2c0c84c7f852a35dc8c14068ce9aa87f041d82718359c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "490": {
+      "actual": 2050,
+      "body_sha256": "b9d60e299e4b2080fcec4deac24ec6aa8e139e08bfb51b2939f86abd851a7d52",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "491": {
+      "actual": 2397,
+      "body_sha256": "b0a5703180cbbb15db0f82c8f5c9a9eb5ecd70a39991dea56a6ae38f4250a6e4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "492": {
+      "actual": 2337,
+      "body_sha256": "7c62933ca54c57b3f828003e9d0a0fd7ed9f66c028089fa4ad7c78360666b54e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "493": {
+      "actual": 2165,
+      "body_sha256": "4330c9088fb43f71907be080d8607dda8a808ee015b6a037ba02ef05b4fb2451",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "494": {
+      "actual": 2073,
+      "body_sha256": "c8d23314c4e99d3c6a8cf3b841da4039324acccea2f90a6dba90d56e9b6c045d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "495": {
+      "actual": 2087,
+      "body_sha256": "66d68c4dd990a6184fad5772dcdba104e0b18192e5b02b780413fc29628d49be",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "496": {
+      "actual": 2100,
+      "body_sha256": "a4ceec1ec677cbe820b82760fdfbf466777e872d5ec676f87b203aa398d5beed",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "497": {
+      "actual": 2129,
+      "body_sha256": "e448d6664b51607c0756a88cec8c3c983133d8e6700c18f04ce40d7d9ed8ca03",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "498": {
+      "actual": 2109,
+      "body_sha256": "29e4911838fe6f7ceb0f1ed73b8bc0bc6383528415b4e401e9dfc9a1fd32242d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "499": {
+      "actual": 2184,
+      "body_sha256": "d9645ddcd8e21de55b9b7e7bc1d90d6a1471c0a1bb7af2a659aa11c32fcdad1e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "500": {
+      "actual": 2173,
+      "body_sha256": "57e0c47d1087997f44ce9e4c2c364bdf61635ac83c719ae385e397565df2952d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "501": {
+      "actual": 2428,
+      "body_sha256": "1ee332e09762d78813b385ec7bac4db4ef54a978ad2a13849ff141817b0cc494",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "502": {
+      "actual": 2163,
+      "body_sha256": "89089514ad43951f1eb73538721cf4be8b61f531a0a46bd9c93166d9df426494",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "503": {
+      "actual": 2089,
+      "body_sha256": "faea08a1b45f82589a4947f464ed13ab004dbcdbcb22b140ea78077203bd9515",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "504": {
+      "actual": 2126,
+      "body_sha256": "1662e0819e7f81fe1cbfec5b9064c0981c953ccc8dec05111c13c20ae5403b89",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "505": {
+      "actual": 2262,
+      "body_sha256": "4dd49ef74b7278c5886afa43df86987419e62fb498aad61192aff6e15f3e3bbe",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "506": {
+      "actual": 2076,
+      "body_sha256": "c8316df6bea92bcb71bd48b9e932dce6c72925d1c1acd2aae7e42c13d30ada7b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "507": {
+      "actual": 2003,
+      "body_sha256": "d9512d4c11d468ed126b9201955176d402d4f2353ca5d276fae3102cede97368",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "508": {
+      "actual": 2130,
+      "body_sha256": "01f930abe7a30a5310fb9e4bbb3af198d03749bc9b4128876f1dd7806324ab78",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "509": {
+      "actual": 2012,
+      "body_sha256": "c96253a2a22305caf695c0e7b96bd3a62c6ea0cf2e5d034628389e70ff639509",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "510": {
+      "actual": 2047,
+      "body_sha256": "df3fd3cd06d84616f79af4c505a83ed4faa891783e025f64249c64052321ce86",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "511": {
+      "actual": 2150,
+      "body_sha256": "53f7698caffb9948f93f904c7b1d03702a8ee481a105ba45ff3d48958d713c79",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "512": {
+      "actual": 2247,
+      "body_sha256": "27bcfc71c840aa73f8cfe2d4965c7f250e7fb825ef227e001e3e1c3a9e2c7d1c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "513": {
+      "actual": 2247,
+      "body_sha256": "002dd0586994f8fc4ae5b092d4a12ac2091182820fb668ecb88126fc7611ff8d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "514": {
+      "actual": 2218,
+      "body_sha256": "7e2aed187cff7d8c8f3327aa3062bfa71851cbc96c7eff5eee589b194e97d008",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "515": {
+      "actual": 2189,
+      "body_sha256": "d8c6460c03f452f53663a9705c1831bc0663e7b7362f1d47d0a97b200ec7bed0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "516": {
+      "actual": 2122,
+      "body_sha256": "e04b76795c147448fa8a82fc70afbdf7a3abbe5865f7213fab2e792f804c135c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "517": {
+      "actual": 2107,
+      "body_sha256": "39d21aa8c8a00c7de1604a4df6c02dccbc9b5b122cdb4e5e9822b4e3e6d740d8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "518": {
+      "actual": 2115,
+      "body_sha256": "31cc51c3f1853885279f07bbb8628711a4dbe71a616559c7c7d51ec1d5c58f8b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "519": {
+      "actual": 2209,
+      "body_sha256": "465191a1f12087ac8c09ec1b89b526c17d2235e2764d506b3432ced74f4b8d15",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "520": {
+      "actual": 2180,
+      "body_sha256": "19d795fa2780030c91b439cb2ed06e957d3beb75b6e91feee502a6b97ed828b1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "521": {
+      "actual": 2134,
+      "body_sha256": "8500502b0e4ce2162e2308c213711491cd7ca1ae98177daaa8eeed1eb695a016",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "522": {
+      "actual": 2073,
+      "body_sha256": "b9da1f0a382cd38521503057b38d0f6cd09d68880a0f54f7282f1e5f1785dd22",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "523": {
+      "actual": 2306,
+      "body_sha256": "d7ce5504c6feedab9396a0743049b41a5bf9f032d92f142d5fe8442e7dbcc12e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "524": {
+      "actual": 2140,
+      "body_sha256": "b412dae024f1594b60c2df14878545d3a463e414402ac469ee0f7eff61653d6d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "525": {
+      "actual": 2122,
+      "body_sha256": "8878b3d751723cee17826693524ebdd15b3dbe58811bd095e2cd0ec9cb9d9ed2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "526": {
+      "actual": 2022,
+      "body_sha256": "906f64561bec6eb37fb8e732734e313a6bcd11bdac96166c823dde091ed222c4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "527": {
+      "actual": 2136,
+      "body_sha256": "b85a100afda665a7b8919866a7b8d04c1acc8fc937d3a059cbb4f4e9997c9cb7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "528": {
+      "actual": 2193,
+      "body_sha256": "07e76e827c512b085173f08542ab903e8ec93b49f812d876e98ec0b139266db8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "529": {
+      "actual": 2150,
+      "body_sha256": "e8268de855c1f4592dacc6c598358922b518b4c7329ac3620ec12b8945624771",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "530": {
+      "actual": 2142,
+      "body_sha256": "77d1b4be546cd5834e4c7337838c68e487d6527908ff83de3456b0797da78142",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "531": {
+      "actual": 2138,
+      "body_sha256": "a31081ed01aef5935acc4bf5eaa74fce98246d06ba886d6a2235ae3616931b94",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "532": {
+      "actual": 2092,
+      "body_sha256": "36d7d988fa3c29f14e46108938f3f098ae8c84e93fae12a9f090811a2ef6aef5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "533": {
+      "actual": 2045,
+      "body_sha256": "0cdda11426d269751769f6a5e5dba34c11c4f0f1138b6c42e581f28a2a01f1d5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "534": {
+      "actual": 2259,
+      "body_sha256": "ad31cb51b850c009a3ace2e00c46f32099ff02253f17cb5ca6b4d934e90ca709",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "535": {
+      "actual": 2135,
+      "body_sha256": "e5514221fbe45a60df0ce22c8a411339f1cc53030c1232d4e076f8d47ab02168",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "536": {
+      "actual": 2080,
+      "body_sha256": "905b570b6c4949898e767f228e05b866f365fc0d680ab1f64e0e3ba5c9cee562",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "537": {
+      "actual": 2256,
+      "body_sha256": "cdc3e415a2a9077ec69274c86973a5b687e9f413fb33141fe3d83c001f3acab5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "538": {
+      "actual": 2036,
+      "body_sha256": "79d9ac1080a7dc8dca7c54394a382ec6711a47b40c7b8e4863f5632d03107605",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "539": {
+      "actual": 2094,
+      "body_sha256": "33cae2ca252f7534910fae20f93867a19895073340841d3150484c88d4e9f8f9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "540": {
+      "actual": 2131,
+      "body_sha256": "94e7df11548914af9147ee18395538ecf061d6595b71f88c2df43ce444f4d180",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "541": {
+      "actual": 2190,
+      "body_sha256": "d3e2103df2ffde49b06cdcba6c73f33369ef9645277e618c8f866d0285e97e26",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "542": {
+      "actual": 2160,
+      "body_sha256": "a053de85ec3827b5a791523ba904410a67064f4f1acbf6e783ab4eb2ef1a2cd7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "543": {
+      "actual": 2298,
+      "body_sha256": "f219b1d07a2d023ca185d4b7c7c0e5571c2e1fcaeab401d2ea64e6f4d632ecc8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "544": {
+      "actual": 2084,
+      "body_sha256": "947815cf7e849e9ba7371cacb27e385ced51ad8825dce7e09ef60829be1e76cd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "545": {
+      "actual": 2055,
+      "body_sha256": "7a845828de0da14b72a6a608362b91c3cde5dcb33ebb162720b2a9049b27f7f0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "546": {
+      "actual": 2081,
+      "body_sha256": "59b1a33142c85b1283f83e2d2758dca909f0d702a4f4a7d2cdb1aabfbb37e896",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "547": {
+      "actual": 2014,
+      "body_sha256": "58e46d2897c4c4696b6a1ae3fff1643dff5b01d82675ea059ebd1257860593b7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "548": {
+      "actual": 2016,
+      "body_sha256": "5361035774401d73b979736271edd5eb63bbb9b5a728cad29b01af6ba1aa7c9f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "549": {
+      "actual": 2015,
+      "body_sha256": "9e846339b6463c910dbc97d85654182571ab01217ff60946cb8471d95cd60b2c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "550": {
+      "actual": 2005,
+      "body_sha256": "05de8c48b26158dfd9fee9fd32b7bff857231773eb417ba8285453563dc1463c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "551": {
+      "actual": 2362,
+      "body_sha256": "6022488b1aa1cf0877d27eba056e3757c2dfd013f05101abb6d6abfc2913b94e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "552": {
+      "actual": 2253,
+      "body_sha256": "f7066ed701259392d895fed76fcadafaea437eb9a4e2b4d6a6934596e16ff72f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "553": {
+      "actual": 2134,
+      "body_sha256": "0161078422d890cd9d9aebc89ccfd9ef6dc7d4e976b1771a0336b2d734e81a56",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "554": {
+      "actual": 2159,
+      "body_sha256": "7c2baee8e949ee298b777b1a58295d68b48507c0c3dc2223ac77597fa1e6a9ed",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "555": {
+      "actual": 2133,
+      "body_sha256": "01ad084068a78d6a6ac220fdda0abe328da80ae5ccac9e9d9cd0d2a081d1513b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "556": {
+      "actual": 2161,
+      "body_sha256": "12c22659dd7d44974055b933a789bfa281686ff4d6bfecd6fbe4dfab38e5704f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "557": {
+      "actual": 2167,
+      "body_sha256": "22b373a9568c62c147d1a529b16ef581fe0e1dda1b7b3605f9ca8b1363c184bb",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "558": {
+      "actual": 2120,
+      "body_sha256": "413b7b22c587578db15ad6187e6310f6c0ee8c6ff83302264b4cfa56e3c9c8d5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "559": {
+      "actual": 2062,
+      "body_sha256": "8b2e713de87af9251d783decfd7e75c5fa1a43e33a61183657092fcec5f7933c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "560": {
+      "actual": 2150,
+      "body_sha256": "f3aa93ef90b8d891b08c83b0f6542ddaa6764a245c61620ae6d64db77ebc7b4e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "561": {
+      "actual": 2170,
+      "body_sha256": "71e814760fec03bf609a48fa7137ae29f69b219fc50ac057fda0a7808b072f69",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "562": {
+      "actual": 2206,
+      "body_sha256": "73a27adedb03257644a57ea29a921fe12ba2fabdbcfcc610a80dfd63df9da2d8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "563": {
+      "actual": 2159,
+      "body_sha256": "878a8d7550d81f419e7989f1acaa3bcacaed3060a29b129b53b7d70c1a08c412",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "564": {
+      "actual": 2035,
+      "body_sha256": "79189c2b5cfde4997cfd634c23e071141ff16d9a0291f2ff3a28545316efce4d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "565": {
+      "actual": 2057,
+      "body_sha256": "15ea94b4b75fe3034f1de90744d86f7f4618bf4dbfc487af2094523b5c0d8bbc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "566": {
+      "actual": 2054,
+      "body_sha256": "87801734b6e51f88fbf0f9fa81003ec5bca9fc78b87d147b99fa296dc81424bb",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "567": {
+      "actual": 2015,
+      "body_sha256": "e6d9c05a18ea17e7251fcebd79733d0d7457d6d82a835dcfa94c9e73874826a3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "568": {
+      "actual": 2034,
+      "body_sha256": "bb4eed4901335e11aafa120d0fd2996abdd1fde7d846eae236e2329b082b294c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "569": {
+      "actual": 2004,
+      "body_sha256": "842e763c2c978d993644f97c20ed37e855f9deae5891abb90e4d62c7ce2bcd47",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "570": {
+      "actual": 2059,
+      "body_sha256": "af4d223cf7a470d4f25bcb0289a27faa2031d23ed252bf36d8b5602f5ccf2638",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "571": {
+      "actual": 2251,
+      "body_sha256": "6ee5aab9f04bdcda63fdfb0f5c434e18b3f9f7010e18fc83310ed6ebc650b44f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "572": {
+      "actual": 2227,
+      "body_sha256": "1b7520966b310651a24c03c77e8611c3c93a395cb545cf27aa56609ae375905a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "573": {
+      "actual": 2095,
+      "body_sha256": "f643660002d1bb3d5991e41479813c29657c5d7e91b7de124f3c4213a342c495",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "574": {
+      "actual": 2047,
+      "body_sha256": "71c707e6657bc8d9a786381cce6319439e98d85e6c9dc3dee0058663be011a34",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "575": {
+      "actual": 2043,
+      "body_sha256": "cd7f724b68774f2f1475d421063baec238fd034d00acd5bf192c77d0c9da1343",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "576": {
+      "actual": 2046,
+      "body_sha256": "cf27ba709f416295245b87a06ed0f02c4b94473b422bd412d93d0a5173bd6066",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "577": {
+      "actual": 2007,
+      "body_sha256": "1900be37e4291f891ca33a08405da6fcb4e8a3bcac0d17440e0a208bd2a825cf",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "578": {
+      "actual": 2002,
+      "body_sha256": "75b0a71e13521e690e41b4261189db3ee9bc7a3fedc18162ce84c6c9806d1da9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "579": {
+      "actual": 2059,
+      "body_sha256": "b7e832548de33d992bace9f16339358c1fce00561a92b79ce1d34f659afd2504",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "580": {
+      "actual": 2015,
+      "body_sha256": "4546e87a38ac003aa43ccb610af127b3212fe6459100dc7b3836e12b3b49b6cc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    }
+  }
+}
