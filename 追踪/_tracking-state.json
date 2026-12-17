@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "休妻文书呈上，印悬未落宙斯叫停"
+      "state": "当众结账启封，阿瑞斯拔剑第二层网启动"
     }
   },
   "context": {
@@ -79,7 +79,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第296章接续"
+      "第301章休妻落印与暴打阿瑞斯收官段"
     ],
     "position": {
       "scene": "奥林匹斯分院与工坊",
@@ -89,16 +89,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 293,
-        "summary": "赫拉冷话搅局照条文挡回"
+        "chapter": 298,
+        "summary": "阿瑞斯约战登记，傀儡武装校准"
       },
       {
-        "chapter": 294,
-        "summary": "私产保全当众落印，体面离场铺垫"
+        "chapter": 299,
+        "summary": "各神殿站位显形，定价权露头"
       },
       {
-        "chapter": 295,
-        "summary": "休妻文书呈上，印悬未落宙斯叫停"
+        "chapter": 300,
+        "summary": "当众结账启封，阿瑞斯拔剑第二层网启动"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 295,
+  "last_committed_chapter": 300,
   "schema_version": 4,
-  "state_revision": 297,
+  "state_revision": 302,
   "timeline": {
     "E001": {
       "characters": [
@@ -3974,6 +3974,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网收网对质",
       "updated_chapter": 295
+    },
+    "E296": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 296,
+      "id": "E296",
+      "objective_fact": "宙斯叫停明日结账，三方原样封存",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 296,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 296
+    },
+    "E297": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 297,
+      "id": "E297",
+      "objective_fact": "证据金网文书三重封存防翻案",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 297,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 297
+    },
+    "E298": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 298,
+      "id": "E298",
+      "objective_fact": "阿瑞斯约战登记，傀儡武装校准",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 298,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 298
+    },
+    "E299": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 299,
+      "id": "E299",
+      "objective_fact": "各神殿站位显形，定价权露头",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 299,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 299
+    },
+    "E300": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 300,
+      "id": "E300",
+      "objective_fact": "当众结账启封，阿瑞斯拔剑第二层网启动",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 300,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 300
     }
   },
   "wordcount_records": {
@@ -7512,6 +7577,66 @@
         "min": 2000
       },
       "body_sha256": "5952027eab84f7dd280c83f6623a5c2fe09cdde033b4f6370e0336ef7446fbe0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "296": {
+      "actual": 2138,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "c03ab07c9864bc15ac0fa574e437b0717f2e64840e3b3ffc2378d0c7c20546ec",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "297": {
+      "actual": 2072,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "fa94cdf874a7fe682469d0a5c35dd64576c55d82e2dbd49ecbf68555cb5c2086",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "298": {
+      "actual": 2080,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "5785137e2c883a4de093662b26a388f19491cdb50acfbbd3012b23cb9026ec66",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "299": {
+      "actual": 2012,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "cce562a0ea05b9fa363a4b8e922e14847f3a8688df429d42efe4dbe71895356c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "300": {
+      "actual": 2012,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "e75b3c8d4033a0b471dd44ff77ae81a585cb79e3969760ba6e3c0904a41954e8",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
