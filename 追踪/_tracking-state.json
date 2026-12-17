@@ -52,7 +52,7 @@
         "英雄投资双线落定",
         "暗红矿石流向指向旧战场"
       ],
-      "location": "第三城封存库",
+      "location": "第三城议事厅封存库节点盘点",
       "open_threads": [
         "熔炉来历",
         "残念污染",
@@ -65,7 +65,7 @@
         "忒提斯养母",
         "赫拉克勒斯装备命脉契约"
       ],
-      "state": "第395章《异动》触碰三息残念异动陌生手影一闪灼痕付代价钩396"
+      "state": "第400章《成网》节点五册合册工业网再扩余烬封存敲击声钩401"
     }
   },
   "context": {
@@ -82,26 +82,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第396章城邦契约再扩与神殿登记席运转"
+      "第401章样品匣敲击声与鹰食时辰对照对账"
     ],
     "position": {
-      "scene": "第三城封存库",
+      "scene": "第三城议事厅封存库节点盘点",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 393,
-        "summary": "第393章《价牌》分厂章程推广等级考核价牌挂墙钩394"
+        "chapter": 398,
+        "summary": "第398章《复核》划界文书季度复核过关巡逻加派锁链数据回册钩399"
       },
       {
-        "chapter": 394,
-        "summary": "第394章《查源》矿石流向三段登记指向旧战场只查不拆钩395"
+        "chapter": 399,
+        "summary": "第399章《旧痕》余烬证据链四格收束来源指向旧战场只埋不爆钩400"
       },
       {
-        "chapter": 395,
-        "summary": "第395章《异动》触碰三息残念异动陌生手影一闪灼痕付代价钩396"
+        "chapter": 400,
+        "summary": "第400章《成网》节点五册合册工业网再扩余烬封存敲击声钩401"
       }
     ]
   },
@@ -135,9 +135,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 395,
+  "last_committed_chapter": 400,
   "schema_version": 4,
-  "state_revision": 399,
+  "state_revision": 404,
   "timeline": {
     "E201": {
       "characters": [
@@ -2673,6 +2673,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 395
+    },
+    "E396": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 396,
+      "id": "E396",
+      "objective_fact": "第396章《列席》第四城契约落印登记席运转登记费明码钩397",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 396,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 396
+    },
+    "E397": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 397,
+      "id": "E397",
+      "objective_fact": "第397章《同行》雅典娜并肩视察工业网立场松动只到同行钩398",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 397,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 397
+    },
+    "E398": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 398,
+      "id": "E398",
+      "objective_fact": "第398章《复核》划界文书季度复核过关巡逻加派锁链数据回册钩399",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 398,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 398
+    },
+    "E399": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 399,
+      "id": "E399",
+      "objective_fact": "第399章《旧痕》余烬证据链四格收束来源指向旧战场只埋不爆钩400",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 399,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 399
+    },
+    "E400": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 400,
+      "id": "E400",
+      "objective_fact": "第400章《成网》节点五册合册工业网再扩余烬封存敲击声钩401",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 400,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 400
     }
   },
   "wordcount_records": {
@@ -4911,6 +4976,46 @@
     "395": {
       "actual": 2051,
       "body_sha256": "f6c81b51894b9debc7c73e5a879f79d5160490a2ba9d23f9e3fa41b6d3d16eaa",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "396": {
+      "actual": 2037,
+      "body_sha256": "ef244b0b4cf859f24803319bc96bf89bfee4b6762bf47810b8ad8faae921bf77",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "397": {
+      "actual": 2054,
+      "body_sha256": "a5151b8b8eeea28ea594676f5e4810e8a77a2f85bbd6056d55c936574e0b8d6e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "398": {
+      "actual": 2024,
+      "body_sha256": "758983fa20596246d3d4b8be9e7ce1133766ec752ef2efedc4959fd29a5e3d26",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "399": {
+      "actual": 2062,
+      "body_sha256": "ecc54776111788724e8091de53dc0d4e976491eec7c596d23df3288d36fdc76f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "400": {
+      "actual": 2065,
+      "body_sha256": "0fd98de6c7328444e25e7143ff509ea4a1eb18b601143b96e790042c2e7d5cc0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
