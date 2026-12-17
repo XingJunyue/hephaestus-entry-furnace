@@ -43,7 +43,8 @@
         "青铜蟹",
         "排期表与登记册",
         "旧坊扩产",
-        "半神权柄碎片封存"
+        "半神权柄碎片封存",
+        "双人签到与警铃编号"
       ],
       "goal": "守自治产能条文，婚姻账照账本走，山上立足",
       "identity": "锻造神，利姆诺斯工坊主，婚后居奥林匹斯分院",
@@ -65,7 +66,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "150节点盘点对账，通传警铃时辰对不上只登记不发作"
+      "state": "双签与编号警铃首夜跑通，扩产图送到"
     }
   },
   "context": {
@@ -82,26 +83,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第151章接通传警铃时辰差，只登记不发作，金网不提前收网"
+      "第156章接旧坊扩产二期立项工时账"
     ],
     "position": {
       "scene": "奥林匹斯",
-      "story_time": "婚仪筹备至婚后山上立足",
+      "story_time": "婚后山上立足",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 148,
-        "summary": "雅典娜评估续页讲道理不站队"
+        "chapter": 153,
+        "summary": "军需二期格内调剂伤员甲，三成封顶照墙"
       },
       {
-        "chapter": 149,
-        "summary": "三册合册复核证据链雏形"
+        "chapter": 154,
+        "summary": "宙斯恩宠加单照价开价，名分请落印"
       },
       {
-        "chapter": 150,
-        "summary": "150节点盘点对账，通传警铃时辰对不上只登记不发作"
+        "chapter": 155,
+        "summary": "双签与编号警铃首夜跑通，扩产图送到"
       }
     ]
   },
@@ -135,9 +136,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 150,
+  "last_committed_chapter": 155,
   "schema_version": 4,
-  "state_revision": 152,
+  "state_revision": 157,
   "timeline": {
     "E001": {
       "characters": [
@@ -2092,6 +2093,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 150
+    },
+    "E151": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 151,
+      "id": "E151",
+      "objective_fact": "时辰差复核结论空，双人签到与警铃编号立规",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 151,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 151
+    },
+    "E152": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 152,
+      "id": "E152",
+      "objective_fact": "爱神殿开支照登记册划虚报，公私账边界签字",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 152,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 152
+    },
+    "E153": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 153,
+      "id": "E153",
+      "objective_fact": "军需二期格内调剂伤员甲，三成封顶照墙",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 153,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 153
+    },
+    "E154": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 154,
+      "id": "E154",
+      "objective_fact": "宙斯恩宠加单照价开价，名分请落印",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 154,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 154
+    },
+    "E155": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 155,
+      "id": "E155",
+      "objective_fact": "双签与编号警铃首夜跑通，扩产图送到",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 155,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 155
     }
   },
   "wordcount_records": {
@@ -3890,6 +3956,66 @@
         "min": 2000
       },
       "body_sha256": "0308258297e9fe89b08f6f63e9dac99b50b16313e2309cecd7e65a22be19f630",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "151": {
+      "actual": 2193,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a763e2891d1cd7aed4e1395fcba46430a9405f7721367d5f1115c17986fe5314",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "152": {
+      "actual": 2213,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "b6710a5680b1ddd1356c7fa5b6148b2aa2f0eeef548323d5e352d81dd472c147",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "153": {
+      "actual": 2060,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "13faa427db6972c019ed5ae10475e8bc48b03aa910f2a0ce26605011b3760613",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "154": {
+      "actual": 2043,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "83c4e07cad121191d3db619809d9f19612ae42d92041ee4f37acf7937effa237",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "155": {
+      "actual": 2037,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "f8a9c685507d027c56e0fc3a444aaef4a1b56d281f002917bdc4dd7e1848c145",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
