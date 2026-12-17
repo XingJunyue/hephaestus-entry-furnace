@@ -1,0 +1,319 @@
+{
+  "findings": [
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第148章_续页.md",
+      "line": 20,
+      "column": 13,
+      "type": "meta-leak",
+      "severity": "advisory",
+      "message": "元信息泄漏：「第150章」疑似工程/章节结构词混入正文；改成角色当下可感知的事件锚点或相对时间。例外：角色在故事内真实阅读/讨论「第X章」、真身为作者/读者、穿书/快穿或故事内系统/界面用语。",
+      "excerpt": "。”她说，“第150章节点，婚姻账、产能账、订单"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第368章_招生.md",
+      "line": 60,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 47 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "学校墙上的录取名单在夜风里轻轻晃动，名字排成长列，朱砂圈着等级。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第486章_验货日.md",
+      "line": 73,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 47 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "验货还没散场，学徒们已经围着行会的锉刀看。行会会长索性当场讲了一课：齿口角度怎么量，锉青铜时手腕怎么压，锉痕发毛说明什么。学徒们听得入神，有人掏出册子记。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第486章_验货日.md",
+      "line": 83,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 57 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "神殿代表把断钳与松柄的旧锤登记损耗，问维修报价。米隆照价牌算：旧钳换轴，重修；旧锤换柄，轻修。价钱报出来，神殿代表算了算，比往年走中间人便宜四成。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第486章_验货日.md",
+      "line": 87,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 61 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "克洛伊把分数木板抄成六份，六城代表各一份，抄写费记在验货日支出栏。代表们把副本收好，互相看看。价牌进议事厅的提案，原本只有两城有意向，验货日一过，六城都点了头。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第486章_验货日.md",
+      "line": 89,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 63 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "围观的商队管事当场改了订单：农具加订，工具全换工坊的，锉刀单列，注明行会供货。管事说：“验过货的价牌，闭着眼睛下单都放心。”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第486章_验货日.md",
+      "line": 93,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 67 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "广场边，孩子们学着大人的样子，拿木棍当锤子，砸石头玩，嘴里报数：一百下，锤面无裂。笑声传开，验货日的分数木板在风里轻轻晃。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第487章_神殿价.md",
+      "line": 67,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 47 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "试点三天的数据，克洛伊汇总成册：维修祭器二十七件，平均价钱比往年低四成；祭品损耗登记三天，实际损耗一成二，往年上报三成。差额那一栏，数字刺眼。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第487章_神殿价.md",
+      "line": 73,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 53 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "信众登记祭品的队伍排到了偏殿门口。老妇人抱着一篮麦饼，登记员逐项念：麦饼十块，登记十块，损耗栏空着，月末公示。老妇人念叨：“往年交十块，神殿说收到七块，我..."
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第487章_神殿价.md",
+      "line": 75,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 55 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "周围人笑出声，笑声里带着恍然。欧多罗斯站在门边听着，袍子洗得发白，脸上没什么表情，只有手指在册子边缘轻轻敲。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第487章_神殿价.md",
+      "line": 77,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 57 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "调令下来那天，信众里有人拦住欧多罗斯，问损耗栏还公不公示。他答得平静：“册子还在记，公示暂停。你们登记时多问一句，问的人多了，公示就回来了。”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第487章_神殿价.md",
+      "line": 79,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 59 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "这话传开，登记时问损耗的人果然多了起来。接手的祭司被问得头疼，把损耗数据贴在了偏殿内墙，位置偏，字也小，可到底贴出来了。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第487章_神殿价.md",
+      "line": 81,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 61 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "克洛伊把这一笔也记进册子：公示位置内移，字号减小，数据完整。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第487章_神殿价.md",
+      "line": 85,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 65 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "工坊这边，神殿维修的排程排到了下月。学徒们修祭器，手法越发细，登记也越发严。修酒爵的学徒说：“祭器和农具一个修法，裂口就是裂口，价钱照价牌，心里踏实。”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第488章_纠错.md",
+      "line": 83,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 59 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "使者离城那天，赫菲斯托斯派人送行，送的是一份季报副本与附注，装订整齐，页码标清。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第488章_纠错.md",
+      "line": 87,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 63 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "使者接过册子，脸色复杂，拱手道谢，登车而去。车轮碾过石板，渐渐远了。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第488章_纠错.md",
+      "line": 89,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 65 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "城邦代表的提案准备紧锣密鼓：价牌进议事厅，采购比价，验货定级，六城联名。克洛伊帮着整理附件，验货日分数、季报附注、神殿价牌试点数据，一份份编号。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第488章_纠错.md",
+      "line": 93,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 69 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "雅典娜回山的日子定在三天后。临行前，她来工坊看封存库的守值记录，问得很细：敲击时辰、温度、经手人、副本存处。克洛伊逐项答，她逐项核对。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第488章_纠错.md",
+      "line": 99,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 75 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "她点头，长矛在肩上，转身往外走。走到门口，停了一步：“使者那卷册子，数据来源混淆，山上有人故意为之。你心里有数就行，话别说满。”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第488章_纠错.md",
+      "line": 103,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 79 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "她走了。米隆凑过来小声问：“她这算站在咱们这边了？”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第489章_锁链信.md",
+      "line": 63,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 43 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "囤料清单列到半夜。神铁残料按半年用量，海底料按胚料与护具两条线分列，青铜、麻绳、解药、盐、炭，一项项称重折算。米隆的算盘响个不停，克洛伊的笔没停过。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第489章_锁链信.md",
+      "line": 65,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 45 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "商队管事被请来谈账期，起初摇头：“账期延一月，商队资金也紧。”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第489章_锁链信.md",
+      "line": 67,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 47 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "“利息照付，写进契约。”米隆把账本推过去，“工坊三年付款记录，你查。延一月，利息一分，抵押是下季订单。”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第489章_锁链信.md",
+      "line": 69,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 49 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "管事翻完付款记录，点头签字：“工坊的账，我信。账期延一月，利息照契约。”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第489章_锁链信.md",
+      "line": 71,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 51 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "分散封存的地点，达蒙选了三处：一处在工坊地窖，一处在分校仓房，一处在海底供货的码头库。样品、词条匣、胚料分开放，登记册分册存放，三册合起来才看得全。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第489章_锁链信.md",
+      "line": 75,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 55 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "演练在夜里进行，学徒扮作探子，摸到分校仓房外，被守值的毕业生当场拦住，登记时辰与来人，报到工坊。达蒙看完记录，点头：“守值管用。探子拦住了，账也记全了。”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第489章_锁链信.md",
+      "line": 77,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 57 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "赫菲斯托斯把演练结果记入册子，代价一栏写明：守值人手增加六人，工钱照级，囤料占用现金，扩厂再推一季。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第490章_静默.md",
+      "line": 65,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 43 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "隔离观察的排班表当夜贴出来：核心库双人守值，每两个时辰报一次温度与声响，记录成册，交接签字。毕业生顶了两个班，塔索斯亲自带队，登记的规矩学得扎实。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第490章_静默.md",
+      "line": 67,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 45 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "学徒们心里不安，私下议论残念会不会跑出来。赫菲斯托斯把众人叫到价牌墙前，话说得直：“残念转移，原因查清了，法子记下来了，风险摆明了。怕，就照规矩守值；守值..."
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第490章_静默.md",
+      "line": 69,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 47 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "人群散了，锤声重新响起来。年轻人要的其实不多，事情说清，规矩立住，干活就有劲。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第490章_静默.md",
+      "line": 71,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 49 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "克洛伊把压制法的新记录整理成册，标题写：分时封存引残念转移，初记。册子里写明时辰交错的细节、温度变化、封条状态，末尾留了空页，待后续观察补记。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第490章_静默.md",
+      "line": 77,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 55 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "米隆算完隔离的账：核心产能少一批，守值工钱增加，排查记录副本送议事厅备案。账面紧，他却难得没抱怨：“紧归紧，这法子要是成了，往后压制残念的代价能降一半。长..."
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第490章_静默.md",
+      "line": 79,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 57 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "雅典娜的消息也到了：回山质询结束，数据答得上来，召见令措辞已改。她在信末写了一句：大祭司召见，敲击声一事，照实答。"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第490章_静默.md",
+      "line": 81,
+      "column": 1,
+      "type": "near-repeat",
+      "severity": "advisory",
+      "message": "近距复读（与第 59 行高度重复）：疑似中段复制打转，确认非刻意回扣则改写推进。",
+      "excerpt": "“照实答。”赫菲斯托斯把信收好，“样品变冷，残念转移，隔离观察，数据在册。照实答，就是最好的答法。”"
+    },
+    {
+      "file": "/home/hatch/workspace/novels/赫菲斯托斯-万物词条熔炉/正文/第695章_量产数.md",
+      "line": 24,
+      "column": 8,
+      "type": "meta-leak",
+      "severity": "advisory",
+      "message": "元信息泄漏：「这一章」疑似工程/章节结构词混入正文；改成角色当下可感知的事件锚点或相对时间。例外：角色在故事内真实阅读/讨论「第X章」、真身为作者/读者、穿书/快穿或故事内系统/界面用语。",
+      "excerpt": "白了，量产数这一章，赢的从来不只是数目。淘汰公示"
+    }
+  ]
+}
