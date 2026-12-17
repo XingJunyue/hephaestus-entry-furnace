@@ -50,7 +50,7 @@
         "定价规矩立住",
         "划界文书生效"
       ],
-      "location": "第二城议事厅",
+      "location": "第三城河滩奠基",
       "open_threads": [
         "熔炉来历",
         "残念污染",
@@ -61,7 +61,7 @@
         "雅典娜同盟雏形",
         "忒提斯养母"
       ],
-      "state": "第365章《椅子》三册同案公开对账，撤椅落空三椅钉死列席栏"
+      "state": "第370章《鹰羽》第三城奠基契约入石函，鹰羽碎屑登记封存钩锁链探查"
     }
   },
   "context": {
@@ -78,26 +78,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第366章新城选址契约推广"
+      "第371章普罗米修斯锁链探查与污染压制法迭代"
     ],
     "position": {
-      "scene": "第二城议事厅",
+      "scene": "第三城河滩奠基",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 363,
-        "summary": "第363章《香火》香火账对出截留三成，神殿认登记席逐月对账"
+        "chapter": 368,
+        "summary": "第368章《招生》同卷同尺录取四十补习十二，贵族子弟认分级"
       },
       {
-        "chapter": 364,
-        "summary": "第364章《补给》替代料验货降档，猎队补给线排班登记"
+        "chapter": 369,
+        "summary": "第369章《登记》祭司亲手撕卡料单，登记席落名边界写明"
       },
       {
-        "chapter": 365,
-        "summary": "第365章《椅子》三册同案公开对账，撤椅落空三椅钉死列席栏"
+        "chapter": 370,
+        "summary": "第370章《鹰羽》第三城奠基契约入石函，鹰羽碎屑登记封存钩锁链探查"
       }
     ]
   },
@@ -131,9 +131,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 365,
+  "last_committed_chapter": 370,
   "schema_version": 4,
-  "state_revision": 367,
+  "state_revision": 372,
   "timeline": {
     "E201": {
       "characters": [
@@ -2279,6 +2279,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 365
+    },
+    "E366": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 366,
+      "id": "E366",
+      "objective_fact": "第366章《选址》第三城河滩选址，城主当众删干股租金加一成",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 366,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 366
+    },
+    "E367": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 367,
+      "id": "E367",
+      "objective_fact": "第367章《户籍》十四户佃户租子付清户籍迁出，犁铧订单登记",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 367,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 367
+    },
+    "E368": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 368,
+      "id": "E368",
+      "objective_fact": "第368章《招生》同卷同尺录取四十补习十二，贵族子弟认分级",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 368,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 368
+    },
+    "E369": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 369,
+      "id": "E369",
+      "objective_fact": "第369章《登记》祭司亲手撕卡料单，登记席落名边界写明",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 369,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 369
+    },
+    "E370": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 370,
+      "id": "E370",
+      "objective_fact": "第370章《鹰羽》第三城奠基契约入石函，鹰羽碎屑登记封存钩锁链探查",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 370,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 370
     }
   },
   "wordcount_records": {
@@ -4257,6 +4322,66 @@
         "min": 2000
       },
       "body_sha256": "3ee65af6dddf532729d8be1a884bb97318de6db3d2ac3361a4edd4b5ab560429",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "366": {
+      "actual": 2007,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d2e2c92a1244b239a054b11126ddcd35db0ec1c2bc7d602f66952fb9e87d2794",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "367": {
+      "actual": 2024,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "207c3d8142b5637bd08afb94bc2116b3b53a938161502a1ec0121ec9fac495f8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "368": {
+      "actual": 2017,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "b0f0984394fca8b7a3afaae3e391743ad6470b8afbb41f1dfa4e90775c52ee7d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "369": {
+      "actual": 2001,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "7c54803938c31e1a2920ae04ae6398523cb8ae359eefe575b800b85b9471b3b2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "370": {
+      "actual": 2009,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "99adeb593f2374bcd855168e900d2f088777ea591cc53bc35f5c17f2f9ee283f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
