@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "议事厅",
+      "location": "黄昏空窗将至，小傀儡的铜指悬在墙面前",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "他提笔签字，雅典娜以见证人落印，工业网、锁链、英雄、压制、余烬五线合册"
+      "state": "借换班空窗以小傀儡隔墙回敲一下，封存样品残念短暂安静，远处鹰群改道；普罗米修斯因果改道迈出小步，代价为熔炉躁动且常驻记录须如实上报"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "签字墨迹未干，封存库传来敲击声，这次是两下，停顿长得像在等回音"
+      "山上回文到，要求季度报账提前。"
     ],
     "position": {
-      "scene": "议事厅",
+      "scene": "黄昏空窗将至，小傀儡的铜指悬在墙面前",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 448,
-        "summary": "第448章《常驻》他答应常驻，条件是常驻者也守价牌与登记规矩，监视与被监视同册记录"
+        "chapter": 453,
+        "summary": "第453章《队长》常驻巡逻队长正式入驻工坊（命名注：队长名「奥瑞斯」，与已有「塞琉斯」区分，勿混用）；他对锁链行旧礼源于早年巡逻同伴死于鹰食改道事故；双方互换登记册、划定可看与不可看的边界"
       },
       {
-        "chapter": 449,
-        "summary": "第449章《补账》他登记药品来源为常驻者补账，人情记无名页，规矩与人情分开算"
+        "chapter": 454,
+        "summary": "第454章《驿站》锁链驿站供给账送达工坊核对，鹰食、巡逻、药品三本账的时辰互相错位；克洛伊与奥瑞斯逐行对表，找出一处可合法调整的换班空窗"
       },
       {
-        "chapter": 450,
-        "summary": "第450章《合册》他提笔签字，雅典娜以见证人落印，工业网、锁链、英雄、压制、余烬五线合册"
+        "chapter": 455,
+        "summary": "第455章《回敲》借换班空窗以小傀儡隔墙回敲一下，封存样品残念短暂安静，远处鹰群改道；普罗米修斯因果改道迈出小步，代价为熔炉躁动且常驻记录须如实上报"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 450,
+  "last_committed_chapter": 455,
   "schema_version": 4,
-  "state_revision": 454,
+  "state_revision": 459,
   "timeline": {
     "E201": {
       "characters": [
@@ -3386,6 +3386,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 450
+    },
+    "E451": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 451,
+      "id": "E451",
+      "objective_fact": "第451章《回音》合册当夜封存库两声敲击后久久无第三声，他压住回敲冲动，次日以惰性铜板、空匣与样品匣三方对照做静置测试，常驻巡逻队长全程在场逐项登记",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 451,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 451
+    },
+    "E452": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 452,
+      "id": "E452",
+      "objective_fact": "第452章《移匣》将封存样品移入新匣、旧匣留原地，敲击随材料走，证明显残念共振；他以神火压制躁动，左腿发烫，主动停掉一炉已排订单赔付定金",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 452,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 452
+    },
+    "E453": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 453,
+      "id": "E453",
+      "objective_fact": "第453章《队长》常驻巡逻队长正式入驻工坊（命名注：队长名「奥瑞斯」，与已有「塞琉斯」区分，勿混用）；他对锁链行旧礼源于早年巡逻同伴死于鹰食改道事故；双方互换登记册、划定可看与不可看的边界",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 453,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 453
+    },
+    "E454": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 454,
+      "id": "E454",
+      "objective_fact": "第454章《驿站》锁链驿站供给账送达工坊核对，鹰食、巡逻、药品三本账的时辰互相错位；克洛伊与奥瑞斯逐行对表，找出一处可合法调整的换班空窗",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 454,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 454
+    },
+    "E455": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 455,
+      "id": "E455",
+      "objective_fact": "第455章《回敲》借换班空窗以小傀儡隔墙回敲一下，封存样品残念短暂安静，远处鹰群改道；普罗米修斯因果改道迈出小步，代价为熔炉躁动且常驻记录须如实上报",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 455,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 455
     }
   },
   "wordcount_records": {
@@ -6064,6 +6129,46 @@
     "450": {
       "actual": 2039,
       "body_sha256": "2d92b9f329efb01d8858077d73ac2abf5a17832472021d35fc38882ea39b9441",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "451": {
+      "actual": 2114,
+      "body_sha256": "51e2f353d80fb415d529748141b7db32ec2f996db1f11dbec3ca557302796b8d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "452": {
+      "actual": 2053,
+      "body_sha256": "a109bca7799e84378d3d6235cd8ee2842762f0be82575efb0893bbe9a461d541",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "453": {
+      "actual": 2048,
+      "body_sha256": "7700dee04ba716d58eb11e9cc77614246f09059a3f1e7c7736a0d7645e343f77",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "454": {
+      "actual": 2105,
+      "body_sha256": "9a8cbc36f905f49e79a7b0289d119e9a854191a490646e595775176622907bdc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "455": {
+      "actual": 2120,
+      "body_sha256": "17417f373fe393ea7173baa15a7f72b20174cd883001d12fb976726387d4fc59",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
