@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "首炉火苗窜起时，硫味井水正一桶桶往沉淀池里倒",
+      "location": "工坊",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "第五城首炉点火，硫井水经沉淀过滤处理，炭质不稳致首批胚料开裂；查明本地炭商以次充好且工坊验收有疏漏，双方担责、改验收规矩"
+      "state": "欧律诺墨与海族工匠谈入网，材料价牌、损耗、潮汐排程；给海底自治席位"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "首件合格农具出炉之时，远处封存样品敲了两下，间隔明显变短。"
+      "接下一章"
     ],
     "position": {
-      "scene": "首炉火苗窜起时，硫味井水正一桶桶往沉淀池里倒",
+      "scene": "工坊",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 458,
-        "summary": "第458章《价牌》价牌挂进第五城，本地铁匠围堵怕压价；他公布等级价与学徒名额，本地匠人可考级入网，明确拒绝低价倾销"
+        "chapter": 463,
+        "summary": "第463章《护臂》赫拉克勒斯带裂护臂回来，毒液腐蚀数据齐全；免费修换实测记录，他留猎队训练一天"
       },
       {
-        "chapter": 459,
-        "summary": "第459章《学校》工匠学校在第五城招生，寡妇、伤残老兵、贵族庶子同场考手稳；神殿质疑出身，他以盲考编号回应，只认手上的活"
+        "chapter": 464,
+        "summary": "第464章《下海》回海底见忒提斯，恩情账第一页，铠甲胚料讨论；她只问儿子将来求甲时他是否亲手打"
       },
       {
-        "chapter": 460,
-        "summary": "第460章《点火》第五城首炉点火，硫井水经沉淀过滤处理，炭质不稳致首批胚料开裂；查明本地炭商以次充好且工坊验收有疏漏，双方担责、改验收规矩"
+        "chapter": 465,
+        "summary": "第465章《海价》欧律诺墨与海族工匠谈入网，材料价牌、损耗、潮汐排程；给海底自治席位"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 460,
+  "last_committed_chapter": 465,
   "schema_version": 4,
-  "state_revision": 464,
+  "state_revision": 469,
   "timeline": {
     "E201": {
       "characters": [
@@ -3516,6 +3516,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 460
+    },
+    "E461": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 461,
+      "id": "E461",
+      "objective_fact": "第461章《猎队》沼泽边猎披甲毒兽，傀儡探路、护具挡毒牙，伤员靠药品与抚恤活命，完整尸体运回",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 461,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 461
+    },
+    "E462": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 462,
+      "id": "E462",
+      "objective_fact": "第462章《拆毒》亲手触碰拆出完整低阶天赋【避毒·完整】，残念污染升级，鼻血幻听；守匣人手抖，改短班次付工钱",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 462,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 462
+    },
+    "E463": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 463,
+      "id": "E463",
+      "objective_fact": "第463章《护臂》赫拉克勒斯带裂护臂回来，毒液腐蚀数据齐全；免费修换实测记录，他留猎队训练一天",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 463,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 463
+    },
+    "E464": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 464,
+      "id": "E464",
+      "objective_fact": "第464章《下海》回海底见忒提斯，恩情账第一页，铠甲胚料讨论；她只问儿子将来求甲时他是否亲手打",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 464,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 464
+    },
+    "E465": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 465,
+      "id": "E465",
+      "objective_fact": "第465章《海价》欧律诺墨与海族工匠谈入网，材料价牌、损耗、潮汐排程；给海底自治席位",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 465,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 465
     }
   },
   "wordcount_records": {
@@ -6274,6 +6339,46 @@
     "460": {
       "actual": 2034,
       "body_sha256": "f3d9b66c7fa7026c91a726954435096c8d9f2c83387d9c78c0bd5fe2ef273c8f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "461": {
+      "actual": 2499,
+      "body_sha256": "d2cc62c01d93fb03c11fa2b303cf0480453710251635ccd7531b4298138746ef",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "borderline",
+      "target": 2200
+    },
+    "462": {
+      "actual": 2471,
+      "body_sha256": "9643cd4ee7863aec23330243f05c70080617fb7d2d578b03d547083654102ce3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "borderline",
+      "target": 2200
+    },
+    "463": {
+      "actual": 2388,
+      "body_sha256": "01af1333e08d7c865b5a73ed3f82187a2962503733fc8c36b82ffbdaa17be89e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "464": {
+      "actual": 2422,
+      "body_sha256": "dc254021ef3da1d701c38d70cda53388adae70f604858af8eb7cbf7b75222652",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "465": {
+      "actual": 2431,
+      "body_sha256": "993835fba7e453eaca0d743d49173970d09528eb0616bf33b30c9523a4851afd",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
