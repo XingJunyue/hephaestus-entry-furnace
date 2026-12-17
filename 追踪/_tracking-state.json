@@ -51,7 +51,7 @@
         "旧战场双锁封存",
         "前世记忆持续衰减"
       ],
-      "location": "850节点五项盘点收束，门后全开异动与宙斯最后文书同至，强钩851决战收官。",
+      "location": "终章回扣第1章意象，断腿支架价牌按手艺分账，炉火新册新学徒收束全书完。",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -64,7 +64,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "850节点五项盘点收束，门后全开异动与宙斯最后文书同至，强钩851决战收官。"
+      "state": "终章回扣第1章意象，断腿支架价牌按手艺分账，炉火新册新学徒收束全书完。"
     }
   },
   "context": {
@@ -81,26 +81,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "接第851章推进决战收官与新定价落册。"
+      "接第901章推进决战收官与新定价落册。"
     ],
     "position": {
-      "scene": "850节点五项盘点收束，门后全开异动与宙斯最后文书同至，强钩851决战收官。",
+      "scene": "终章回扣第1章意象，断腿支架价牌按手艺分账，炉火新册新学徒收束全书完。",
       "story_time": "第四卷机械神国决战与新定价",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 848,
-        "summary": "第848章《谈判桌》宙斯算清成本改口，谈判桌摆守门线营地，条文逐项还价，双方幕僚口头算账。"
+        "chapter": 898,
+        "summary": "第898章《日常运转》新规矩日常运转，价牌结算与阿佛洛狄忒婚姻账体面归档。"
       },
       {
-        "chapter": 849,
-        "summary": "第849章《落字》新规矩册第一页众神签字，站队表收官，第五条定价落字新册，签字次序各有盘算。"
+        "chapter": 899,
+        "summary": "第899章《新册报名》新学徒报名与称号落线复核，五册日常合拢，终章前夜。"
       },
       {
-        "chapter": 850,
-        "summary": "第850章《八百五十》850节点五项盘点收束，门后全开异动与宙斯最后文书同至，强钩851决战收官。"
+        "chapter": 900,
+        "summary": "第900章《重新定价》终章回扣第1章意象，断腿支架价牌按手艺分账，炉火新册新学徒收束全书完。"
       }
     ]
   },
@@ -134,9 +134,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 850,
+  "last_committed_chapter": 900,
   "schema_version": 4,
-  "state_revision": 854,
+  "state_revision": 904,
   "timeline": {
     "E761": {
       "characters": [
@@ -1307,6 +1307,656 @@
       "reveal_status": "部分揭示",
       "story_time": "第四卷机械神国决战与新定价",
       "updated_chapter": 850
+    },
+    "E851": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 851,
+      "id": "E851",
+      "objective_fact": "第851章《拆封》拆宙斯最后文书，三条件逐项还价守三底线，付报备与让利代价，兽潮冲线收尾。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 851,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 851
+    },
+    "E852": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 852,
+      "id": "E852",
+      "objective_fact": "第852章《第一波》第一波兽潮撞线，两军同守，断锁双槽撑线用掉第一枚替芯，岗哨损耗落账。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 852,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 852
+    },
+    "E853": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 853,
+      "id": "E853",
+      "objective_fact": "第853章《代差》傀儡代差碾压与信号续航短板同时显形，靠铜铃红布与凡人猎队补盲区，损耗继续落账。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 853,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 853
+    },
+    "E854": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 854,
+      "id": "E854",
+      "objective_fact": "第854章《军团》阿瑞斯亲临右翼同守认账，军团逻辑讲清，替芯第二枚烧掉剩一枚，损耗落账。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 854,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 854
+    },
+    "E855": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 855,
+      "id": "E855",
+      "objective_fact": "第855章《补芯》塞翁夜班赶工补芯，三胚废二出一，付淘汰与工时代价，主力兽潮压线撑住。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 855,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 855
+    },
+    "E856": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 856,
+      "id": "E856",
+      "objective_fact": "第856章《并肩》雅典娜并肩守左翼只讲条文道理，替芯槽上烧裂换新芯，落点留战后。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 856,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 856
+    },
+    "E857": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 857,
+      "id": "E857",
+      "objective_fact": "第857章《粮道》赫拉粮道燃料道保通，内廷车队遇绕后兽群，体面收尾不和解，损耗落账。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 857,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 857
+    },
+    "E858": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 858,
+      "id": "E858",
+      "objective_fact": "第858章《续航》续航短板爆发，蓄能匣提前轮换，战傀儡轮换停机，靠岗哨军团人眼补线。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 858,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 858
+    },
+    "E859": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 859,
+      "id": "E859",
+      "objective_fact": "第859章《见底》槽上替芯烧裂，替芯归零，断锁单槽撑线，亲手稳炉神火透支加重，补芯赶工。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 859,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 859
+    },
+    "E860": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 860,
+      "id": "E860",
+      "objective_fact": "第860章《残念》门后敲击成完整句，守门残念本体异动，补芯出芯上槽双槽复撑，门缝全开在即收尾。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 860,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 860
+    },
+    "E861": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 861,
+      "id": "E861",
+      "objective_fact": "第861章《敲门成句》861章首交代851-860后口径（岗哨在岗291、待修29、报废10，战傀儡可战21，替芯剩1枚、补芯1枚待验，纹路腕口，神火透支未清）；门后守门残念本体显形，敲击成完整句，首句点名熔炉。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 861,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 861
+    },
+    "E862": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 862,
+      "id": "E862",
+      "objective_fact": "第862章《守门的人》本体自述守的门——提坦旧门、兽潮源头与旧秩序封存处同源；它守门多年，功绩从未入册。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 862,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 862
+    },
+    "E863": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 863,
+      "id": "E863",
+      "objective_fact": "第863章《名字要记册》本体开价三件——名字记册、功绩定价、不被血统秩序抹掉；兽潮第二波压境，两军同守承压，岗哨285、待修33、战傀儡20。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 863,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 863
+    },
+    "E864": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 864,
+      "id": "E864",
+      "objective_fact": "第864章《炉芯旧账》F001揭第一层——炉芯取自提坦守门工匠的镇门核，与本体同源；陌生线为上一代工匠留的记号线。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 864,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 864
+    },
+    "E865": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 865,
+      "id": "E865",
+      "objective_fact": "第865章《抹掉的名字》F001揭第二层——上一代守门工匠按功绩分账立册，被旧秩序以血统定价抹名夺册，炉芯封存等后人。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 865,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 865
+    },
+    "E866": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 866,
+      "id": "E866",
+      "objective_fact": "第866章《照册分账》F001全揭——炉芯等一个照册子分账的人认主；主角当场照新册分账守门功绩，炉芯认主，代价神火透支加重、纹路爬至小臂、记忆闪回；补芯第二枚验过入匣替芯回至2枚，岗哨修回292、战傀儡21。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 866,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 866
+    },
+    "E867": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 867,
+      "id": "E867",
+      "objective_fact": "第867章《分核总账》F003清算推进——分核分置三匣总账摊开，残念逐名登记入册而非硬压，污染逐名销账。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 867,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 867
+    },
+    "E868": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 868,
+      "id": "E868",
+      "objective_fact": "第868章《山上算盘》宙斯借门后本体收编/抹名——以山上封号换本体归血统秩序、名字入山上册；实绩册与新册挡回，雅典娜并肩讲道理；兽潮承压岗哨284、待修34、战傀儡19，替芯三枚用掉两枚剩1。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 868,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 868
+    },
+    "E869": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 869,
+      "id": "E869",
+      "objective_fact": "第869章《逐名入册》残念逐名入册收尾，F003清算落册大半；两军同守换防登记，本体与守线者同册；封门条件谈判推进。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 869,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 869
+    },
+    "E870": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 870,
+      "id": "E870",
+      "objective_fact": "第870章《镇门之价》段末钩——封门需要完整主神档权柄作镇，材料两条路径落册预告（本体自愿剥离镇门核／兽王核升档路径），代价逐项写明；替芯用尽、神火双见底，岗哨282、待修36、战傀儡19。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 870,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 870
+    },
+    "E871": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 871,
+      "id": "E871",
+      "objective_fact": "第871章《镇门权柄核》871章首交代851-870消耗口径（岗哨296在岗34待修、战傀儡19可战、替芯0枚神火见底）；门后守门本体自愿剥离镇门权柄核，亲手触碰、双锁见证，材料已剥离合规。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 871,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 871
+    },
+    "E872": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 872,
+      "id": "E872",
+      "objective_fact": "第872章《代价落册》拆完整主神档权柄前代价先落册：神火透支极限、污染纹过肘、记忆衰减加速、词条封门后封存不私占；签字后开炉拆解。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 872,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 872
+    },
+    "E873": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 873,
+      "id": "E873",
+      "objective_fact": "第873章《断锁三槽》断锁三槽【守界】【镇门】加主神档镇压词条入槽封门，门缝合拢兽潮退，替芯0靠镇压撑住。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 873,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 873
+    },
+    "E874": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 874,
+      "id": "E874",
+      "objective_fact": "第874章《抹名记名》门后残念名字记入新册功绩页，抹名者被记名；污染清算推进，岗哨损耗抚恤落账。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 874,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 874
+    },
+    "E875": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 875,
+      "id": "E875",
+      "objective_fact": "第875章《宙斯算账》宙斯当面算强攻与抹册成本：六城实账、众神签字、军团认册、门后刚封，逐笔算清。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 875,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 875
+    },
+    "E876": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 876,
+      "id": "E876",
+      "objective_fact": "第876章《不坐王座》主角当众不坐宙斯位只要规矩换掉；宙斯认新定价册落印，旧秩序定价权掀翻。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 876,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 876
+    },
+    "E877": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 877,
+      "id": "E877",
+      "objective_fact": "第877章《射鹰解链》F005回收：赫拉克勒斯按契约射鹰，锁链按明账解开，普罗米修斯下山作见证不作旗帜。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 877,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 877
+    },
+    "E878": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 878,
+      "id": "E878",
+      "objective_fact": "第878章《恩账结清》F002回响：忒提斯铠甲护主消息到，阿喀琉斯回信，恩账第一页结清。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 878,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 878
+    },
+    "E879": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 879,
+      "id": "E879",
+      "objective_fact": "第879章《婚姻归档》F004婚姻账体面归档阿佛洛狄忒确认；赫拉旧价作废亲口认册各算各账不和解。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 879,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 879
+    },
+    "E880": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 880,
+      "id": "E880",
+      "objective_fact": "第880章《新册落印》决战落定新册全册落印，战后落账开始：抚恤、待修、封存词条、能源工匠逐项开账。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 880,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 880
+    },
+    "E881": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 881,
+      "id": "E881",
+      "objective_fact": "第881章《同册》战后抚恤逐名兑现，两军伤者同册同价，伤车岔道改抚恤发放点。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 881,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 881
+    },
+    "E882": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 882,
+      "id": "E882",
+      "objective_fact": "第882章《夜班钱》傀儡报废逐具公示，零件回工坊核心封匣；工匠夜班工钱逐名结清。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 882,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 882
+    },
+    "E883": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 883,
+      "id": "E883",
+      "objective_fact": "第883章《守册》守门线转常驻守册，门已封，残念名字入功绩页，轮值照册定表。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 883,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 883
+    },
+    "E884": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 884,
+      "id": "E884",
+      "objective_fact": "第884章《淡痕》污染清算收尾，纹路退净留腕口淡痕作代价印记，神火透支静养销账。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 884,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 884
+    },
+    "E885": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 885,
+      "id": "E885",
+      "objective_fact": "第885章《价牌》六城价牌逐城挂牌，工匠学校毕业生上牌桌，众神照册下单，血统只算出身落到日常小事。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 885,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 885
+    },
+    "E886": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 886,
+      "id": "E886",
+      "objective_fact": "第886章《分工》宙斯退居与新秩序分工，仍是神王但定价权归册子，边界写清不羞辱。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 886,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 886
+    },
+    "E887": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 887,
+      "id": "E887",
+      "objective_fact": "第887章《金链》赫拉体面收尾，旧金链残段归册称重登记，座次照功绩册，母子各算各账。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 887,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 887
+    },
+    "E888": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 888,
+      "id": "E888",
+      "objective_fact": "第888章《爱神殿》阿佛洛狄忒爱神殿照牌经营体面归档，旧账结清方式落字。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 888,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 888
+    },
+    "E889": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 889,
+      "id": "E889",
+      "objective_fact": "第889章《并肩》雅典娜战后落点，同行转并肩，关系收束在新规矩册子签字与并肩守线日常。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 889,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 889
+    },
+    "E890": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 890,
+      "id": "E890",
+      "objective_fact": "第890章《补签》机械神国立册，第一页补签，凡人改命群像逐名登记，钩向终章收束。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 890,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 890
+    },
+    "E891": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 891,
+      "id": "E891",
+      "objective_fact": "第891章《立国落册》机械神国五件套收束落册，称号落在工坊守门线，宝座空置登记。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 891,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 891
+    },
+    "E892": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 892,
+      "id": "E892",
+      "objective_fact": "第892章《名字在册》凡人改命群像收束，学徒佃户猎队遗属毕业生名字逐个念册签字。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 892,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 892
+    },
+    "E893": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 893,
+      "id": "E893",
+      "objective_fact": "第893章《新火一课》普罗米修斯下山到工匠学校讲新火一课，盗火因果改道终局确认。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 893,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 893
+    },
+    "E894": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 894,
+      "id": "E894",
+      "objective_fact": "第894章《海底合册》忒提斯海底回访，恩账第一页合册，阿喀琉斯铠甲回响只登记。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 894,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 894
+    },
+    "E895": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 895,
+      "id": "E895",
+      "objective_fact": "第895章《夜巡并签》雅典娜并肩日常收束，守线夜巡与册子第一页并签落点。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 895,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 895
+    },
+    "E896": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 896,
+      "id": "E896",
+      "objective_fact": "第896章《各算各账》赫拉最后一笔账，座次照功绩册旧价作废，母子各算各账不煽情。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 896,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 896
+    },
+    "E897": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 897,
+      "id": "E897",
+      "objective_fact": "第897章《熔炉归档》F001熔炉来历与F003污染逐项点名回收确认，代价印记保留。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 897,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 897
+    },
+    "E898": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 898,
+      "id": "E898",
+      "objective_fact": "第898章《日常运转》新规矩日常运转，价牌结算与阿佛洛狄忒婚姻账体面归档。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 898,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 898
+    },
+    "E899": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 899,
+      "id": "E899",
+      "objective_fact": "第899章《新册报名》新学徒报名与称号落线复核，五册日常合拢，终章前夜。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 899,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 899
+    },
+    "E900": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 900,
+      "id": "E900",
+      "objective_fact": "第900章《重新定价》终章回扣第1章意象，断腿支架价牌按手艺分账，炉火新册新学徒收束全书完。",
+      "reader_knowledge": "读者跟进决战双线、定价之争与新规矩落册",
+      "reveal_chapter": 900,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国决战与新定价",
+      "updated_chapter": 900
     }
   },
   "wordcount_records": {
@@ -2025,6 +2675,406 @@
     "850": {
       "actual": 2204,
       "body_sha256": "ee39b31add56242b97901377189e27b898d9ff343a52dd5561d06b27245d58f7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "851": {
+      "actual": 2070,
+      "body_sha256": "6db05016a89172a448870fcc0759d5e792423de8b54389ade5b47857e8c433a4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "852": {
+      "actual": 2098,
+      "body_sha256": "22a64ef0335f96da1c77dfd22560dbaf7110ddfce09b67bb1f9f6f70fd4465df",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "853": {
+      "actual": 2020,
+      "body_sha256": "ef9f1f10167ee6f47fa7117c5f26620163ac67a7af834df3ef62828040dcd613",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "854": {
+      "actual": 2063,
+      "body_sha256": "a1a608b0ea239fe8dc32bfe4f35571b923d4d21fe01d5b45d6b20b09803ef149",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "855": {
+      "actual": 2000,
+      "body_sha256": "e4e7d72075e54bf9962d0e273437b97b8f35408f9595789a98025daefa43da6d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "856": {
+      "actual": 2000,
+      "body_sha256": "2debe2473c0bdd1067a080c6ae8b5c12d02a4d786f2c75882e2bd7b989533daf",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "857": {
+      "actual": 2007,
+      "body_sha256": "c8d597273d79aa94cd356345b643e407a0adc667b6f0edb8d45f0a92e23a67e6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "858": {
+      "actual": 2001,
+      "body_sha256": "c653bcb87fbee1b135040cbaa7af384ac38162c197349df6f58298197333ccb6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "859": {
+      "actual": 2023,
+      "body_sha256": "8415a8476d37e8c41c529807f340b2180285250337a7b7b6013ba1ad8f7dfe9b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "860": {
+      "actual": 2001,
+      "body_sha256": "585fc179b3be967df9e90dd4fe65faac47925fefbf4c953fbae4320e5d5b797e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "861": {
+      "actual": 2271,
+      "body_sha256": "aa7b8cbf1f63db3d842f3a30cca96058e5d418d59b330319173d6eb3b70159f0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "862": {
+      "actual": 2215,
+      "body_sha256": "59c4eec5bf49328ff3949757bda790deccf2309242e27a7e1e9d4d8ebecadfed",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "863": {
+      "actual": 2199,
+      "body_sha256": "6c22be9498da4a747cb3a16b28ba9ae2ffb7369fcda944389b6a0f8726f3c781",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "864": {
+      "actual": 2126,
+      "body_sha256": "62302db3b46caa5012197689de98aa3f8efefaaa25d01b4931091d05798b88e0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "865": {
+      "actual": 2100,
+      "body_sha256": "8b24e1d44afb043996b5b5a3f067bae6f9c620642cb7f97426b3daff5bf4a313",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "866": {
+      "actual": 2057,
+      "body_sha256": "7c505fe35bfded79672b3e40e634dbce3a2c42a8346c6540f47a7b32355d23b8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "867": {
+      "actual": 2122,
+      "body_sha256": "7af119eb41fc3ab925eacdbfa45ecb1e43dc1e447f95255f4b09bee4b26089c7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "868": {
+      "actual": 2068,
+      "body_sha256": "bf0ce7dce8d1a344bf4934df7188c74b2821c1f4386c9352cd4eab72742c7770",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "869": {
+      "actual": 2057,
+      "body_sha256": "ba9f34631f3c836a9b6cb5b3d6dee0ac15b2a2141fbe9951357d533930f0265b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "870": {
+      "actual": 2177,
+      "body_sha256": "71bef9e8f4aa025d4df24a4b8d6c13f596aba71210c381ddc81bfd752524b4fb",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "871": {
+      "actual": 2081,
+      "body_sha256": "9fd3ee3069fa6215ef83f283fc8e55db795e908f369b3638ea2c5834cf889b25",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "872": {
+      "actual": 2056,
+      "body_sha256": "8461218ea5603476cfe3b95e47979bf12f7bc97dc56b0a4c5709a53d48a57065",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "873": {
+      "actual": 2026,
+      "body_sha256": "5db964e734d8792db4ae9890441baf4c21f6e21b09620d91b436808626f800de",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "874": {
+      "actual": 2047,
+      "body_sha256": "db3df56bf15e16d6f837c2f65201fd61a350fc317e73f7e7e637697396a2d2ab",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "875": {
+      "actual": 2033,
+      "body_sha256": "ac46ae14e4ffef28443b810cb092466652f54489f08b8a643b3330abd185e1e5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "876": {
+      "actual": 2039,
+      "body_sha256": "97cbaaec3ceca3aec9d4e523f0895b4d0cd11bf6c15484cf6cca5363c33e7d89",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "877": {
+      "actual": 2056,
+      "body_sha256": "f9bac990a8b4c4daa2886b4702faef772e59fe812ca56aec4ef02222acea1564",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "878": {
+      "actual": 2009,
+      "body_sha256": "b685033d6d274a6088ff2f82e30605c5092f3daabd4a162f4f32788b83ecb5aa",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "879": {
+      "actual": 2040,
+      "body_sha256": "42545bca0f8cdaed3c2712b10288eedb33d3d87cc04967b4a85e5dc6a6ebceba",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "880": {
+      "actual": 2089,
+      "body_sha256": "dfc3b691bb28a0eda33c59ddce7030e789403388786756e4b724d352649c91f2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "881": {
+      "actual": 2395,
+      "body_sha256": "7cbba99c30a7eb28a5ddf1a8da0cbcf07c724da364cff728bb30f0f2b0cb9eba",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "882": {
+      "actual": 2131,
+      "body_sha256": "e9f403a42319089af9fd642002c63f5b779b923cb258c1ba92926c991c1af1ed",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "883": {
+      "actual": 2210,
+      "body_sha256": "4556e3e5122874a657b212cda863e58166c7c3ad5783f14e1bd0df6956232572",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "884": {
+      "actual": 2191,
+      "body_sha256": "0f3ec316015be35750d6a269bf75ab71c5466d2cf9c6f064e3b5a96eeb582119",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "885": {
+      "actual": 2043,
+      "body_sha256": "ab93b5816bd9a8eed2d68b2c42757f702598b30ac186db77d98d6b53430fe670",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "886": {
+      "actual": 2097,
+      "body_sha256": "a6bf8c33f8eedc5ea2b1a38b196cf7418b9e062524df235487105dd2ddcecbf1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "887": {
+      "actual": 2083,
+      "body_sha256": "57adfff103441c34a411647ec1e9b7b766b8512d0487fdae362c03dfa4fc08c3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "888": {
+      "actual": 2056,
+      "body_sha256": "c38b3d5d08359a0b7d8fa4d70e8bde5e8778db00c6fb5d4c4dbb6afcaaf40ec4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "889": {
+      "actual": 2017,
+      "body_sha256": "afe4b1890ab25428b1888d1c059837a184cc3ef4f252fea84120c34a4c05d693",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "890": {
+      "actual": 2065,
+      "body_sha256": "afc8638c569d6101266d409105df5b7c841d399e702b221543d1ecab23b5b439",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "891": {
+      "actual": 2188,
+      "body_sha256": "4d3dfb65cf5df85b43ca76a7b5d3ddcb0579e9dab39a5cf1dcf2f01b4bbe45d5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "892": {
+      "actual": 2113,
+      "body_sha256": "1ce48c043cf57bdce6e9aa6b270879bcc4fb0f2ccbde6269945c12ee139e31dd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "893": {
+      "actual": 2040,
+      "body_sha256": "aebbadb4a652e22ec3b159ddebef6c50f95a80ddc7ef6f9801bcd1d0819eb6bf",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "894": {
+      "actual": 2097,
+      "body_sha256": "a1ced3ccd3b5d9bc450be8bad916fae7424f24d84d9406abbb16eb9cf886bf73",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "895": {
+      "actual": 2055,
+      "body_sha256": "786b8023b1fd42bc4ac2112b8319671f1113bf6b6149f19e6617b2c76b18298c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "896": {
+      "actual": 2017,
+      "body_sha256": "c8e1e15c506a061df4404fe8ac38deb1d10b7ba1047ba68021bf6310580b8e0a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "897": {
+      "actual": 2003,
+      "body_sha256": "2672fe878bf9bc704c7533f09dc411c79e2d9e028cd4cc3406338ab3eb0e3789",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "898": {
+      "actual": 2024,
+      "body_sha256": "764d64847db319f2406cf7c624621a34e76a4163133612fdd3a8d1aecf101523",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "899": {
+      "actual": 2020,
+      "body_sha256": "66bfd2169fe5dbe2c5bba4fb2a64247882c71f4c944a300716905596a6518a1b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "900": {
+      "actual": 2025,
+      "body_sha256": "91f22e72f85cc2f5b0a38f6f50aa5d2b55993fe69d824177ae6e74e7ec893711",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
