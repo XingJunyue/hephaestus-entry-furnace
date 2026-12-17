@@ -61,7 +61,7 @@
         "雅典娜同盟雏形",
         "忒提斯养母"
       ],
-      "state": "第355章《划界》宙斯三条划界：巡逻登记禁私拆，主角备还价"
+      "state": "第360章《离殿》离殿锁链新动静，分厂急报钩子"
     }
   },
   "context": {
@@ -78,7 +78,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第356章主角还价"
+      "第361章分厂推广行会神殿反扑"
     ],
     "position": {
       "scene": "奥林匹斯正殿",
@@ -88,16 +88,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 353,
-        "summary": "第353章《生计》生计账摆明禁令代价，宙斯放一放禁令"
+        "chapter": 358,
+        "summary": "第358章《冷账》赫拉体面冷账交锋照册回复"
       },
       {
-        "chapter": 354,
-        "summary": "第354章《碎片》鹰落锁链碎片当殿登记封存，只登记不私拆"
+        "chapter": 359,
+        "summary": "第359章《文书》暂定划界文书落印，代价写明"
       },
       {
-        "chapter": 355,
-        "summary": "第355章《划界》宙斯三条划界：巡逻登记禁私拆，主角备还价"
+        "chapter": 360,
+        "summary": "第360章《离殿》离殿锁链新动静，分厂急报钩子"
       }
     ]
   },
@@ -131,9 +131,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 355,
+  "last_committed_chapter": 360,
   "schema_version": 4,
-  "state_revision": 357,
+  "state_revision": 362,
   "timeline": {
     "E201": {
       "characters": [
@@ -2149,6 +2149,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 355
+    },
+    "E356": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 356,
+      "id": "E356",
+      "objective_fact": "第356章《还价》主角还价守工匠自治与定价规矩",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 356,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 356
+    },
+    "E357": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 357,
+      "id": "E357",
+      "objective_fact": "第357章《陈述》雅典娜并肩陈述凡人改命事实",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 357,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 357
+    },
+    "E358": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 358,
+      "id": "E358",
+      "objective_fact": "第358章《冷账》赫拉体面冷账交锋照册回复",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 358,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 358
+    },
+    "E359": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 359,
+      "id": "E359",
+      "objective_fact": "第359章《文书》暂定划界文书落印，代价写明",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 359,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 359
+    },
+    "E360": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 360,
+      "id": "E360",
+      "objective_fact": "第360章《离殿》离殿锁链新动静，分厂急报钩子",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 360,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 360
     }
   },
   "wordcount_records": {
@@ -4007,6 +4072,66 @@
         "min": 2000
       },
       "body_sha256": "75e4a4c08d4a6fb889c2cc117b9040dc31f3aa1eebbb4bebb7a3d3f53c4e9255",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "356": {
+      "actual": 2001,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "2dd38583966846a284bc1ca1687087f71a163bce596989b90d3eb7da0c6d2d9f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "357": {
+      "actual": 2010,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "e2cc2937d96f95d35300b4d95bfb496643dde1b9d61db210ee14531da854b3d5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "358": {
+      "actual": 2016,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "5dbb46d0e882e6d922144d588e39a0824d7a27d17bcc7db57a0d3fd1f1c7abee",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "359": {
+      "actual": 2003,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d420614876e7746486dc13e38b57dfbbce3885b2580a08160713e0f7bc727f31",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "360": {
+      "actual": 2002,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "1dc14f9a3c801bdb5564205c610eeca7d38ad65fa8adb4745bc1d467c7610d64",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
