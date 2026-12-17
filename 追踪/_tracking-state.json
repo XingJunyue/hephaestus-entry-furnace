@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "欧律诺墨与海族工匠谈入网，材料价牌、损耗、潮汐排程；给海底自治席位"
+      "state": "奥瑞斯季度常驻报告送山上，内容真实：工业网扩、敲击、锁链空窗；宙斯回批不禁扩张但加审计与召见预警"
     }
   },
   "context": {
@@ -90,16 +90,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 463,
-        "summary": "第463章《护臂》赫拉克勒斯带裂护臂回来，毒液腐蚀数据齐全；免费修换实测记录，他留猎队训练一天"
+        "chapter": 468,
+        "summary": "第468章《夜谈》行会会长夜谈，怕工坊也怕神殿贵族两头压；达成考级互认、最低价底线、学徒流动规矩"
       },
       {
-        "chapter": 464,
-        "summary": "第464章《下海》回海底见忒提斯，恩情账第一页，铠甲胚料讨论；她只问儿子将来求甲时他是否亲手打"
+        "chapter": 469,
+        "summary": "第469章《毕业》工匠学校首届毕业，凡人学徒拿等级牌与工钱，雅典娜亲眼看改命；毕业生被贵族挖角"
       },
       {
-        "chapter": 465,
-        "summary": "第465章《海价》欧律诺墨与海族工匠谈入网，材料价牌、损耗、潮汐排程；给海底自治席位"
+        "chapter": 470,
+        "summary": "第470章《常驻报》奥瑞斯季度常驻报告送山上，内容真实：工业网扩、敲击、锁链空窗；宙斯回批不禁扩张但加审计与召见预警"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 465,
+  "last_committed_chapter": 470,
   "schema_version": 4,
-  "state_revision": 469,
+  "state_revision": 474,
   "timeline": {
     "E201": {
       "characters": [
@@ -3581,6 +3581,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 465
+    },
+    "E466": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 466,
+      "id": "E466",
+      "objective_fact": "第466章《祭器》神殿订祭器，祭司懂行，要求纯度与工期；公开验货胜在稳定，祭司提维修价牌试点",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 466,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 466
+    },
+    "E467": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 467,
+      "id": "E467",
+      "objective_fact": "第467章《水权》贵族凭旧契约卡第五城水权；买废弃引水渠雇本地人修，成本高绕开垄断",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 467,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 467
+    },
+    "E468": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 468,
+      "id": "E468",
+      "objective_fact": "第468章《夜谈》行会会长夜谈，怕工坊也怕神殿贵族两头压；达成考级互认、最低价底线、学徒流动规矩",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 468,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 468
+    },
+    "E469": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 469,
+      "id": "E469",
+      "objective_fact": "第469章《毕业》工匠学校首届毕业，凡人学徒拿等级牌与工钱，雅典娜亲眼看改命；毕业生被贵族挖角",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 469,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 469
+    },
+    "E470": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 470,
+      "id": "E470",
+      "objective_fact": "第470章《常驻报》奥瑞斯季度常驻报告送山上，内容真实：工业网扩、敲击、锁链空窗；宙斯回批不禁扩张但加审计与召见预警",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 470,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 470
     }
   },
   "wordcount_records": {
@@ -6379,6 +6444,46 @@
     "465": {
       "actual": 2431,
       "body_sha256": "993835fba7e453eaca0d743d49173970d09528eb0616bf33b30c9523a4851afd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "466": {
+      "actual": 2434,
+      "body_sha256": "a313431897cf5de6eb37ea5e98c5f8b408166047236be2d1e7b8c63fa8d72fde",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "467": {
+      "actual": 2419,
+      "body_sha256": "4b826a85b9eb6878b2ea5810dc93a074f85ddf9659aac2ee0930edf2b913bdf4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "468": {
+      "actual": 2415,
+      "body_sha256": "a1c39c75251f937b6e28628dad8511c230f48532c45020eff8ca30feae01ae05",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "469": {
+      "actual": 2415,
+      "body_sha256": "ec50115399e488758c65e797332c74b165d592a6ec072bfcf6d80dd51dfa8b76",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "470": {
+      "actual": 2400,
+      "body_sha256": "d600f39f78712fd83e41632d21f68eb0d30e570bf8ee2a9ae06bee58a438cab2",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
