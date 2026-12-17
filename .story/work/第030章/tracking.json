@@ -1,27 +1,27 @@
 {
  "schema_version": 1,
  "mode": "append",
- "chapter": 25,
- "chapter_title": "神使二访",
- "expected_state_revision": 25,
+ "chapter": 30,
+ "chapter_title": "山上评估",
+ "expected_state_revision": 30,
  "delta": {
-  "result": "神使征调令被逼退",
+  "result": "奥林匹斯评估招安",
   "character_changes": [
    {
     "name": "赫菲斯托斯",
-    "change": "神使征调令被逼退"
+    "change": "奥林匹斯评估招安"
    }
   ],
   "foreshadow_changes": [],
   "timeline_events": [
    {
     "action": "upsert",
-    "id": "E025",
+    "id": "E030",
     "story_time": "登岛一月余",
-    "objective_fact": "神使征调令被逼退",
+    "objective_fact": "奥林匹斯评估招安",
     "reader_knowledge": "读者跟进工坊局面",
     "reveal_status": "部分揭示",
-    "reveal_chapter": 25,
+    "reveal_chapter": 30,
     "characters": [
      "赫菲斯托斯"
     ]
@@ -29,7 +29,7 @@
   ],
   "constraints": [],
   "next_chapter_commitments": [
-   "第26章：第四只蟹"
+   "第31章：高阶神使招安"
   ],
   "retired_context_items": [],
   "retired_characters": []
@@ -59,7 +59,7 @@
    "identity": "锻造神，九岁，利姆诺斯工坊主",
    "location": "利姆诺斯工坊",
    "goal": "扩产立足，逼退试探",
-   "state": "神使征调令被逼退",
+   "state": "奥林匹斯评估招安",
    "abilities_resources": [
     "万物词条熔炉",
     "两只青铜蟹",
