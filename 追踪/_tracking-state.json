@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "证据十五格阶段合册，时辰经手铃号成串盘点，见证人轮换签字副本更新，夜里新痕迹添第十六格"
+      "state": "证据盘点十六格成串，十三为旧阶段名实数十六交代清楚，夜里新痕迹添第十七格"
     }
   },
   "context": {
@@ -79,7 +79,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第241章外廊布网深化"
+      "第246章季度复核"
     ],
     "position": {
       "scene": "分院正厅与夜巡廊下",
@@ -89,16 +89,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 238,
-        "summary": "利姆诺斯来信报岛上工坊订单与渔民近况，留守学徒照表转运，产能七成照墙，忒提斯海底材料渠道照价入账"
+        "chapter": 243,
+        "summary": "阿佛洛狄忒退路文书添项，私产保全与体面条款添明，她的账与他的证据册并排，只登记不发作"
       },
       {
-        "chapter": 239,
-        "summary": "封存半神碎片边界实测，残念污染代价再显形，只测边界不拆完整权柄，神火消耗认账，熔炉来历只埋不揭"
+        "chapter": 244,
+        "summary": "阿瑞斯军功宴座次照功绩册认座，军功话术照册顶回，亲卫夜行通传规矩再立，阿瑞斯催逼装备订单照排期开价"
       },
       {
-        "chapter": 240,
-        "summary": "证据十五格阶段合册，时辰经手铃号成串盘点，见证人轮换签字副本更新，夜里新痕迹添第十六格"
+        "chapter": 245,
+        "summary": "证据盘点十六格成串，十三为旧阶段名实数十六交代清楚，夜里新痕迹添第十七格"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 240,
+  "last_committed_chapter": 245,
   "schema_version": 4,
-  "state_revision": 242,
+  "state_revision": 247,
   "timeline": {
     "E001": {
       "characters": [
@@ -3259,6 +3259,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网",
       "updated_chapter": 240
+    },
+    "E241": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 241,
+      "id": "E241",
+      "objective_fact": "婚仪修缮名义寝殿外廊造物逐件登记，廊柱嵌线二期、窗扣门锁补齐，克洛伊经手，造物留痕成串",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 241,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 241
+    },
+    "E242": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 242,
+      "id": "E242",
+      "objective_fact": "见证人轮值实测半月轮换跨方搭配首轮跑通，熟人情面生不起来，签字页齐全，轮值津贴代价照付",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 242,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 242
+    },
+    "E243": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 243,
+      "id": "E243",
+      "objective_fact": "阿佛洛狄忒退路文书添项，私产保全与体面条款添明，她的账与他的证据册并排，只登记不发作",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 243,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 243
+    },
+    "E244": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 244,
+      "id": "E244",
+      "objective_fact": "阿瑞斯军功宴座次照功绩册认座，军功话术照册顶回，亲卫夜行通传规矩再立，阿瑞斯催逼装备订单照排期开价",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 244,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 244
+    },
+    "E245": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 245,
+      "id": "E245",
+      "objective_fact": "证据盘点十六格成串，十三为旧阶段名实数十六交代清楚，夜里新痕迹添第十七格",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 245,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 245
     }
   },
   "wordcount_records": {
@@ -6137,6 +6202,66 @@
         "min": 2000
       },
       "body_sha256": "3d2cf7db34bbbcb63bd3bb5a93575606309baf0d797df99ec99c4dcb937e1b3f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "241": {
+      "actual": 2015,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "e38a76f5e0a7a9a102da4a526468966538ae9a528c3590f4de8e7eafa23dfa8a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "242": {
+      "actual": 2106,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "1c9085a9cdf4898f8b84a92490b55d529080076f46ee1d46d8a142949d8f5b71",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "243": {
+      "actual": 2156,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "8ceffc9540fb8cc7abef9bee18845db423ac2f8a226596134c36bfd8694a7d4e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "244": {
+      "actual": 2035,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "5ace42e1ae643125319d99b812a3bf29037562f6a20d9cd3792437158e9aa74d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "245": {
+      "actual": 2117,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "dd21a212e79499e3cb311dc50be5538aa718374250dc43f25123030451707059",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
