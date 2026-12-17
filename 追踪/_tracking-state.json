@@ -51,7 +51,7 @@
         "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改",
+      "location": "母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改道与英雄两线同夜推进，贵族入网帖送到。"
+      "state": "母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟滞过上限急报。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "新记号译出火字旁的偏旁，接第521章。"
+      "核心三号迟滞六息停用，接第526章。"
     ],
     "position": {
-      "scene": "装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改",
+      "scene": "母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟",
       "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 518,
-        "summary": "第518章《登记》装备登记禁令下合规核验：逐件编号、材料来源、维护记录全摆明，吕西马科斯突查式核验，主角以托管副本与季报互证过关。"
+        "chapter": 523,
+        "summary": "第523章《海账》裂纹定性为冷却太急；与欧律诺墨谈海底渠道报备、船期窗口、料目大类、海族工匠抚恤入册；巡查提前三日信到。"
       },
       {
-        "chapter": 519,
-        "summary": "第519章《截胡》贵族以双倍价与人情截胡装备，契约违约条款与登记去向双挡，赫拉克勒斯亲自表态守约；贵族体面退场，转求入网谈判。"
+        "chapter": 524,
+        "summary": "第524章《封胚》巡查提前仍先开炉：胸甲背甲两块胚成形、温砂慢冷却、三把钥匙封匣留海底，匣面只刻日期料目与未交付。"
       },
       {
-        "chapter": 520,
-        "summary": "第520章《交付》装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改道与英雄两线同夜推进，贵族入网帖送到。"
+        "chapter": 525,
+        "summary": "第525章《灯下》母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟滞过上限急报。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 520,
+  "last_committed_chapter": 525,
   "schema_version": 4,
-  "state_revision": 524,
+  "state_revision": 529,
   "timeline": {
     "E401": {
       "characters": [
@@ -1696,6 +1696,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业因果收网",
       "updated_chapter": 520
+    },
+    "E521": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 521,
+      "id": "E521",
+      "objective_fact": "第521章《回海》禁令宣读后过渡期托管下五城运转，主角分公务私事下海见忒提斯，雅典娜同行到码头；海底重逢，提出只备铠甲胚、交付由她定。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 521,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 521
+    },
+    "E522": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 522,
+      "id": "E522",
+      "objective_fact": "第522章《选胚》料房私存选材：冷铁主材、鳞衬里、骨做筋；试拼小样词条只显半行，明确只做胚不交付、不刻名字，恩情与料价分账。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 522,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 522
+    },
+    "E523": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 523,
+      "id": "E523",
+      "objective_fact": "第523章《海账》裂纹定性为冷却太急；与欧律诺墨谈海底渠道报备、船期窗口、料目大类、海族工匠抚恤入册；巡查提前三日信到。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 523,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 523
+    },
+    "E524": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 524,
+      "id": "E524",
+      "objective_fact": "第524章《封胚》巡查提前仍先开炉：胸甲背甲两块胚成形、温砂慢冷却、三把钥匙封匣留海底，匣面只刻日期料目与未交付。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 524,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 524
+    },
+    "E525": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 525,
+      "id": "E525",
+      "objective_fact": "第525章《灯下》母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟滞过上限急报。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 525,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 525
     }
   },
   "wordcount_records": {
@@ -2654,6 +2719,46 @@
     "520": {
       "actual": 2180,
       "body_sha256": "19d795fa2780030c91b439cb2ed06e957d3beb75b6e91feee502a6b97ed828b1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "521": {
+      "actual": 2134,
+      "body_sha256": "8500502b0e4ce2162e2308c213711491cd7ca1ae98177daaa8eeed1eb695a016",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "522": {
+      "actual": 2073,
+      "body_sha256": "b9da1f0a382cd38521503057b38d0f6cd09d68880a0f54f7282f1e5f1785dd22",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "523": {
+      "actual": 2306,
+      "body_sha256": "d7ce5504c6feedab9396a0743049b41a5bf9f032d92f142d5fe8442e7dbcc12e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "524": {
+      "actual": 2140,
+      "body_sha256": "b412dae024f1594b60c2df14878545d3a463e414402ac469ee0f7eff61653d6d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "525": {
+      "actual": 2122,
+      "body_sha256": "8878b3d751723cee17826693524ebdd15b3dbe58811bd095e2cd0ec9cb9d9ed2",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
