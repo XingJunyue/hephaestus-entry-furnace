@@ -57,7 +57,7 @@
       "relationships": [
         "学徒分组"
       ],
-      "state": "雅典娜按牌价付钱带走编号造物样品并评估他是变量，夜里神血矿砂权柄气息躁动"
+      "state": "禁忌材料登记封存新规落地，账本结清试探段得失，赫拉征集新宝座文书送到，规格藏机关位与赴山陷阱"
     }
   },
   "context": {
@@ -74,7 +74,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "查神血矿砂来历与炸炉旧账，污染段开启"
+      "算账报价应征新宝座，接第51-55章"
     ],
     "position": {
       "scene": "利姆诺斯工坊",
@@ -84,16 +84,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 43,
-        "summary": "雅典娜同行巡岛看渠道打捞与渔民生活并警告更硬试探将至"
+        "chapter": 48,
+        "summary": "分槽隔离、封存匣、深海水镇压与守夜监测立起，跨时代武装雏形封存禁用，失控谣言传单送到"
       },
       {
-        "chapter": 44,
-        "summary": "近海神血矿砂多方争夺，他以按功绩分配规矩破局，雅典娜见证并在道理上输半分"
+        "chapter": 49,
+        "summary": "赫拉眼线散布失控谣言，神殿登岛检查，他公开演示封存规矩与守夜记录，雅典娜评估批复间接背书，逼退收缴"
       },
       {
-        "chapter": 45,
-        "summary": "雅典娜按牌价付钱带走编号造物样品并评估他是变量，夜里神血矿砂权柄气息躁动"
+        "chapter": 50,
+        "summary": "禁忌材料登记封存新规落地，账本结清试探段得失，赫拉征集新宝座文书送到，规格藏机关位与赴山陷阱"
       }
     ]
   },
@@ -127,9 +127,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 45,
+  "last_committed_chapter": 50,
   "schema_version": 4,
-  "state_revision": 46,
+  "state_revision": 51,
   "timeline": {
     "E001": {
       "characters": [
@@ -719,6 +719,71 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余",
       "updated_chapter": 45
+    },
+    "E046": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 46,
+      "id": "E046",
+      "objective_fact": "开采得提丰残骸碎片，拆得带污染的提丰之怒·残，残念反噬初显险伤学徒",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 46,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 46
+    },
+    "E047": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 47,
+      "id": "E047",
+      "objective_fact": "残念借梦境炉火显形，青铜蟹躁动，他透支神火强压、腿伤复发，停工三日赔付三百四十银币",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 47,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 47
+    },
+    "E048": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 48,
+      "id": "E048",
+      "objective_fact": "分槽隔离、封存匣、深海水镇压与守夜监测立起，跨时代武装雏形封存禁用，失控谣言传单送到",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 48,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 48
+    },
+    "E049": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 49,
+      "id": "E049",
+      "objective_fact": "赫拉眼线散布失控谣言，神殿登岛检查，他公开演示封存规矩与守夜记录，雅典娜评估批复间接背书，逼退收缴",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 49,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 49
+    },
+    "E050": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 50,
+      "id": "E050",
+      "objective_fact": "禁忌材料登记封存新规落地，账本结清试探段得失，赫拉征集新宝座文书送到，规格藏机关位与赴山陷阱",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 50,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 50
     }
   },
   "wordcount_records": {
@@ -1257,6 +1322,66 @@
         "min": 2000
       },
       "body_sha256": "07fe9ec7ec104e3657dee897387b2d729218aadedc7f3987b6a7d8fa0a645228",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "46": {
+      "actual": 2139,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "ffe7ebbb7a906bea58da2d3084123e9e4e545aac0843313dfb8a699234abe4c5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "47": {
+      "actual": 2111,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "ada1b8c845e2a74c14663ea77a6b96a570a7ee43795e53faa684878341d3517d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "48": {
+      "actual": 2101,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "3364f8965c8b9a5c01f1c1394caacdc17d01bf811adbcd6ad128951c6b3065a8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "49": {
+      "actual": 2151,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "91a54138e5a5c6b41192e13bbae78de9ce55f1f0e640f501353aa2a18949cfac",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "50": {
+      "actual": 2082,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "ddf0dd250b73498ee5708b86574dd5bc7ce331f0d7498829d3d6ce221c6455e2",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
