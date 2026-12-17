@@ -65,7 +65,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "渠道船被扣远程对账派人下山，仆从影子呼应"
+      "state": "排期加急价贴墙内廷插队碰壁认价"
     }
   },
   "context": {
@@ -82,7 +82,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第141章照细纲推进"
+      "第146章照细纲推进"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -92,16 +92,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 138,
-        "summary": "赫拉体面复盘照记录回应冷账不撕破"
+        "chapter": 143,
+        "summary": "线索登记封存，安防编号升级"
       },
       {
-        "chapter": 139,
-        "summary": "宙斯召见照条文报数三成再认"
+        "chapter": 144,
+        "summary": "旧坊一期投产验收产能落地"
       },
       {
-        "chapter": 140,
-        "summary": "渠道船被扣远程对账派人下山，仆从影子呼应"
+        "chapter": 145,
+        "summary": "排期加急价贴墙内廷插队碰壁认价"
       }
     ]
   },
@@ -135,9 +135,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 140,
+  "last_committed_chapter": 145,
   "schema_version": 4,
-  "state_revision": 142,
+  "state_revision": 147,
   "timeline": {
     "E001": {
       "characters": [
@@ -1962,6 +1962,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 140
+    },
+    "E141": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 141,
+      "id": "E141",
+      "objective_fact": "派学徒带登记册下山双线调度",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 141,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 141
+    },
+    "E142": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 142,
+      "id": "E142",
+      "objective_fact": "照商队规矩反制赎船价，船放行照册",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 142,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 142
+    },
+    "E143": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 143,
+      "id": "E143",
+      "objective_fact": "线索登记封存，安防编号升级",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 143,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 143
+    },
+    "E144": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 144,
+      "id": "E144",
+      "objective_fact": "旧坊一期投产验收产能落地",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 144,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 144
+    },
+    "E145": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 145,
+      "id": "E145",
+      "objective_fact": "排期加急价贴墙内廷插队碰壁认价",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 145,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 145
     }
   },
   "wordcount_records": {
@@ -3640,6 +3705,66 @@
         "min": 2000
       },
       "body_sha256": "212bba76cdcf8e8d9ef18ccb81ee2d0d031929496103855c7157f10f5296b558",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "141": {
+      "actual": 2164,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "1e9378327f69eba3b753dd4ed6f9cb7d0240eb30363af9f8473ead5c5db9a070",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "142": {
+      "actual": 2215,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "702eb452c1281967a66e180ff1cc5b625f17b21ed7f351fa1a0b72062912ee97",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "143": {
+      "actual": 2189,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "5f2bbe276e13cba977b9df1d2545d5416326060dca0b29300b32143271c9b954",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "144": {
+      "actual": 2045,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "de6d7461a7120067a9fb67ac59c00365f079eaca100a5e90c2c5b910532caea7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "145": {
+      "actual": 2158,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "268ea6eefeb64b4d9e975cb9270365d4d2a5652134097630fd8283facee40989",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
