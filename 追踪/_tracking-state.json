@@ -51,7 +51,7 @@
         "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价",
+      "location": "修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价牌、祭器公开线、分厂股权三条红线写入约文；各方各得一口、各让一步，过渡期运转落定。"
+      "state": "修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角不追责、只登记，残段封入冷账二号匣，与一号匣并排，母子冷账暂告段落，线埋下不断。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "拓印与冷账一号纹路对上了。"
+      "封存库深处，铠甲胚的封条轻轻动了一下，敲击声比昨夜多了一下。"
     ],
     "position": {
-      "scene": "合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价",
+      "scene": "修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角",
       "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 533,
-        "summary": "第533章《入股书》三家贵族借登记过渡期资金审查，要求入股分厂换取「合规担保」；主角拒绝股权，改以公开账抵押的定息借贷应对，代价是利息高于市价且贵族得审计查阅权。"
+        "chapter": 538,
+        "summary": "第538章《定价》山上中间人闻讯上门，愿以十倍金价回购残段、要求不登记；主角按旧金牌价定价、坚持登记入账，体面与定价当面相撞，中间人带价而回。"
       },
       {
-        "chapter": 534,
-        "summary": "第534章《自治票》行会、神殿、贵族三方文书措辞雷同，联手以登记截止日施压，要求三项让步打包通过；主角启动工匠自治投票与分厂联署，以契约程序逐项拆包，代价是过渡期产能让出一成排程给合规改造。"
+        "chapter": 539,
+        "summary": "第539章《冷账》付款凭证按牌价一分不差，附条件：残段封存、不得展出、不得再拆；主角逐条回函——封存可以，条件须登记，价钱照牌、规矩照册，母子之间只剩账面往来。"
       },
       {
-        "chapter": 535,
-        "summary": "第535章《合规约》合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价牌、祭器公开线、分厂股权三条红线写入约文；各方各得一口、各让一步，过渡期运转落定。"
+        "chapter": 540,
+        "summary": "第540章《双匣》修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角不追责、只登记，残段封入冷账二号匣，与一号匣并排，母子冷账暂告段落，线埋下不断。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 535,
+  "last_committed_chapter": 540,
   "schema_version": 4,
-  "state_revision": 539,
+  "state_revision": 544,
   "timeline": {
     "E401": {
       "characters": [
@@ -1891,6 +1891,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业因果收网",
       "updated_chapter": 535
+    },
+    "E536": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 536,
+      "id": "E536",
+      "objective_fact": "第536章《残段》旧金料箱经材料渠道流入工坊，其中一段金链残段纹路与冷账一号拓印吻合；主角按规矩登记、称重、溯源，查明经手链条止于一家旧货商，来源栏空白。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 536,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 536
+    },
+    "E537": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 537,
+      "id": "E537",
+      "objective_fact": "第537章《残念》残段为市面购入的无主旧料，符合拆解规矩；主角只拆一节验词条，残念碎片涌入——赫拉多年间命人修补、称重、封存这条链的画面一闪而过，他当场停手封存余段。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 537,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 537
+    },
+    "E538": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 538,
+      "id": "E538",
+      "objective_fact": "第538章《定价》山上中间人闻讯上门，愿以十倍金价回购残段、要求不登记；主角按旧金牌价定价、坚持登记入账，体面与定价当面相撞，中间人带价而回。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 538,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 538
+    },
+    "E539": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 539,
+      "id": "E539",
+      "objective_fact": "第539章《冷账》付款凭证按牌价一分不差，附条件：残段封存、不得展出、不得再拆；主角逐条回函——封存可以，条件须登记，价钱照牌、规矩照册，母子之间只剩账面往来。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 539,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 539
+    },
+    "E540": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 540,
+      "id": "E540",
+      "objective_fact": "第540章《双匣》修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角不追责、只登记，残段封入冷账二号匣，与一号匣并排，母子冷账暂告段落，线埋下不断。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 540,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 540
     }
   },
   "wordcount_records": {
@@ -2969,6 +3034,46 @@
     "535": {
       "actual": 2135,
       "body_sha256": "e5514221fbe45a60df0ce22c8a411339f1cc53030c1232d4e076f8d47ab02168",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "536": {
+      "actual": 2080,
+      "body_sha256": "905b570b6c4949898e767f228e05b866f365fc0d680ab1f64e0e3ba5c9cee562",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "537": {
+      "actual": 2256,
+      "body_sha256": "cdc3e415a2a9077ec69274c86973a5b687e9f413fb33141fe3d83c001f3acab5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "538": {
+      "actual": 2036,
+      "body_sha256": "79d9ac1080a7dc8dca7c54394a382ec6711a47b40c7b8e4863f5632d03107605",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "539": {
+      "actual": 2094,
+      "body_sha256": "33cae2ca252f7534910fae20f93867a19895073340841d3150484c88d4e9f8f9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "540": {
+      "actual": 2131,
+      "body_sha256": "94e7df11548914af9147ee18395538ecf061d6595b71f88c2df43ce444f4d180",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
