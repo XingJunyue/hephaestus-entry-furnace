@@ -50,7 +50,7 @@
         "痕迹逐格登记",
         "因果偏离记忆衰减"
       ],
-      "location": "校场看台与夜巡廊下",
+      "location": "分院正厅与夜巡廊下",
       "open_threads": [
         "金网布网",
         "熔炉来历",
@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "雅典娜观演武只讲道理，评估装备与规矩指出一处缺口照改，夜里时辰差添第十五格"
+      "state": "证据十五格阶段合册，时辰经手铃号成串盘点，见证人轮换签字副本更新，夜里新痕迹添第十六格"
     }
   },
   "context": {
@@ -79,26 +79,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第236章扩产投产"
+      "第241章外廊布网深化"
     ],
     "position": {
-      "scene": "校场看台与夜巡廊下",
+      "scene": "分院正厅与夜巡廊下",
       "story_time": "婚后山上立足，金网布网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 233,
-        "summary": "傀儡拦阻实测二期，亲卫披甲冲阵被只拦不伤扣甲卸力，阿瑞斯亲自试拦阻力道"
+        "chapter": 238,
+        "summary": "利姆诺斯来信报岛上工坊订单与渔民近况，留守学徒照表转运，产能七成照墙，忒提斯海底材料渠道照价入账"
       },
       {
-        "chapter": 234,
-        "summary": "军团大单谈判，阿瑞斯压产能话术，照三成封顶与竞价规矩开价，达蒙对账，订单落格代价工时"
+        "chapter": 239,
+        "summary": "封存半神碎片边界实测，残念污染代价再显形，只测边界不拆完整权柄，神火消耗认账，熔炉来历只埋不揭"
       },
       {
-        "chapter": 235,
-        "summary": "雅典娜观演武只讲道理，评估装备与规矩指出一处缺口照改，夜里时辰差添第十五格"
+        "chapter": 240,
+        "summary": "证据十五格阶段合册，时辰经手铃号成串盘点，见证人轮换签字副本更新，夜里新痕迹添第十六格"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 235,
+  "last_committed_chapter": 240,
   "schema_version": 4,
-  "state_revision": 237,
+  "state_revision": 242,
   "timeline": {
     "E001": {
       "characters": [
@@ -3194,6 +3194,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网",
       "updated_chapter": 235
+    },
+    "E236": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 236,
+      "id": "E236",
+      "objective_fact": "山腰旧坊四期水力锤投产首锤，产能实测落册，学徒班组照册运转，内廷验收签字，代价工时与检修排期照付",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 236,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 236
+    },
+    "E237": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 237,
+      "id": "E237",
+      "objective_fact": "首批出师学徒分账领工钱，独眼班组长带队上工，规矩人心落地，生面孔来历核实结果只登记",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 237,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 237
+    },
+    "E238": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 238,
+      "id": "E238",
+      "objective_fact": "利姆诺斯来信报岛上工坊订单与渔民近况，留守学徒照表转运，产能七成照墙，忒提斯海底材料渠道照价入账",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 238,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 238
+    },
+    "E239": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 239,
+      "id": "E239",
+      "objective_fact": "封存半神碎片边界实测，残念污染代价再显形，只测边界不拆完整权柄，神火消耗认账，熔炉来历只埋不揭",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 239,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 239
+    },
+    "E240": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 240,
+      "id": "E240",
+      "objective_fact": "证据十五格阶段合册，时辰经手铃号成串盘点，见证人轮换签字副本更新，夜里新痕迹添第十六格",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 240,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 240
     }
   },
   "wordcount_records": {
@@ -6012,6 +6077,66 @@
         "min": 2000
       },
       "body_sha256": "ebb600ba0bd1e458f60546cf6a3cc8456966a6c6d19ba0479ca018a832231400",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "236": {
+      "actual": 2096,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "0956940e51bc5d97f8d72455f6b486f852b978630691d89d691b6734521d84a4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "237": {
+      "actual": 2004,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a5df3ee66f885534dff4561c6aa0c92fdd5b2fd7e6f9be14f27edbbe99616d41",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "238": {
+      "actual": 2012,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "7e8cf741f5e7299eeb011fadbe112bbad1e58586166a94faa24628cea2a3b4be",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "239": {
+      "actual": 2018,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "416a314c75e8944518a5c78ee141e84d97c21d590e262399c88d3afd89801d40",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "240": {
+      "actual": 2016,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "3d2cf7db34bbbcb63bd3bb5a93575606309baf0d797df99ec99c4dcb937e1b3f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
