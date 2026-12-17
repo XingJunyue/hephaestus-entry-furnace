@@ -65,7 +65,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "军团二期阶梯价分批材料抵账框架签字"
+      "state": "二期排产产能再平衡工时上限守死"
     }
   },
   "context": {
@@ -82,7 +82,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第131章照细纲推进"
+      "第136章照细纲推进"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -92,16 +92,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 128,
-        "summary": "农具分批赶农时产能守封顶"
+        "chapter": 133,
+        "summary": "碎片槽位相克封存登记不硬拼"
       },
       {
-        "chapter": 129,
-        "summary": "非登记造物查源侍女私单，照册退回留痕"
+        "chapter": 134,
+        "summary": "战利品归属抵账对清，阿瑞斯签字"
       },
       {
-        "chapter": 130,
-        "summary": "军团二期阶梯价分批材料抵账框架签字"
+        "chapter": 135,
+        "summary": "二期排产产能再平衡工时上限守死"
       }
     ]
   },
@@ -135,9 +135,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 130,
+  "last_committed_chapter": 135,
   "schema_version": 4,
-  "state_revision": 132,
+  "state_revision": 137,
   "timeline": {
     "E001": {
       "characters": [
@@ -1832,6 +1832,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 130
+    },
+    "E131": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 131,
+      "id": "E131",
+      "objective_fact": "雅典娜评估残甲拆解三笔预算，停炉线立",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 131,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 131
+    },
+    "E132": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 132,
+      "id": "E132",
+      "objective_fact": "拆残甲剥出半神权柄碎片，残念代价显形",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 132,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 132
+    },
+    "E133": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 133,
+      "id": "E133",
+      "objective_fact": "碎片槽位相克封存登记不硬拼",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 133,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 133
+    },
+    "E134": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 134,
+      "id": "E134",
+      "objective_fact": "战利品归属抵账对清，阿瑞斯签字",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 134,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 134
+    },
+    "E135": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 135,
+      "id": "E135",
+      "objective_fact": "二期排产产能再平衡工时上限守死",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 135,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 135
     }
   },
   "wordcount_records": {
@@ -3390,6 +3455,66 @@
         "min": 2000
       },
       "body_sha256": "378f56635d25618ef0b4a8becc289f6c401f88f3f1e67076c00536b3aa6ed764",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "131": {
+      "actual": 2264,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "ae2b551813ab59c1b78b01ec56e46277cf9ea0cc2978c30fa7a0110d4050efb2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "132": {
+      "actual": 2146,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "78b4e34a9f90556eaa34a1e613f7fbbc85d76138cf1783b24693511f519548c9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "133": {
+      "actual": 2030,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "1020ad945108cdde6f57ae7c47487bf8728c21d0b1ad8f0c287b572620959a09",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "134": {
+      "actual": 2053,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a502050a4a123ca636d50dc8200db6ef7daad8590c9102f7f1b0111361e739e8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "135": {
+      "actual": 2032,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "ed9715fb58be3ecfd3e05c63930020495b20e2893e273ba565ac49eb78f7b78d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
