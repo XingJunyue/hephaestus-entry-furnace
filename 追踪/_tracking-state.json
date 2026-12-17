@@ -49,20 +49,21 @@
       "knowledge": [
         "定价规矩立住",
         "划界文书生效",
-        "锁链探查批复边界三条"
+        "英雄投资双线十日时限"
       ],
-      "location": "返程驿站至第三城",
+      "location": "第三城试验炉",
       "open_threads": [
         "熔炉来历",
         "残念污染",
         "普罗米修斯锁链",
-        "忒提斯铠甲"
+        "忒提斯铠甲",
+        "赫拉克勒斯装备命脉"
       ],
       "relationships": [
         "雅典娜同盟雏形",
         "忒提斯养母"
       ],
-      "state": "第380章《急讯》返程污染压制登记成册，英雄投资名单急讯钩子接381"
+      "state": "第385章《相克》槽位相克裂片付代价，分层缓冲中档胜出，使者先到钩386"
     }
   },
   "context": {
@@ -79,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第381章赫拉克勒斯装备命脉与忒提斯铠甲材料"
+      "第386章赫拉克勒斯试穿验货"
     ],
     "position": {
-      "scene": "返程驿站至第三城",
+      "scene": "第三城试验炉",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 378,
-        "summary": "第378章《松环》第七环松动证据登记，宙斯加派巡逻博弈照账还价"
+        "chapter": 383,
+        "summary": "第383章《截胡》价牌验货规矩截胡渠道，商行长约神殿保席匠人现结，忒提斯到礁湾钩384"
       },
       {
-        "chapter": 379,
-        "summary": "第379章《留话》普罗米修斯留话，改巡逻时辰与鹰食供给规矩因果改道第一步"
+        "chapter": 384,
+        "summary": "第384章《海底》忒提斯接洽铠甲材料，恩情账本第一页翻开，冷铁词条残缺半行钩385"
       },
       {
-        "chapter": 380,
-        "summary": "第380章《急讯》返程污染压制登记成册，英雄投资名单急讯钩子接381"
+        "chapter": 385,
+        "summary": "第385章《相克》槽位相克裂片付代价，分层缓冲中档胜出，使者先到钩386"
       }
     ]
   },
@@ -132,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 380,
+  "last_committed_chapter": 385,
   "schema_version": 4,
-  "state_revision": 382,
+  "state_revision": 389,
   "timeline": {
     "E201": {
       "characters": [
@@ -2475,6 +2476,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 380
+    },
+    "E381": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 381,
+      "id": "E381",
+      "objective_fact": "第381章《拆账》急讯拆账十日排程钉墙，产能神火代价先扣，订单供方挂神殿印钩382",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 381,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 381
+    },
+    "E382": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 382,
+      "id": "E382",
+      "objective_fact": "第382章《流向》三家供方劣料敲检现形，商行低价免验包全单钩383",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 382,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 382
+    },
+    "E383": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 383,
+      "id": "E383",
+      "objective_fact": "第383章《截胡》价牌验货规矩截胡渠道，商行长约神殿保席匠人现结，忒提斯到礁湾钩384",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 383,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 383
+    },
+    "E384": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 384,
+      "id": "E384",
+      "objective_fact": "第384章《海底》忒提斯接洽铠甲材料，恩情账本第一页翻开，冷铁词条残缺半行钩385",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 384,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 384
+    },
+    "E385": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 385,
+      "id": "E385",
+      "objective_fact": "第385章《相克》槽位相克裂片付代价，分层缓冲中档胜出，使者先到钩386",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 385,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 385
     }
   },
   "wordcount_records": {
@@ -4593,6 +4659,46 @@
     "380": {
       "actual": 2014,
       "body_sha256": "38cc264840cd9640d3ad5d4e3b8af18f69bcf6d0e701ccd10fa1409740e61ea8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "381": {
+      "actual": 2090,
+      "body_sha256": "ccfcd53b156a060c1317da98b1996512c7e401e9e3bcec3ead635b16004ec514",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "382": {
+      "actual": 2017,
+      "body_sha256": "6cd69d1053a68c7e65c3519c3afdf8d898d3ca6a49d5a5f20d89359d75c45888",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "383": {
+      "actual": 2096,
+      "body_sha256": "679bf9285c8f3b7b4ef91c85d846d6b01e9eb97e3686e0b00c009216dd67688d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "384": {
+      "actual": 2031,
+      "body_sha256": "73fa6bc27de6a8bc73608c20420d636b2597092f53e6a239c4784bdd6b4faf8e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "385": {
+      "actual": 2004,
+      "body_sha256": "2d7673ad60ae2f713522566ff5cae0385ec0f94d55e80e1e863e11c0b73bc011",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
