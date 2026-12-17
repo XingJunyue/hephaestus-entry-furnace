@@ -51,7 +51,7 @@
         "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角",
+      "location": "听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角不追责、只登记，残段封入冷账二号匣，与一号匣并排，母子冷账暂告段落，线埋下不断。"
+      "state": "听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山传来锁链环扣松动的回响；主角只登记、只探路，克制硬救冲动，听证名单定稿。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "封存库深处，铠甲胚的封条轻轻动了一下，敲击声比昨夜多了一下。"
+      "名单末尾，主角添上自己的名字，陈述人头一个。"
     ],
     "position": {
-      "scene": "修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角",
+      "scene": "听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山",
       "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 538,
-        "summary": "第538章《定价》山上中间人闻讯上门，愿以十倍金价回购残段、要求不登记；主角按旧金牌价定价、坚持登记入账，体面与定价当面相撞，中间人带价而回。"
+        "chapter": 543,
+        "summary": "第543章《季报上山》审计季报编制送山上——出货、雇工、工钱、利润、第六城供货契约与互供调度逐项入册，常驻审计签字封匣，赫尔墨斯携报上山；工坊内部为听证提前一月做准备，账目自查先行。"
       },
       {
-        "chapter": 539,
-        "summary": "第539章《冷账》付款凭证按牌价一分不差，附条件：残段封存、不得展出、不得再拆；主角逐条回函——封存可以，条件须登记，价钱照牌、规矩照册，母子之间只剩账面往来。"
+        "chapter": 544,
+        "summary": "第544章《山上评估》季报在奥林匹斯议事殿宣读，宙斯一方评估工业网——雇工规模、五城互供、第六城供货变通、英雄装备登记逐项摆上台面；赫拉言辞克制而分量重，雅典娜以条文与事实说话；宙斯定下听证基调，明面摊牌临近。"
       },
       {
-        "chapter": 540,
-        "summary": "第540章《双匣》修补匠工号查明——首届毕业生曾在山下金铺接过修补活，链段经他手流入旧货渠道；主角不追责、只登记，残段封入冷账二号匣，与一号匣并排，母子冷账暂告段落，线埋下不断。"
+        "chapter": 545,
+        "summary": "第545章《锁链回应》听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山传来锁链环扣松动的回响；主角只登记、只探路，克制硬救冲动，听证名单定稿。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 540,
+  "last_committed_chapter": 545,
   "schema_version": 4,
-  "state_revision": 544,
+  "state_revision": 549,
   "timeline": {
     "E401": {
       "characters": [
@@ -1956,6 +1956,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业因果收网",
       "updated_chapter": 540
+    },
+    "E541": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 541,
+      "id": "E541",
+      "objective_fact": "第541章《供货契约》第六城代表在禁令限制下求入网被拒，转而签「供货契约不入网」——照价牌买货、自建仓房、自担运输，工坊只供货、供维修手册与培训名额；常驻审计逐条核对禁令原文，确认供货贸易在禁令条文之外，签字见证。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 541,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 541
+    },
+    "E542": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 542,
+      "id": "E542",
+      "objective_fact": "第542章《第一车货》第六城首批供货在途遇雨路断，靠工业网五城互供与水路备选方案改道送达；总厂一座炉检修，邻城分厂补货顶上，工业网韧性在实事里显形；第六城学徒抵达总厂入学。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 542,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 542
+    },
+    "E543": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 543,
+      "id": "E543",
+      "objective_fact": "第543章《季报上山》审计季报编制送山上——出货、雇工、工钱、利润、第六城供货契约与互供调度逐项入册，常驻审计签字封匣，赫尔墨斯携报上山；工坊内部为听证提前一月做准备，账目自查先行。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 543,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 543
+    },
+    "E544": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 544,
+      "id": "E544",
+      "objective_fact": "第544章《山上评估》季报在奥林匹斯议事殿宣读，宙斯一方评估工业网——雇工规模、五城互供、第六城供货变通、英雄装备登记逐项摆上台面；赫拉言辞克制而分量重，雅典娜以条文与事实说话；宙斯定下听证基调，明面摊牌临近。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 544,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 544
+    },
+    "E545": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 545,
+      "id": "E545",
+      "objective_fact": "第545章《锁链回应》听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山传来锁链环扣松动的回响；主角只登记、只探路，克制硬救冲动，听证名单定稿。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 545,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 545
     }
   },
   "wordcount_records": {
@@ -3074,6 +3139,46 @@
     "540": {
       "actual": 2131,
       "body_sha256": "94e7df11548914af9147ee18395538ecf061d6595b71f88c2df43ce444f4d180",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "541": {
+      "actual": 2190,
+      "body_sha256": "d3e2103df2ffde49b06cdcba6c73f33369ef9645277e618c8f866d0285e97e26",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "542": {
+      "actual": 2160,
+      "body_sha256": "a053de85ec3827b5a791523ba904410a67064f4f1acbf6e783ab4eb2ef1a2cd7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "543": {
+      "actual": 2298,
+      "body_sha256": "f219b1d07a2d023ca185d4b7c7c0e5571c2e1fcaeab401d2ea64e6f4d632ecc8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "544": {
+      "actual": 2084,
+      "body_sha256": "947815cf7e849e9ba7371cacb27e385ced51ad8825dce7e09ef60829be1e76cd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "545": {
+      "actual": 2055,
+      "body_sha256": "7a845828de0da14b72a6a608362b91c3cde5dcb33ebb162720b2a9049b27f7f0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
