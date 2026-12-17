@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "贵族以地契与税额起诉第五城，证据真实有力；他认下部分旧税，分期偿付，换长期契约与水权确认；代价是现金流吃紧、两处扩厂推迟"
+      "state": "封存库敲击停了，样品变冷，众人反而不安；排查发现残念转入分时封存的傀儡核心，压制法意外进阶但风险未知；代价是傀儡核心隔离观察、压制轮值加倍"
     }
   },
   "context": {
@@ -80,7 +80,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "判决书末尾附带神殿旁听意见，措辞耐人寻味。"
+      "夜里傀儡自己敲了三下墙。"
     ],
     "position": {
       "scene": "工坊",
@@ -90,16 +90,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 483,
-        "summary": "第483章《海猎》海底猎队与青铜蟹协同猎低阶海兽，完整天赋拆解只取低阶天赋用于护具，残念代价以压制轮值与封存分时承担；猎获护具当场试穿挡住毒刺"
+        "chapter": 488,
+        "summary": "第488章《纠错》山上使者当众误述工业网数据，雅典娜公开纠正事实，逐项报出正确数字，不讲私情；立场松动明显，只到同行；代价是她回山要面对质询，他欠下公开的人情账"
       },
       {
-        "chapter": 484,
-        "summary": "第484章《分校》学校分校由首届毕业生任教，家长质疑教学质量，公开考核定级：毕业生教师与老匠人同场授课、学生作品盲评；凡人教师站上讲台，代价是分校前两季学费减免、总校派督学"
+        "chapter": 489,
+        "summary": "第489章《锁链信》普罗米修斯经鹰传回石片，警告宙斯在拟禁令、余烬借旧战场图找路；他决定提前囤料与分散封存，代价是囤料占用现金、分散封存增加守值人手"
       },
       {
-        "chapter": 485,
-        "summary": "第485章《诉讼》贵族以地契与税额起诉第五城，证据真实有力；他认下部分旧税，分期偿付，换长期契约与水权确认；代价是现金流吃紧、两处扩厂推迟"
+        "chapter": 490,
+        "summary": "第490章《静默》封存库敲击停了，样品变冷，众人反而不安；排查发现残念转入分时封存的傀儡核心，压制法意外进阶但风险未知；代价是傀儡核心隔离观察、压制轮值加倍"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 485,
+  "last_committed_chapter": 490,
   "schema_version": 4,
-  "state_revision": 489,
+  "state_revision": 494,
   "timeline": {
     "E401": {
       "characters": [
@@ -1241,6 +1241,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 485
+    },
+    "E486": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 486,
+      "id": "E486",
+      "objective_fact": "第486章《验货日》公开验货：工坊工具、行会工具、神殿旧器同场耐久测试，胜负分项，行会锉刀一项更好，他当场按价采购并挂牌说明；代价是采购支出与自家短板公开",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 486,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 486
+    },
+    "E487": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 487,
+      "id": "E487",
+      "objective_fact": "第487章《神殿价》神殿维修价牌试点，祭司与工坊共同定价，祭品损耗透明化触动既得利益，中间人施压；祭司顶住压力保住价牌，代价是祭司被调离肥缺、试点范围缩小",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 487,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 487
+    },
+    "E488": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 488,
+      "id": "E488",
+      "objective_fact": "第488章《纠错》山上使者当众误述工业网数据，雅典娜公开纠正事实，逐项报出正确数字，不讲私情；立场松动明显，只到同行；代价是她回山要面对质询，他欠下公开的人情账",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 488,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 488
+    },
+    "E489": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 489,
+      "id": "E489",
+      "objective_fact": "第489章《锁链信》普罗米修斯经鹰传回石片，警告宙斯在拟禁令、余烬借旧战场图找路；他决定提前囤料与分散封存，代价是囤料占用现金、分散封存增加守值人手",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 489,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 489
+    },
+    "E490": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 490,
+      "id": "E490",
+      "objective_fact": "第490章《静默》封存库敲击停了，样品变冷，众人反而不安；排查发现残念转入分时封存的傀儡核心，压制法意外进阶但风险未知；代价是傀儡核心隔离观察、压制轮值加倍",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 490,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 490
     }
   },
   "wordcount_records": {
@@ -1919,6 +1984,46 @@
     "485": {
       "actual": 2065,
       "body_sha256": "e65fb44e60c0e9677cb653cfc0e17a8e5882b3b20806fd6b4c4c09e5efed218a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "486": {
+      "actual": 2035,
+      "body_sha256": "bc76e069e0a1647aa588133ada42fd55dd2ef7bf4e8b7c0c81fce805f189679e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "487": {
+      "actual": 2011,
+      "body_sha256": "0ea7d41a8ecf30c016c4ef1306b071314398c01b4b676c71da46c6a8a6a4ecee",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "488": {
+      "actual": 2026,
+      "body_sha256": "bf6cc792da52d7c8b01210513e10d3a199cb9e2f9f4bc57126154954252e73c1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "489": {
+      "actual": 2034,
+      "body_sha256": "4292655d8cda89045ee2c0c84c7f852a35dc8c14068ce9aa87f041d82718359c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "490": {
+      "actual": 2050,
+      "body_sha256": "b9d60e299e4b2080fcec4deac24ec6aa8e139e08bfb51b2939f86abd851a7d52",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
