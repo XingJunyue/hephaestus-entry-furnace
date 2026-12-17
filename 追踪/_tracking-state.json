@@ -67,7 +67,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "证据副本异地封存见证人签字成套空白第二例浮现"
+      "state": "扩产节点兑现证据册合册盘点新线头浮现"
     }
   },
   "context": {
@@ -84,7 +84,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第176章空白格第二例复核"
+      "第181章新订单与新痕迹"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -94,16 +94,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 173,
-        "summary": "尼科斯补签逾期成绩作废重考排期工时照结"
+        "chapter": 178,
+        "summary": "赫拉完美继承人程序施压照册顶回"
       },
       {
-        "chapter": 174,
-        "summary": "婚姻账季度对账公私分列签字落定"
+        "chapter": 179,
+        "summary": "雅典娜条文评估只讲道理缺口照改"
       },
       {
-        "chapter": 175,
-        "summary": "证据副本异地封存见证人签字成套空白第二例浮现"
+        "chapter": 180,
+        "summary": "扩产节点兑现证据册合册盘点新线头浮现"
       }
     ]
   },
@@ -137,9 +137,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 175,
+  "last_committed_chapter": 180,
   "schema_version": 4,
-  "state_revision": 177,
+  "state_revision": 182,
   "timeline": {
     "E001": {
       "characters": [
@@ -2419,6 +2419,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 175
+    },
+    "E176": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 176,
+      "id": "E176",
+      "objective_fact": "空白格第二例编号入册克洛伊补旁注自保",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 176,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 176
+    },
+    "E177": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 177,
+      "id": "E177",
+      "objective_fact": "产能三成再谈判照工时账顶回加急照价",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 177,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 177
+    },
+    "E178": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 178,
+      "id": "E178",
+      "objective_fact": "赫拉完美继承人程序施压照册顶回",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 178,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 178
+    },
+    "E179": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 179,
+      "id": "E179",
+      "objective_fact": "雅典娜条文评估只讲道理缺口照改",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 179,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 179
+    },
+    "E180": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 180,
+      "id": "E180",
+      "objective_fact": "扩产节点兑现证据册合册盘点新线头浮现",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 180,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 180
     }
   },
   "wordcount_records": {
@@ -4517,6 +4582,66 @@
         "min": 2000
       },
       "body_sha256": "9ba18c883557e8d44b4d30645354b48423e6297d0536d8787bcc62a8b5e60ce5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "176": {
+      "actual": 2036,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "9bcaf8bc99cce66c50d62c1ec638e71fa8bc931c2b7a29e949526b33790d7a2a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "177": {
+      "actual": 2017,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "f76861588308e77107b47cc1c921bca7865ef10ae75e2be5a0a8536922cb65fa",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "178": {
+      "actual": 2005,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "f39b5f2754bea7fdfe18677d8c6d227c2ba3119394b55eefe8468f843dfe321f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "179": {
+      "actual": 2007,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "2da1785b063488bb9967e41b379d23eed67a4fdc12cdd1291081b4614f06b5a7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "180": {
+      "actual": 2014,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "32aa8d0d4e24caa3ff1509b3dff0f6394ccecd53b9d9d1a456511d7c8fb6f633",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
