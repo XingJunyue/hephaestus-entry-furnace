@@ -40,25 +40,24 @@
     "赫菲斯托斯": {
       "abilities_resources": [
         "万物词条熔炉",
-        "青铜蟹",
-        "完整天赋疾游（封存）",
+        "两只青铜蟹",
         "海底材料渠道"
       ],
-      "goal": "造第二只蟹拼疾游",
+      "goal": "扩产立足，逼退试探",
       "identity": "锻造神，九岁，利姆诺斯工坊主",
       "knowledge": [
-        "完整天赋残念强十倍"
+        "山上盯梢"
       ],
       "location": "利姆诺斯工坊",
       "open_threads": [
-        "第二只蟹",
-        "山上来人",
+        "神使再访",
+        "熔炉来历",
         "残念累积"
       ],
       "relationships": [
-        "岛民订单涨价仍排队"
+        "学徒分组"
       ],
-      "state": "神火消耗大，手指抽动已压住"
+      "state": "海族工匠登岛学艺产能涨四成"
     }
   },
   "context": {
@@ -75,26 +74,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第15章：第二只蟹立项扩产，神使回报奥林匹斯"
+      "第20章：傀儡小队成形"
     ],
     "position": {
-      "scene": "料船航道与利姆诺斯码头",
-      "story_time": "料船首航日",
+      "scene": "利姆诺斯工坊",
+      "story_time": "登岛一月余",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 12,
-        "summary": "乘青铜蟹回海底见忒提斯与欧律诺墨，汇报岛上局面，当面承诺日后亲手打不问缘由，恩情落定F002加深，海族工匠态度转变"
+        "chapter": 17,
+        "summary": "议会书记官谈合作，他守牌价加优先两成、税照交、学徒不登记，谈下长约自治默契"
       },
       {
-        "chapter": 13,
-        "summary": "与欧律诺墨敲定海底材料渠道每月一船料，海族工匠可来学艺守工坊规矩，修闸门轴示范残词条用法，欧律诺墨提醒低阶海怪闹航道"
+        "chapter": 18,
+        "summary": "邻岛商会拦料船，双蟹护航逼退"
       },
       {
-        "chapter": 14,
-        "summary": "首航押船遇低阶海怪，青铜蟹夹住他亲手三锤击杀，第一次拆出完整低阶天赋疾游，残念污染显形神火烧掉七成，词条封存待第二只蟹，订单涨价两成"
+        "chapter": 19,
+        "summary": "海族工匠登岛学艺产能涨四成"
       }
     ]
   },
@@ -105,8 +104,8 @@
       "planned_resolution_chapter": null,
       "planted_chapter": 1,
       "status": "已埋",
-      "summary": "熔炉来历不明，炉身纹路前世从未见过",
-      "updated_chapter": 1
+      "summary": "熔炉来历不明，草图陌生线与熔炉太合身令人不安",
+      "updated_chapter": 15
     },
     "F002": {
       "id": "F002",
@@ -128,9 +127,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 14,
+  "last_committed_chapter": 19,
   "schema_version": 4,
-  "state_revision": 15,
+  "state_revision": 20,
   "timeline": {
     "E001": {
       "characters": [
@@ -317,6 +316,71 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余",
       "updated_chapter": 14
+    },
+    "E015": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 15,
+      "id": "E015",
+      "objective_fact": "第二只蟹壳体成型，奥林匹斯命人盯紧工坊",
+      "reader_knowledge": "读者知道山上在盯梢",
+      "reveal_chapter": 15,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 15
+    },
+    "E016": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 16,
+      "id": "E016",
+      "objective_fact": "装核心拼完整天赋疾游，第二只蟹试航速度翻倍，议会书记官明日登岛谈合作",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 16,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 16
+    },
+    "E017": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 17,
+      "id": "E017",
+      "objective_fact": "议会书记官谈合作，他守牌价加优先两成、税照交、学徒不登记，谈下长约自治默契",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 17,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 17
+    },
+    "E018": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 18,
+      "id": "E018",
+      "objective_fact": "邻岛商会拦料船，双蟹护航逼退",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 18,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 18
+    },
+    "E019": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 19,
+      "id": "E019",
+      "objective_fact": "海族工匠登岛学艺产能涨四成",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 19,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 19
     }
   },
   "wordcount_records": {
@@ -483,6 +547,66 @@
         "min": 2000
       },
       "body_sha256": "b69276f1a5d2df37a3310457a07253ea285b768807711f536412825225ee5b45",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "15": {
+      "actual": 2000,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "ace0a9e8c9e86837e2136264411b983e5a5c99240ee4755e798d261d84d4600d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "16": {
+      "actual": 2001,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "772125361424ceb622fc7998e8aafa3d54f91addcba7a500133c168327732198",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "17": {
+      "actual": 2062,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "67d9ed415f6287b7b52359eed2f871bb1229aa26fc87b4ff6e7c872769bb2e9d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "18": {
+      "actual": 2000,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "0c9deb109dfc2b4c409ff33933fee253b1eb74870e7d03e010e47679779a8011",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "19": {
+      "actual": 2003,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "3c3f5d8b697591d5dc96064ab9543856094b70580023422c69e3b04e0aec3a2f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
