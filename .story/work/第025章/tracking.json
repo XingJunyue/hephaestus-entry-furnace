@@ -1,27 +1,27 @@
 {
  "schema_version": 1,
  "mode": "append",
- "chapter": 20,
- "chapter_title": "小队成形",
- "expected_state_revision": 20,
+ "chapter": 25,
+ "chapter_title": "神使二访",
+ "expected_state_revision": 25,
  "delta": {
-  "result": "第三只蟹成形傀儡小队雏形，陶会长登岛入股包销买图纸被拒，袖口金线疑与山上有关",
+  "result": "神使征调令被逼退",
   "character_changes": [
    {
     "name": "赫菲斯托斯",
-    "change": "第三只蟹成形傀儡小队雏形，陶会长登岛入股包销买图纸被拒，袖口金线疑与山上有关"
+    "change": "神使征调令被逼退"
    }
   ],
   "foreshadow_changes": [],
   "timeline_events": [
    {
     "action": "upsert",
-    "id": "E020",
+    "id": "E025",
     "story_time": "登岛一月余",
-    "objective_fact": "第三只蟹成形傀儡小队雏形，陶会长登岛入股包销买图纸被拒，袖口金线疑与山上有关",
+    "objective_fact": "神使征调令被逼退",
     "reader_knowledge": "读者跟进工坊局面",
     "reveal_status": "部分揭示",
-    "reveal_chapter": 20,
+    "reveal_chapter": 25,
     "characters": [
      "赫菲斯托斯"
     ]
@@ -29,7 +29,7 @@
   ],
   "constraints": [],
   "next_chapter_commitments": [
-   "第21章：商会暗手"
+   "第26章：第四只蟹"
   ],
   "retired_context_items": [],
   "retired_characters": []
@@ -59,7 +59,7 @@
    "identity": "锻造神，九岁，利姆诺斯工坊主",
    "location": "利姆诺斯工坊",
    "goal": "扩产立足，逼退试探",
-   "state": "第三只蟹成形傀儡小队雏形，陶会长登岛入股包销买图纸被拒，袖口金线疑与山上有关",
+   "state": "神使征调令被逼退",
    "abilities_resources": [
     "万物词条熔炉",
     "两只青铜蟹",

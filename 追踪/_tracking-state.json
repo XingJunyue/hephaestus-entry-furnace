@@ -57,7 +57,7 @@
       "relationships": [
         "学徒分组"
       ],
-      "state": "海族工匠登岛学艺产能涨四成"
+      "state": "陶会长账目"
     }
   },
   "context": {
@@ -74,7 +74,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第20章：傀儡小队成形"
+      "第25章：神使二访"
     ],
     "position": {
       "scene": "利姆诺斯工坊",
@@ -84,16 +84,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 17,
-        "summary": "议会书记官谈合作，他守牌价加优先两成、税照交、学徒不登记，谈下长约自治默契"
+        "chapter": 22,
+        "summary": "商会挖学徒失败"
       },
       {
-        "chapter": 18,
-        "summary": "邻岛商会拦料船，双蟹护航逼退"
+        "chapter": 23,
+        "summary": "商会仿货拆穿"
       },
       {
-        "chapter": 19,
-        "summary": "海族工匠登岛学艺产能涨四成"
+        "chapter": 24,
+        "summary": "陶会长账目"
       }
     ]
   },
@@ -127,9 +127,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 19,
+  "last_committed_chapter": 24,
   "schema_version": 4,
-  "state_revision": 20,
+  "state_revision": 25,
   "timeline": {
     "E001": {
       "characters": [
@@ -381,6 +381,71 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余",
       "updated_chapter": 19
+    },
+    "E020": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 20,
+      "id": "E020",
+      "objective_fact": "傀儡小队成形陶会长被拒",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 20,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 20
+    },
+    "E021": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 21,
+      "id": "E021",
+      "objective_fact": "商会断盐海底盐田破局",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 21,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 21
+    },
+    "E022": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 22,
+      "id": "E022",
+      "objective_fact": "商会挖学徒失败",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 22,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 22
+    },
+    "E023": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 23,
+      "id": "E023",
+      "objective_fact": "商会仿货拆穿",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 23,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 23
+    },
+    "E024": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 24,
+      "id": "E024",
+      "objective_fact": "陶会长账目",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 24,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 24
     }
   },
   "wordcount_records": {
@@ -607,6 +672,66 @@
         "min": 2000
       },
       "body_sha256": "3c3f5d8b697591d5dc96064ab9543856094b70580023422c69e3b04e0aec3a2f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "20": {
+      "actual": 2000,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "4e11fe7f8b12f84be88575c13d1f47f63746b14ac8b2bd95118905e14cefdb7f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "21": {
+      "actual": 2010,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "f0880abcd4338481f3f2c431f641bc7d9f52897806bb989bb976ed0451327535",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "22": {
+      "actual": 2015,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "89f827866864ac63b00dcc07a15ee2ec31bb1e5ac035bcf947422db2ac6d01db",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "23": {
+      "actual": 2006,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "f78a300bdfbbf1e1fe9c72bd94f0a42b0dcb395d85d4ef3fb60dbaa9a6c27a5a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "24": {
+      "actual": 2019,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "05f17d01828740d0307f18ed20a3618be7f0736692b283c355e51cd0dd4e1d4b",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
