@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "海底花园",
+      "location": "城邦广场",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "他把目录公开的边界讲清，她收回海印并交出联名发起人的名单"
+      "state": "他站在价牌下不动，鹰爪下垂着回送包裹的空绳结，传信渠道在众目睽睽下跑通"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "名单第一个名字是神殿大祭司，第二个是行会会长"
+      "雅典娜在人群外看着他，第一次没有站在神殿那一侧"
     ],
     "position": {
-      "scene": "海底花园",
+      "scene": "城邦广场",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 423,
-        "summary": "第423章《下海》他摊开材料账，海底料只占三成且价钱照牌，工匠头领当场续了供货约"
+        "chapter": 428,
+        "summary": "第428章《祭器响》他当众拆开外层查验，敲击来自祭器与余烬碎矿同仓共振，碎矿正是行会低价货混入的"
       },
       {
-        "chapter": 424,
-        "summary": "第424章《胚料》他翻开账本第一页，恩情与料钱分列，承诺当面重申，胚料继续封存等她开口那日"
+        "chapter": 429,
+        "summary": "第429章《大祭司》他交出数据副本，正本封存，祭典照常，神殿欠工坊一个人情写进登记册"
       },
       {
-        "chapter": 425,
-        "summary": "第425章《欧律诺墨》他把目录公开的边界讲清，她收回海印并交出联名发起人的名单"
+        "chapter": 430,
+        "summary": "第430章《鹰过城》他站在价牌下不动，鹰爪下垂着回送包裹的空绳结，传信渠道在众目睽睽下跑通"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 425,
+  "last_committed_chapter": 430,
   "schema_version": 4,
-  "state_revision": 429,
+  "state_revision": 434,
   "timeline": {
     "E201": {
       "characters": [
@@ -3061,6 +3061,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 425
+    },
+    "E426": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 426,
+      "id": "E426",
+      "objective_fact": "第426章《名单》他决定祭典照常供货，证据分三处封存，角力摆到明面反而好算账",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 426,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 426
+    },
+    "E427": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 427,
+      "id": "E427",
+      "objective_fact": "第427章《验货官》他接受加刻却要求价牌同刻工坊编号，验货官请示半日后点头",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 427,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 427
+    },
+    "E428": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 428,
+      "id": "E428",
+      "objective_fact": "第428章《祭器响》他当众拆开外层查验，敲击来自祭器与余烬碎矿同仓共振，碎矿正是行会低价货混入的",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 428,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 428
+    },
+    "E429": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 429,
+      "id": "E429",
+      "objective_fact": "第429章《大祭司》他交出数据副本，正本封存，祭典照常，神殿欠工坊一个人情写进登记册",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 429,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 429
+    },
+    "E430": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 430,
+      "id": "E430",
+      "objective_fact": "第430章《鹰过城》他站在价牌下不动，鹰爪下垂着回送包裹的空绳结，传信渠道在众目睽睽下跑通",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 430,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 430
     }
   },
   "wordcount_records": {
@@ -5539,6 +5604,46 @@
     "425": {
       "actual": 2033,
       "body_sha256": "8e0b235f18a8d64904b41d287423eecee782603be2ac0056965dbeb103c341be",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "426": {
+      "actual": 2151,
+      "body_sha256": "8d41649985c0ea1aec74b43e6136bd71131ce975403a28d83616235b59dc1405",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "427": {
+      "actual": 2114,
+      "body_sha256": "3102586e0501c4075e0073c2de72ebcc4296514a19e8191a0d3d966d20facbb2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "428": {
+      "actual": 2117,
+      "body_sha256": "0001bd5323f9e73d8fe363a9e1af8cff3b123f68adbb94f0afb7fcc84d1e98ad",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "429": {
+      "actual": 2102,
+      "body_sha256": "6d0164470a9789f9766b2f9713040240c5df65284b0d21fac8dea36e0e81adfb",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "430": {
+      "actual": 2014,
+      "body_sha256": "43df84867ecdcb73346814ebddf20f09547cdbc01120fbfdd63391761a42c471",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
