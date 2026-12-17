@@ -51,7 +51,7 @@
         "旧战场双锁封存",
         "前世记忆持续衰减"
       ],
-      "location": "立项十日节点盘点落数：守门线、量产、能源、工匠、试作五项对册；决战布局第一子落下，岗哨傀儡进驻六城动力站换防图生效。章末",
+      "location": "节点盘点五项对册：守门线、量产、能源、工匠、试作；通牒到期军团未攻，门后先动，雅典娜站守线一侧；强钩701封锁与守门双线",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -64,7 +64,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "立项十日节点盘点落数：守门线、量产、能源、工匠、试作五项对册；决战布局第一子落下，岗哨傀儡进驻六城动力站换防图生效。章末山上最后通牒前兆文书夜至，门后敲击停了。"
+      "state": "节点盘点五项对册：守门线、量产、能源、工匠、试作；通牒到期军团未攻，门后先动，雅典娜站守线一侧；强钩701封锁与守门双线决战前哨。"
     }
   },
   "context": {
@@ -81,26 +81,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "接第651章推进守门、工业网与机械神国布局。"
+      "接第701章推进封锁与守门双线布局。"
     ],
     "position": {
-      "scene": "立项十日节点盘点落数：守门线、量产、能源、工匠、试作五项对册；决战布局第一子落下，岗哨傀儡进驻六城动力站换防图生效。章末山上最后通牒前兆文书夜至，门后敲击停了。",
-      "story_time": "第三卷收卷与第四卷机械神国开局",
+      "scene": "节点盘点五项对册：守门线、量产、能源、工匠、试作；通牒到期军团未攻，门后先动，雅典娜站守线一侧；强钩701封锁与守门双线决战前哨。",
+      "story_time": "第四卷机械神国量产与封锁",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 648,
-        "summary": "第648章《工牌》工匠体系与六城供料：矿料涨价对撞价牌规矩，工牌晋升当众发牌，神殿囤料被六城联采挡回。章末联采册送上山，附涨价凭证。"
+        "chapter": 698,
+        "summary": "第698章《对峙》阵前谈判最后开价，价牌自治与双锁条文摆上阵前案；赫菲斯托斯付让利守底线，阿瑞斯照军团逻辑还价，谈判登记入册。"
       },
       {
-        "chapter": 649,
-        "summary": "第649章《口信》赫尔墨斯带宙斯口信三条件试探：交余烬核、交图谱、傀儡数目报备；主角逐项开价还价，雅典娜同行签字背书守线结论。章末赫拉私信随文书匣同到。"
+        "chapter": 699,
+        "summary": "第699章《门缝》门后异动，门缝扩大兽影涌动，两军被迫同守一线；断锁撑线，替芯黑纹过半，污染代价当场付清，登记入册。"
       },
       {
-        "chapter": 650,
-        "summary": "第650章《第一子》立项十日节点盘点落数：守门线、量产、能源、工匠、试作五项对册；决战布局第一子落下，岗哨傀儡进驻六城动力站换防图生效。章末山上最后通牒前兆文书夜至，门后敲击停了。"
+        "chapter": 700,
+        "summary": "第700章《七百》节点盘点五项对册：守门线、量产、能源、工匠、试作；通牒到期军团未攻，门后先动，雅典娜站守线一侧；强钩701封锁与守门双线决战前哨。"
       }
     ]
   },
@@ -134,9 +134,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 650,
+  "last_committed_chapter": 700,
   "schema_version": 4,
-  "state_revision": 654,
+  "state_revision": 704,
   "timeline": {
     "E581": {
       "characters": [
@@ -1047,6 +1047,656 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷收卷与第四卷机械神国开局",
       "updated_chapter": 650
+    },
+    "E651": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 651,
+      "id": "E651",
+      "objective_fact": "第651章《通牒》宣读宙斯最后通牒，期限三十日，三条逐项登记、拒绝单方条款；通牒全文公开给六城看，付信用代价（供料商退订、垫款被抽）。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 651,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 651
+    },
+    "E652": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 652,
+      "id": "E652",
+      "objective_fact": "第652章《六城》六城代表表态分歧，第三城动摇谈条件；靠契约条文与灯火账稳住，付让利（动力站季费让一成、退契结清条款写明）。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 652,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 652
+    },
+    "E653": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 653,
+      "id": "E653",
+      "objective_fact": "第653章《第三线》量产第三线点火，工匠三班轮值，质检淘汰当众砸次品；日产爬坡，付工时与神火透支。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 653,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 653
+    },
+    "E654": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 654,
+      "id": "E654",
+      "objective_fact": "第654章《矿路》山上封矿路，联采改海路；忒提斯海底渠道照价供料，恩情与料钱分列两栏，运费照付。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 654,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 654
+    },
+    "E655": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 655,
+      "id": "E655",
+      "objective_fact": "第655章《囤料》神殿行会囤料抬价，六城联采与价牌公开账拆穿囤货数；行会内部分化，小行会倒向联采。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 655,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 655
+    },
+    "E656": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 656,
+      "id": "E656",
+      "objective_fact": "第656章《第五站》第五动力站试炉，地火引流小试；事故烫伤与蓄能匣损耗照付，只作试炉，余烬核不入炉。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 656,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 656
+    },
+    "E657": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 657,
+      "id": "E657",
+      "objective_fact": "第657章《验岗》岗哨傀儡批量验货，守站演练只拦不伤显代差；淘汰件当众公示编号与毛病。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 657,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 657
+    },
+    "E658": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 658,
+      "id": "E658",
+      "objective_fact": "第658章《侦骑》阿瑞斯军团侦骑试探动力站，傀儡岗拦阻登记；达蒙对峙不擦枪，阿瑞斯军团逻辑自洽。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 658,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 658
+    },
+    "E659": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 659,
+      "id": "E659",
+      "objective_fact": "第659章《守夜》雅典娜同行守门线夜巡，只讲条文道理；同行深化，立场落册，不落关系点。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 659,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 659
+    },
+    "E660": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 660,
+      "id": "E660",
+      "objective_fact": "第660章《复敲》门后敲击复起新节奏，余烬核共振，守门线外兽影集结；钩661余烬生物剥离核。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 660,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 660
+    },
+    "E661": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 661,
+      "id": "E661",
+      "objective_fact": "第661章《兽潮》通牒第十一日夜，余烬生物冲守门线，傀儡岗结盾墙、猎队侧翼合围，击杀一头披甲余烬兽，剥离完整余烬核，双锁登记入匣。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 661,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 661
+    },
+    "E662": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 662,
+      "id": "E662",
+      "objective_fact": "第662章《开核》双锁见证下亲手触碰完整余烬核拆解，熔炉四条硬约束逐项守住，提坦残念冲击，神火透支付账，词条轮廓初现。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 662,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 662
+    },
+    "E663": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 663,
+      "id": "E663",
+      "objective_fact": "第663章《守界》拆出完整中阶权柄词条，定界拒入，限度写明；污染加重，手背纹路爬上腕口，停炉半日付代价，不跳主神档。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 663,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 663
+    },
+    "E664": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 664,
+      "id": "E664",
+      "objective_fact": "第664章《入槽》入断锁主槽试装，与动力槽相克出事故，蓄能匣爆裂付账；调试登记动力纹路后，断锁从试作架站起，界面展开验货一角。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 664,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 664
+    },
+    "E665": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 665,
+      "id": "E665",
+      "objective_fact": "第665章《反噬》残念回涌夜，提坦守门梦境侵扰；压制法迭代，余烬核分匣轮值、守界看守轮值表落地，雅典娜记时辰同行守夜。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 665,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 665
+    },
+    "E666": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 666,
+      "id": "E666",
+      "objective_fact": "第666章《招安》宙斯招安使者欧迈俄斯分化六城，开价收编第六城：免税、矿路优先、议事殿席位，条件撤傀儡岗断联采；城主利西阿斯算盘真实。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 666,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 666
+    },
+    "E667": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 667,
+      "id": "E667",
+      "objective_fact": "第667章《投票》第六城工匠与农户投票，招安价牌与分账账本当众对读；工坊让利保自治，分账比例上调、电价下调，窄胜留城。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 667,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 667
+    },
+    "E668": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 668,
+      "id": "E668",
+      "objective_fact": "第668章《断供》山上断军需订单逼宫，军团甲胄订单全停；民用份额顶上，水车农具维修排队，产能账公开，利润代价照付。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 668,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 668
+    },
+    "E669": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 669,
+      "id": "E669",
+      "objective_fact": "第669章《询价》众神私下询价傀儡与守界，照价牌登记，军团用途不卖，守界只守线不外售；站队表初显，拒绝高价订单付代价。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 669,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 669
+    },
+    "E670": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 670,
+      "id": "E670",
+      "objective_fact": "第670章《封线》通牒过半，山上封锁线前移，补给车队在山口被拦登记；不硬闯，货物对册改走海路，运费延误代价入账。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 670,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 670
+    },
+    "E671": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 671,
+      "id": "E671",
+      "objective_fact": "第671章《海信》忒提斯海信抵达，阿喀琉斯将临战事、求铠甲时辰临近，恩情账第一页翻开。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 671,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 671
+    },
+    "E672": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 672,
+      "id": "E672",
+      "objective_fact": "第672章《开匣》下海开胚匣验胚，选材试拼付神火，母子灯下谈恩账料钱分列。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 672,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 672
+    },
+    "E673": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 673,
+      "id": "E673",
+      "objective_fact": "第673章《淬火》海盐淬火成胚甲，槽位只嵌低阶词条，残念轻触付代价。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 673,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 673
+    },
+    "E674": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 674,
+      "id": "E674",
+      "objective_fact": "第674章《交付》铠甲交付忒提斯保管，恩账结清一页，阿喀琉斯因果只登记。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 674,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 674
+    },
+    "E675": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 675,
+      "id": "E675",
+      "objective_fact": "第675章《回执》赫拉克勒斯装备实战回执续签，拒山上独家，英雄站队表添笔。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 675,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 675
+    },
+    "E676": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 676,
+      "id": "E676",
+      "objective_fact": "第676章《战傀》战傀儡首批核心亲手拼，完整低阶词条入核，工时硬限落册。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 676,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 676
+    },
+    "E677": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 677,
+      "id": "E677",
+      "objective_fact": "第677章《蓄能》能源瓶颈与蓄能匣轮换账，战时续航按日计，民用让电付代价。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 677,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 677
+    },
+    "E678": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 678,
+      "id": "E678",
+      "objective_fact": "第678章《演武》战傀儡守门线演武代差验货，只拦升级为拒入，侦骑记录带回。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 678,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 678
+    },
+    "E679": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 679,
+      "id": "E679",
+      "objective_fact": "第679章《抚恤》外哨伤亡抚恤册兑现，凡人队家属领钱领牌，工匠体系根基群像。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 679,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 679
+    },
+    "E680": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 680,
+      "id": "E680",
+      "objective_fact": "第680章《夜报》守门夜报余烬兽群再集结，门后敲击成句警告，钩众神站队。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 680,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 680
+    },
+    "E681": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 681,
+      "id": "E681",
+      "objective_fact": "第681章《站队表》通牒三十日将满，众神站队逐项登记公开：询价者问价、观望者留后路、军团派请战，册子摊在明处，站队先落字后落子。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 681,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 681
+    },
+    "E682": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 682,
+      "id": "E682",
+      "objective_fact": "第682章《回信》回赫拉私信只谈体面与定价：母子冷账推进不和解，她回赠条款试探收尾价，双方各自留后手。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 682,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 682
+    },
+    "E683": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 683,
+      "id": "E683",
+      "objective_fact": "第683章《爱神殿》阿佛洛狄忒爱神殿照价下单维修金网旧件与祭坛铜饰，旧婚姻账归档体面，站队中立登记签字。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 683,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 683
+    },
+    "E684": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 684,
+      "id": "E684",
+      "objective_fact": "第684章《请战》阿瑞斯请战军团逻辑陈述，宙斯按住另有算盘，达蒙军团对账装备与粮草，工坊照价补齐。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 684,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 684
+    },
+    "E685": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 685,
+      "id": "E685",
+      "objective_fact": "第685章《车队》补给车队闯封锁线，傀儡护送只拦不伤，封锁官提谟克勒斯照条文放行付过路账，矿料入仓。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 685,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 685
+    },
+    "E686": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 686,
+      "id": "E686",
+      "objective_fact": "第686章《断水》封锁升级断水源渠，六城水车与蓄水账顶住，贵族旧契约再卡被公开账挡回，水车夜转。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 686,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 686
+    },
+    "E687": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 687,
+      "id": "E687",
+      "objective_fact": "第687章《夜袭》余烬兽夜袭外哨，战傀儡首战守界词条显威，损耗抚恤付代价，外哨守住。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 687,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 687
+    },
+    "E688": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 688,
+      "id": "E688",
+      "objective_fact": "第688章《验伤》伤员与傀儡损耗盘点，污染渗外哨压制，神火透支停炉半日，量产线让路修复。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 688,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 688
+    },
+    "E689": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 689,
+      "id": "E689",
+      "objective_fact": "第689章《使者》宙斯使者伊里斯最后开价名分总管换图谱，逐项还价守底线，雅典娜只讲条文，谈判未破裂。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 689,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 689
+    },
+    "E690": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 690,
+      "id": "E690",
+      "objective_fact": "第690章《期限》通牒期限将至六城灯火盘点，军团下山前兆烽火，钩691污染清算与熔炉共鸣。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 690,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 690
+    },
+    "E691": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 691,
+      "id": "E691",
+      "objective_fact": "第691章《共鸣》通牒三十日将满，军团烽火已起；夜里熔炉与封存余烬共鸣加剧，陌生线浮现，敲击节奏与赫菲斯托斯心跳对齐，他以神火透支与停炉半夜为代价压住共鸣，成因一栏仍空着。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 691,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 691
+    },
+    "E692": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 692,
+      "id": "E692",
+      "objective_fact": "第692章《清算账》污染清算方案落册：断锁核心分核分置、总炉轮休、替芯承污逐日更换；违约金与产能代价逐项写明，六城代表签字认账。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 692,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 692
+    },
+    "E693": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 693,
+      "id": "E693",
+      "objective_fact": "第693章《送信》普罗米修斯以石片送信，锁链因果作见证；警告门后与山上两头算盘——门后在等两军先耗，山上在等守门线先垮；赫菲斯托斯回信照册，送信线登记入册。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 693,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 693
+    },
+    "E694": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 694,
+      "id": "E694",
+      "objective_fact": "第694章《备战册》决战布局第二子落下：守门线、动力站、六城联防三图落印，工匠三班战时表生效，六城签字认防区与补员规矩。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 694,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 694
+    },
+    "E695": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 695,
+      "id": "E695",
+      "objective_fact": "第695章《量产数》量产节点盘点数目落册：岗哨傀儡在册二百八十六具逐项对册，战傀儡首批十二具列队，淘汰公示贴上工坊外墙，数目经得起查。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 695,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 695
+    },
+    "E696": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 696,
+      "id": "E696",
+      "objective_fact": "第696章《同行》雅典娜视察六城与守门线，逐站核对备战册数目，签字背书备战册；同行立场再进一步，只到同行，道理上站定新定价一边。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 696,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 696
+    },
+    "E697": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 697,
+      "id": "E697",
+      "objective_fact": "第697章《下山》宙斯军团下山列阵封锁线外，阿瑞斯领军有军团逻辑，封锁官提谟克勒斯管登记；双方阵前登记对峙，数目互报，期限写明。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 697,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 697
+    },
+    "E698": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 698,
+      "id": "E698",
+      "objective_fact": "第698章《对峙》阵前谈判最后开价，价牌自治与双锁条文摆上阵前案；赫菲斯托斯付让利守底线，阿瑞斯照军团逻辑还价，谈判登记入册。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 698,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 698
+    },
+    "E699": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 699,
+      "id": "E699",
+      "objective_fact": "第699章《门缝》门后异动，门缝扩大兽影涌动，两军被迫同守一线；断锁撑线，替芯黑纹过半，污染代价当场付清，登记入册。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 699,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 699
+    },
+    "E700": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 700,
+      "id": "E700",
+      "objective_fact": "第700章《七百》节点盘点五项对册：守门线、量产、能源、工匠、试作；通牒到期军团未攻，门后先动，雅典娜站守线一侧；强钩701封锁与守门双线决战前哨。",
+      "reader_knowledge": "读者跟进通牒封锁、量产成军与守门双线",
+      "reveal_chapter": 700,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国量产与封锁",
+      "updated_chapter": 700
     }
   },
   "wordcount_records": {
@@ -1605,6 +2255,406 @@
     "650": {
       "actual": 2033,
       "body_sha256": "96c2d2a334ba97b6b60b8b30af3babb833ef909e7e1a67c09a296d0db8d81636",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "651": {
+      "actual": 2298,
+      "body_sha256": "b0095a14c35104adc53dfd2c2c3d7929b53c5ac0bf4d1c79eefc5c0eb9a0f805",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "652": {
+      "actual": 2161,
+      "body_sha256": "1956da52521881037a7c35d15f1b17fb5c2adb4214a63b1b2c341d0def1062d8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "653": {
+      "actual": 2150,
+      "body_sha256": "071632595c9c86fa16dafb2bdf1ba8746618be5bb528ce41b7cfe106072aa739",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "654": {
+      "actual": 2108,
+      "body_sha256": "2354846cb549068b1817ab3449be5b2e69bda1949eab6db5e4f45fd9e899c85c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "655": {
+      "actual": 2096,
+      "body_sha256": "b555b0fb77fe86ad6bdb90fee46169a01b0fa0ef29a140fb74cb5a767ba55c1d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "656": {
+      "actual": 2094,
+      "body_sha256": "3655fbb28738ed1ac0b73dfe4ec8a43126be9af5ca8988000c3eb3d17a8a94c7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "657": {
+      "actual": 2012,
+      "body_sha256": "9ad117f56e42b22d47e7e24398915ad21028134f79b5bdb13a8542427181c689",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "658": {
+      "actual": 2035,
+      "body_sha256": "e79041ea7616eb3c8b54426252d1a245dfcd0000c34921fe153f5ce4924d7f63",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "659": {
+      "actual": 2047,
+      "body_sha256": "07147b3d5563ae016cf187489d14635660a093154cf24e541c66f5a598073ae6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "660": {
+      "actual": 2078,
+      "body_sha256": "6d74a2fcff6eaa9a546af01e27982332ff2a24f6162e4a69874dc734d4526e0e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "661": {
+      "actual": 2117,
+      "body_sha256": "391b255c1a90498f29959ba10403b1a7522f36db470b9af5b1265ad842c3893a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "662": {
+      "actual": 2149,
+      "body_sha256": "2569aee31d5fdb49f378e8099d7c1253e2b220f9b6b4e476cd87a06b9e278344",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "663": {
+      "actual": 2094,
+      "body_sha256": "0672644e55786d650a4bd7ef5bebc54d79cba438de0247e0c7e6cb681e737c38",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "664": {
+      "actual": 2003,
+      "body_sha256": "d8d44f5e08205ec5106e91a5e5696eff50816010efaa235071659d2919e6eadf",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "665": {
+      "actual": 2078,
+      "body_sha256": "6b31aeb6172118062d7231d832f29b90ce308162c6fa1556af1a8663050b655b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "666": {
+      "actual": 2038,
+      "body_sha256": "ef76d67331cb2ac317a15491901a5b49748282841a6642e39ed509d1ac462d78",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "667": {
+      "actual": 2101,
+      "body_sha256": "8388affcd50561418d1d84fe0ec2ca912f3fd82eb9c613751fe9d59484d0357f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "668": {
+      "actual": 2028,
+      "body_sha256": "f50fd7b2921fa6fa4769a74fdc9a85d93c6663f1626d799ade9c0a27bd22b9ef",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "669": {
+      "actual": 2020,
+      "body_sha256": "de570128e9e1c5811113637d65115b760ad2e2b5de5a18d25b16cb8caa44cce8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "670": {
+      "actual": 2010,
+      "body_sha256": "1f0629c9683bc55fbf04a353624e33f5a7eaf450a8b1801538b64097de9b3cb4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "671": {
+      "actual": 2256,
+      "body_sha256": "c29ee559d22612fe8b8ea837f1baceb802171eedcd0525ae2a6276c6d9561b18",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "672": {
+      "actual": 2462,
+      "body_sha256": "8fc7d2c156017ed91fe52869a1203012c4db4244a9ea6a4d5fe3f18cceb3ca5b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "673": {
+      "actual": 2373,
+      "body_sha256": "b3752702cb648f9051227987a3471c83e4b4226fa1d4816e7247ede3cbdc1eb5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "674": {
+      "actual": 2339,
+      "body_sha256": "c9e4c097e637e8893f02612d7b8c84f248944a6111d5791427f36537d3897426",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "675": {
+      "actual": 2140,
+      "body_sha256": "0ca388fbeffaa27cd0c391e5a09d6c478c7328d734fc638e16c61fbaf70048a2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "676": {
+      "actual": 2110,
+      "body_sha256": "94025a27ef1bd9a4edbabd3fb8f3b16c90ef3a360ef12756f69a279ee38ea5ca",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "677": {
+      "actual": 2127,
+      "body_sha256": "c34aef3e96236b9de9efaca1a9a68cf3229e47b4557f5c2ed2713337666c49cc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "678": {
+      "actual": 2104,
+      "body_sha256": "0fdb40120eff2ba2372d8eb96804ee8ea51f2116a644ceb9d450cfb774d6b37d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "679": {
+      "actual": 2091,
+      "body_sha256": "67535bc23de22e38a5087392a11ba1bab2a0e7471e2a2dd3e88812b5a61406cd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "680": {
+      "actual": 2179,
+      "body_sha256": "edd51d55fe1d9b48146e080165e4cfd32ee471a8042be4266b86a887ae82c200",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "681": {
+      "actual": 2324,
+      "body_sha256": "60e0a9db0ba6f14ae27f501ded1f6f8b10a19c3a271c9ad68f2c57399d782ae7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "682": {
+      "actual": 2185,
+      "body_sha256": "25e31480dd5680be2c7aaa273a93a36e05d1ddeaf3ccd0ec595c847a0caaaccc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "683": {
+      "actual": 2385,
+      "body_sha256": "9551a800bb3e4311b5e672e21536fcf7852997c24f9d67024d28d6039c753338",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "684": {
+      "actual": 2158,
+      "body_sha256": "29ba0dde78f02b08610ca01a7928c543b8f98c5f1ea0a6c500c836dd6943a9e8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "685": {
+      "actual": 2136,
+      "body_sha256": "6367609df1c8df9a95f4e5d8d47f6693db410e4a94c10a4982af0f3151e83116",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "686": {
+      "actual": 2094,
+      "body_sha256": "4a59f50665af8143b3bc7b9a098be0c489d6c7c952c51032e02fd6cadadc97ab",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "687": {
+      "actual": 2092,
+      "body_sha256": "ad4b8ac9504906b4dee43c71572f49ccb9b8f8ce2701ae115ea7a0bab620d94e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "688": {
+      "actual": 2068,
+      "body_sha256": "08af6cdfe6c1c87647bca1c41946f519d6e89a17b8b7f992131120fb526e6fd8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "689": {
+      "actual": 2166,
+      "body_sha256": "22029b6314201499598b477c16a69141ddb72a44d591183dbdba577d5beb9706",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "690": {
+      "actual": 2084,
+      "body_sha256": "c1b87224ca03c18a34f931911bf7760a128b04436c8ca15b9c75bcbe6848b04b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "691": {
+      "actual": 2022,
+      "body_sha256": "02b8a6da28618a77d7277fa85284610ca6094b575af13fd1467e2664bd29035d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "692": {
+      "actual": 2016,
+      "body_sha256": "4d1193d91b7d3626ce0e73bee62befb4e41e4708812eb8d59cf8da81894bbe3c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "693": {
+      "actual": 2015,
+      "body_sha256": "81265bf3e204eff1ae7a43937f198b179301012a0b330ad84a5b10eefb80e910",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "694": {
+      "actual": 2007,
+      "body_sha256": "4752cc0976f7ff8ad0e65ec513e0ab50023551b6a741ffaf453b87ee576cc30b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "695": {
+      "actual": 2007,
+      "body_sha256": "0918d17cc5875bbdb8873442f33774140719f5088231fb33eb300eebc7f43480",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "696": {
+      "actual": 2057,
+      "body_sha256": "8b3880994bcd3cc095655eb8bf63cb40c2b2f76123367e3dc7be90905b31bb6e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "697": {
+      "actual": 2000,
+      "body_sha256": "84d2448b0bef94d3d6e1480ed83cfae9ae7ad07499b150278b9661be7ee0358c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "698": {
+      "actual": 2061,
+      "body_sha256": "9d5a174c06f5d95e13219948b242ed46784ba502c8c146cb6e6c5f0a9f986aac",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "699": {
+      "actual": 2003,
+      "body_sha256": "e36796b59d234dc69eab8894be62e27e9638ce28cee82e0a045007244703c9db",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "700": {
+      "actual": 2020,
+      "body_sha256": "dd8bc68b43d9af9057d886b840496095c6470fcb40a652869461b566dd641c9a",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
