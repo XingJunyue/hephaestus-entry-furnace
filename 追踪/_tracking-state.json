@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "证据副本异地封存，网骨终检"
+      "state": "两人走近外廊，门锁轻响细线绷紧"
     }
   },
   "context": {
@@ -79,7 +79,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第276章接续"
+      "第281章接续"
     ],
     "position": {
       "scene": "奥林匹斯分院与工坊",
@@ -89,16 +89,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 273,
-        "summary": "军团大单交付验货，达蒙签字利润落账"
+        "chapter": 278,
+        "summary": "熄灯时辰三方对齐，见证轮值落位"
       },
       {
-        "chapter": 274,
-        "summary": "阿瑞斯亲试改型甲与傀儡，代差数据落册"
+        "chapter": 279,
+        "summary": "阿瑞斯离营记录双签缺口显形"
       },
       {
-        "chapter": 275,
-        "summary": "证据副本异地封存，网骨终检"
+        "chapter": 280,
+        "summary": "两人走近外廊，门锁轻响细线绷紧"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 275,
+  "last_committed_chapter": 280,
   "schema_version": 4,
-  "state_revision": 277,
+  "state_revision": 282,
   "timeline": {
     "E001": {
       "characters": [
@@ -3714,6 +3714,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网深化",
       "updated_chapter": 275
+    },
+    "E276": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 276,
+      "id": "E276",
+      "objective_fact": "庆典前夜照常巡线，见证暗中就位",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 276,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 276
+    },
+    "E277": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 277,
+      "id": "E277",
+      "objective_fact": "夜宴往来逐项留痕，照登记不发作",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 277,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 277
+    },
+    "E278": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 278,
+      "id": "E278",
+      "objective_fact": "熄灯时辰三方对齐，见证轮值落位",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 278,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 278
+    },
+    "E279": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 279,
+      "id": "E279",
+      "objective_fact": "阿瑞斯离营记录双签缺口显形",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 279,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 279
+    },
+    "E280": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 280,
+      "id": "E280",
+      "objective_fact": "两人走近外廊，门锁轻响细线绷紧",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 280,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 280
     }
   },
   "wordcount_records": {
@@ -7012,6 +7077,66 @@
         "min": 2000
       },
       "body_sha256": "bb22608da3222ab9543c54c5262ea77fb50d67ca6d36dc5f39bd91938cbc2e89",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "276": {
+      "actual": 2302,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "dfe09ab4fcc38b8e94a46f0e236d5f9d0832ac2e83916df80463b7e67f78f7fe",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "277": {
+      "actual": 2353,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "9a1b4c3f8106f752e498c3233892c373a6412f5ef1d9e2b1f24b9b30151e538a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "278": {
+      "actual": 2269,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "333642b4ca1b2f40f0aeb0bb11cdc54930bc898eab2a72fd3a16b05f90cae74f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "279": {
+      "actual": 2359,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "83f2cf9dafca5358cc460cef47886efebcd4f1caa16e60fe633447e22b960795",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "280": {
+      "actual": 2115,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "62617e95da3fdd02e1c6b92774cc167cba4fd601b8efe7b7665ad9d019b5fa9a",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
