@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "宙斯恩宠加单照价开价，名分请落印，产能三成封顶照墙不破"
+      "state": "证据十一格痕迹合册阶段盘点，时辰经手铃号成串，见证人轮换签字副本半月更新，夜里新痕迹添第十二格"
     }
   },
   "context": {
@@ -79,7 +79,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第216章照第十一格登记推进"
+      "第221章安防二期照登记推进"
     ],
     "position": {
       "scene": "分院正厅与夜廊",
@@ -89,16 +89,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 213,
-        "summary": "青铜与金线料涨价，供应商压价试探，双渠道长约锁价，海底材料照价入账"
+        "chapter": 218,
+        "summary": "雅典娜条文评估安防登记与证据分寸，指出一处缺口他照改付代价，她追问造物失态一瞬又收住"
       },
       {
-        "chapter": 214,
-        "summary": "众神订单只竞加急格，定价牌挂墙，神殿插队被排期墙顶回，收益分账学徒"
+        "chapter": 219,
+        "summary": "阿佛洛狄忒借克洛伊添私产保全范围，谈棋子退路与不甘，他照价登记，嵌线承重之问再现结论空着"
       },
       {
-        "chapter": 215,
-        "summary": "宙斯恩宠加单照价开价，名分请落印，产能三成封顶照墙不破"
+        "chapter": 220,
+        "summary": "证据十一格痕迹合册阶段盘点，时辰经手铃号成串，见证人轮换签字副本半月更新，夜里新痕迹添第十二格"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 215,
+  "last_committed_chapter": 220,
   "schema_version": 4,
-  "state_revision": 217,
+  "state_revision": 222,
   "timeline": {
     "E001": {
       "characters": [
@@ -2934,6 +2934,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网",
       "updated_chapter": 215
+    },
+    "E216": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 216,
+      "id": "E216",
+      "objective_fact": "众神宴席赫拉以完美继承人程序排座次试探，他照条文与功绩册认座不争不退，座次表登记",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 216,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 216
+    },
+    "E217": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 217,
+      "id": "E217",
+      "objective_fact": "赫拉内廷冷账旧单送到，婚仪修缮旧账逐项对照登记册划重复项，照册回复",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 217,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 217
+    },
+    "E218": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 218,
+      "id": "E218",
+      "objective_fact": "雅典娜条文评估安防登记与证据分寸，指出一处缺口他照改付代价，她追问造物失态一瞬又收住",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 218,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 218
+    },
+    "E219": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 219,
+      "id": "E219",
+      "objective_fact": "阿佛洛狄忒借克洛伊添私产保全范围，谈棋子退路与不甘，他照价登记，嵌线承重之问再现结论空着",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 219,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 219
+    },
+    "E220": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 220,
+      "id": "E220",
+      "objective_fact": "证据十一格痕迹合册阶段盘点，时辰经手铃号成串，见证人轮换签字副本半月更新，夜里新痕迹添第十二格",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 220,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 220
     }
   },
   "wordcount_records": {
@@ -5512,6 +5577,66 @@
         "min": 2000
       },
       "body_sha256": "54df3df829e5a0e5083a012e0045d6ebbb10929be76375ee2558bea89667d85f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "216": {
+      "actual": 2010,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "81cff76d27cb7b20e63e033c342584ff54933e2e8392e9aedc6e1b5edd18406d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "217": {
+      "actual": 2069,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "8209787413650d5d064cd565d0c4c829a90f5b94fa2571350f4edac637bb2b6c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "218": {
+      "actual": 2022,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "fc08023004e07dc58b1b5e7dfdcf472d6a9fccdcdd1bb94eec7c25f5a9c4f51f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "219": {
+      "actual": 2006,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "98e958c02880e274396e1ab33284df3ec5732e54f460e0d413d4506843e9fa76",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "220": {
+      "actual": 2013,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "063744355d0e3cd7fe04aaeea6ece21c00d2a8afd43730d20618c2fd257e114e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
