@@ -42,27 +42,27 @@
         "万物词条熔炉",
         "青铜蟹与夜巡傀儡",
         "排期表登记册证据册",
-        "山上与海底材料渠道"
+        "金网造物"
       ],
-      "goal": "金网布网照修缮安防名义登记，守自治产能条文",
+      "goal": "金网结清婚姻账，守自治产能条文",
       "identity": "锻造神，利姆诺斯工坊主，婚后居奥林匹斯分院",
       "knowledge": [
-        "痕迹逐格登记",
+        "证据二十格成串",
         "因果偏离记忆衰减"
       ],
-      "location": "分院正厅与工坊",
+      "location": "奥林匹斯分院与工坊",
       "open_threads": [
-        "金网布网",
+        "金网收网结账",
         "熔炉来历",
         "残念累积"
       ],
       "relationships": [
-        "阿佛洛狄忒名义夫妻各守条文",
-        "雅典娜只讲道理不站队",
+        "阿佛洛狄忒名义夫妻",
+        "雅典娜只讲道理",
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "网骨最后一批细金线入册上墙，证据十七格成串合册盘点，婚姻产能订单扩产多线节点盘点，网织成型只等时辰"
+      "state": "三方时辰咬合，证据第十八格，夜宴窗口初现"
     }
   },
   "context": {
@@ -79,26 +79,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第251章布网深化接续"
+      "第256章接续"
     ],
     "position": {
-      "scene": "分院正厅与工坊",
-      "story_time": "婚后山上立足，金网布网",
+      "scene": "奥林匹斯分院与工坊",
+      "story_time": "婚后山上立足，金网布网深化",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 248,
-        "summary": "赫拉冷话试探，完美继承人定价体系再压，他照功绩册与条文回复，赫拉留话照程序冷账暂结"
+        "chapter": 253,
+        "summary": "阿佛洛狄忒亲临私产对册，体面条款添项落印"
       },
       {
-        "chapter": 249,
-        "summary": "安防网成型图登记，造物编号上墙成图只登记不说破用途，学徒班组照图巡线神火工时认账"
+        "chapter": 254,
+        "summary": "亲卫夜行新规落册，铃号全程留痕"
       },
       {
-        "chapter": 250,
-        "summary": "网骨最后一批细金线入册上墙，证据十七格成串合册盘点，婚姻产能订单扩产多线节点盘点，网织成型只等时辰"
+        "chapter": 255,
+        "summary": "三方时辰咬合，证据第十八格，夜宴窗口初现"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 250,
+  "last_committed_chapter": 255,
   "schema_version": 4,
-  "state_revision": 252,
+  "state_revision": 257,
   "timeline": {
     "E001": {
       "characters": [
@@ -3389,6 +3389,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网",
       "updated_chapter": 250
+    },
+    "E251": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 251,
+      "id": "E251",
+      "objective_fact": "节点加密二期实测顶回工时质疑，见证轮换到期",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 251,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 251
+    },
+    "E252": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 252,
+      "id": "E252",
+      "objective_fact": "见证轮换交接，克洛伊双签自保成通例",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 252,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 252
+    },
+    "E253": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 253,
+      "id": "E253",
+      "objective_fact": "阿佛洛狄忒亲临私产对册，体面条款添项落印",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 253,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 253
+    },
+    "E254": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 254,
+      "id": "E254",
+      "objective_fact": "亲卫夜行新规落册，铃号全程留痕",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 254,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 254
+    },
+    "E255": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 255,
+      "id": "E255",
+      "objective_fact": "三方时辰咬合，证据第十八格，夜宴窗口初现",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 255,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 255
     }
   },
   "wordcount_records": {
@@ -6387,6 +6452,66 @@
         "min": 2000
       },
       "body_sha256": "040dbed43e8cbf0801c3d8f52e9de39228662031f228d929080eef554082cad2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "251": {
+      "actual": 2187,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "cb012bef3e94b1f03ff872a8346a725d63e8bfb6e2c1b24510c170707050d9a1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "252": {
+      "actual": 2219,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "1cc0d5d71b4cfbd1ad42fcfcc12a1a60f2dc2ea6ce4b420fd820fef6a1c8c638",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "253": {
+      "actual": 2077,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "f05762445c0649f8984fe1f1d07159e103b714e96d9f86f23ad443f355ed9618",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "254": {
+      "actual": 2016,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "6c3333734fc703832fcdca7f4cc5e7f461ed5849d70d1f2d6574cd6722cc0f4a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "255": {
+      "actual": 2072,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "de9eaefe90d327d26131825b10f4de71ff43ff6a9410ab5086eaaf87e7220735",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
