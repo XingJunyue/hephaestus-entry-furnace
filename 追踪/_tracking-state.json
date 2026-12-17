@@ -66,7 +66,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "封存碎片边界实测残念代价停手"
+      "state": "证据六格成串安防登记完成钩191"
     }
   },
   "context": {
@@ -83,7 +83,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第187章安防夜巡"
+      "第191章向200收束"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -93,16 +93,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 184,
-        "summary": "爱神殿审计克洛伊呈重复项公私账稳格"
+        "chapter": 188,
+        "summary": "宙斯名分诱饵照账还价请落印"
       },
       {
-        "chapter": 185,
-        "summary": "通传双签合规抢格规矩立墙"
+        "chapter": 189,
+        "summary": "演武场装备对照情报小兑现"
       },
       {
-        "chapter": 186,
-        "summary": "封存碎片边界实测残念代价停手"
+        "chapter": 190,
+        "summary": "证据六格成串安防登记完成钩191"
       }
     ]
   },
@@ -136,9 +136,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 186,
+  "last_committed_chapter": 190,
   "schema_version": 4,
-  "state_revision": 188,
+  "state_revision": 192,
   "timeline": {
     "E001": {
       "characters": [
@@ -2561,6 +2561,58 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 186
+    },
+    "E187": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 187,
+      "id": "E187",
+      "objective_fact": "安防网雏形登记上墙夜巡联动",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 187,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 187
+    },
+    "E188": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 188,
+      "id": "E188",
+      "objective_fact": "宙斯名分诱饵照账还价请落印",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 188,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 188
+    },
+    "E189": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 189,
+      "id": "E189",
+      "objective_fact": "演武场装备对照情报小兑现",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 189,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 189
+    },
+    "E190": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 190,
+      "id": "E190",
+      "objective_fact": "证据六格成串安防登记完成钩191",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 190,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 190
     }
   },
   "wordcount_records": {
@@ -4791,6 +4843,54 @@
         "min": 2000
       },
       "body_sha256": "e1868381b521df0a930edb7821c989e7c17a9d9d98e7cab680a56cdb43941854",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "187": {
+      "actual": 2016,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "6dfd84ca0eb68895b4172f1cfead25749911cd3a5c8cd6d439f814337bb85d7c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "188": {
+      "actual": 2003,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "6648f38670302c43f40d8b5090906679151bdec246b8506d652d48230533e00d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "189": {
+      "actual": 2051,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "f6f39a6d1bf3f815dcebfef783006d52ac3a4ae31f5ffc59842d8b7ddd3f7866",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "190": {
+      "actual": 2061,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "9b191d07fc610bab3f8e906ec0a237267191ad87185a68dde58f174b364f61a3",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
