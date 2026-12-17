@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "阿瑞斯挣网爆发，第一轮压制兑现"
+      "state": "休妻文书呈上，印悬未落宙斯叫停"
     }
   },
   "context": {
@@ -79,7 +79,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第291章接续"
+      "第296章接续"
     ],
     "position": {
       "scene": "奥林匹斯分院与工坊",
@@ -89,16 +89,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 288,
-        "summary": "宙斯压体面私了被照账顶回"
+        "chapter": 293,
+        "summary": "赫拉冷话搅局照条文挡回"
       },
       {
-        "chapter": 289,
-        "summary": "雅典娜公开只讲道理，见证有效落定"
+        "chapter": 294,
+        "summary": "私产保全当众落印，体面离场铺垫"
       },
       {
-        "chapter": 290,
-        "summary": "阿瑞斯挣网爆发，第一轮压制兑现"
+        "chapter": 295,
+        "summary": "休妻文书呈上，印悬未落宙斯叫停"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 290,
+  "last_committed_chapter": 295,
   "schema_version": 4,
-  "state_revision": 292,
+  "state_revision": 297,
   "timeline": {
     "E001": {
       "characters": [
@@ -3909,6 +3909,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网收网对质",
       "updated_chapter": 290
+    },
+    "E291": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 291,
+      "id": "E291",
+      "objective_fact": "亲卫冲场傀儡只拦不伤，达蒙约束",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 291,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 291
+    },
+    "E292": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 292,
+      "id": "E292",
+      "objective_fact": "军团三册对账，阿瑞斯算盘显形",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 292,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 292
+    },
+    "E293": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 293,
+      "id": "E293",
+      "objective_fact": "赫拉冷话搅局照条文挡回",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 293,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 293
+    },
+    "E294": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 294,
+      "id": "E294",
+      "objective_fact": "私产保全当众落印，体面离场铺垫",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 294,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 294
+    },
+    "E295": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 295,
+      "id": "E295",
+      "objective_fact": "休妻文书呈上，印悬未落宙斯叫停",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 295,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 295
     }
   },
   "wordcount_records": {
@@ -7387,6 +7452,66 @@
         "min": 2000
       },
       "body_sha256": "439f98b0eb8ae29842842523913075b4aa7770de5c9e354193d6f3d2892372b5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "291": {
+      "actual": 2461,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d2aefe9a0f2638592a51db151e99d67a5230c4350ea10c43f67c83b008821404",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "292": {
+      "actual": 2291,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "6746c44b530c3493af3beee139b5c50367617a5b06b83da3047e15bc460806c3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "293": {
+      "actual": 2083,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "3f184913ddd13f95e624d8687faf0f7e1a37b79904eb36a09000d1d28268cf51",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "294": {
+      "actual": 2011,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "3c366077336518882771ba5f5d0af2b329b8a35fc612fb8e61b523641b84db50",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "295": {
+      "actual": 2095,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "5952027eab84f7dd280c83f6623a5c2fe09cdde033b4f6370e0336ef7446fbe0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
