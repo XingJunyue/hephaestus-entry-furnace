@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "两人走近外廊，门锁轻响细线绷紧"
+      "state": "众神宙斯到场，公开对质开场"
     }
   },
   "context": {
@@ -79,26 +79,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第281章接续"
+      "第286章接续"
     ],
     "position": {
       "scene": "奥林匹斯分院与工坊",
-      "story_time": "婚后山上立足，金网布网深化",
+      "story_time": "婚后山上立足，金网收网对质",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 278,
-        "summary": "熄灯时辰三方对齐，见证轮值落位"
+        "chapter": 283,
+        "summary": "日照与报数对时，证据链第一轮闭合"
       },
       {
-        "chapter": 279,
-        "summary": "阿瑞斯离营记录双签缺口显形"
+        "chapter": 284,
+        "summary": "阿佛洛狄忒体面陈述，退路文书呈上"
       },
       {
-        "chapter": 280,
-        "summary": "两人走近外廊，门锁轻响细线绷紧"
+        "chapter": 285,
+        "summary": "众神宙斯到场，公开对质开场"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 280,
+  "last_committed_chapter": 285,
   "schema_version": 4,
-  "state_revision": 282,
+  "state_revision": 287,
   "timeline": {
     "E001": {
       "characters": [
@@ -3779,6 +3779,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网深化",
       "updated_chapter": 280
+    },
+    "E281": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 281,
+      "id": "E281",
+      "objective_fact": "金网落下只困不伤，阿瑞斯挣网验承重",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 281,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 281
+    },
+    "E282": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 282,
+      "id": "E282",
+      "objective_fact": "三方见证到场，现场照程序封存",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 282,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 282
+    },
+    "E283": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 283,
+      "id": "E283",
+      "objective_fact": "日照与报数对时，证据链第一轮闭合",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 283,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 283
+    },
+    "E284": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 284,
+      "id": "E284",
+      "objective_fact": "阿佛洛狄忒体面陈述，退路文书呈上",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 284,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 284
+    },
+    "E285": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 285,
+      "id": "E285",
+      "objective_fact": "众神宙斯到场，公开对质开场",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 285,
+      "reveal_status": "部分揭示",
+      "story_time": "金网收网对质",
+      "updated_chapter": 285
     }
   },
   "wordcount_records": {
@@ -7137,6 +7202,66 @@
         "min": 2000
       },
       "body_sha256": "62617e95da3fdd02e1c6b92774cc167cba4fd601b8efe7b7665ad9d019b5fa9a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "281": {
+      "actual": 2134,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a25956fcc0fdee09bbf268466d84161f68b0c4f5b4f7fa76513a5f01c1669ef2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "282": {
+      "actual": 2067,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a9452f324bcb5c331a8021eb3d83fb96f205adf31bc01ac52c20e00afce6b585",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "283": {
+      "actual": 2124,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "bf30623214da25b817d4836028a2f0f82e05114260154212c0f17037925b48a9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "284": {
+      "actual": 2050,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "3586fc7618377d1aa59afb0af72c54a0ef003e11147ac35f49619ef6ac7fb797",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "285": {
+      "actual": 2037,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a2d5cf2524078a8b63ac82affc9c9627c9cf64ecf6d6afeaf90b4656afa92ef4",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
