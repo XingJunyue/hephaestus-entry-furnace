@@ -51,7 +51,7 @@
         "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁",
+      "location": "试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁令执行账；雅典娜同行看运转，只讲条文；山上复核信到，定下复核时辰。"
+      "state": "试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登记，拒绝扩大试点，锁链线转入长期账。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "复核日定在三十日后，第六城选址图封条在库房里静静躺着。"
+      "急单落款赫拉克勒斯，接第516章。"
     ],
     "position": {
-      "scene": "工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁",
+      "scene": "试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登",
       "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 508,
-        "summary": "第508章《挡回》行会与神殿借禁令施压，要求停供行会外工匠、祭器加价、装备优先供应；主角以细则、价牌与登记册合规挡回，审计在场作证，施压方有算盘有退路，谈成照规矩排队。"
+        "chapter": 513,
+        "summary": "第513章《炉火图》五城工匠炉火与人间火种分布绘成一图，改道路径显形：火越旺处因果线越偏；主角定小步试点，调夜班炉次而非加码神力。"
       },
       {
-        "chapter": 509,
-        "summary": "第509章《价牌照常》禁令落地后的日常：学徒上课、工匠赶工、价牌照常、审查队出发、审计查账与产线并行；民生小事里见规矩运转，人物口语对话推进。"
+        "chapter": 514,
+        "summary": "第514章《猎队归》猎队材料线推进，带回锁链纹兽骨与新材料，护具损耗与抚恤当场结算；兽骨纹路与敲击律表互证，材料入托管登记。"
       },
       {
-        "chapter": 510,
-        "summary": "第510章《审计下》工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁令执行账；雅典娜同行看运转，只讲条文；山上复核信到，定下复核时辰。"
+        "chapter": 515,
+        "summary": "第515章《改道账》试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登记，拒绝扩大试点，锁链线转入长期账。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 510,
+  "last_committed_chapter": 515,
   "schema_version": 4,
-  "state_revision": 514,
+  "state_revision": 519,
   "timeline": {
     "E401": {
       "characters": [
@@ -1566,6 +1566,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业因果收网",
       "updated_chapter": 510
+    },
+    "E511": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 511,
+      "id": "E511",
+      "objective_fact": "第511章《敲击成律》禁令过渡期首月，锁链敲击连成规律，傀儡记号音往来成固定问答；主角只探不硬救，命克洛伊把时辰、间隔、回应编成律表，吕西马科斯旁观登记。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 511,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 511
+    },
+    "E512": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 512,
+      "id": "E512",
+      "objective_fact": "第512章《鹰迟》鹰食时辰异动，鹰来早又迟疑盘旋，锁链敲击借隙多传一组记号；主角登记异动与当夜五城炉火分布的对应，提出改道猜想。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 512,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 512
+    },
+    "E513": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 513,
+      "id": "E513",
+      "objective_fact": "第513章《炉火图》五城工匠炉火与人间火种分布绘成一图，改道路径显形：火越旺处因果线越偏；主角定小步试点，调夜班炉次而非加码神力。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 513,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 513
+    },
+    "E514": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 514,
+      "id": "E514",
+      "objective_fact": "第514章《猎队归》猎队材料线推进，带回锁链纹兽骨与新材料，护具损耗与抚恤当场结算；兽骨纹路与敲击律表互证，材料入托管登记。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 514,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 514
+    },
+    "E515": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 515,
+      "id": "E515",
+      "objective_fact": "第515章《改道账》试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登记，拒绝扩大试点，锁链线转入长期账。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 515,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 515
     }
   },
   "wordcount_records": {
@@ -2444,6 +2509,46 @@
     "510": {
       "actual": 2047,
       "body_sha256": "df3fd3cd06d84616f79af4c505a83ed4faa891783e025f64249c64052321ce86",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "511": {
+      "actual": 2150,
+      "body_sha256": "53f7698caffb9948f93f904c7b1d03702a8ee481a105ba45ff3d48958d713c79",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "512": {
+      "actual": 2247,
+      "body_sha256": "27bcfc71c840aa73f8cfe2d4965c7f250e7fb825ef227e001e3e1c3a9e2c7d1c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "513": {
+      "actual": 2247,
+      "body_sha256": "002dd0586994f8fc4ae5b092d4a12ac2091182820fb668ecb88126fc7611ff8d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "514": {
+      "actual": 2218,
+      "body_sha256": "7e2aed187cff7d8c8f3327aa3062bfa71851cbc96c7eff5eee589b194e97d008",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "515": {
+      "actual": 2189,
+      "body_sha256": "d8c6460c03f452f53663a9705c1831bc0663e7b7362f1d47d0a97b200ec7bed0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
