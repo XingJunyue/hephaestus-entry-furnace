@@ -51,7 +51,7 @@
         "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文",
+      "location": "工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文程序、审计扩员只查账不干产线；过渡期、登记、托管逐项签认，第六城暂缓写明；禁令正式落地，工坊照常开工。"
+      "state": "工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁令执行账；雅典娜同行看运转，只讲条文；山上复核信到，定下复核时辰。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "审计副手留下造册名单，明日辰时，登记现场开册。"
+      "复核日定在三十日后，第六城选址图封条在库房里静静躺着。"
     ],
     "position": {
-      "scene": "附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文",
+      "scene": "工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁",
       "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 503,
-        "summary": "第503章《登记》第二条英雄装备登记还价：主角当场应下并亮出现成登记册，神使与审计副手追问威力分级与持有者核验，主角以副本三处、去向登记与猎队护具账回应，谈成登记格式与核验抽查；代价是装备账向山上开放副本、接受抽查。"
+        "chapter": 508,
+        "summary": "第508章《挡回》行会与神殿借禁令施压，要求停供行会外工匠、祭器加价、装备优先供应；主角以细则、价牌与登记册合规挡回，审计在场作证，施压方有算盘有退路，谈成照规矩排队。"
       },
       {
-        "chapter": 504,
-        "summary": "第504章《托管》第三条危险材料上缴最难谈：神使守上缴令，主角与雅典娜以已签条文、压制法运行记录、吕西马科斯常驻记录与运输风险账谈托管——材料封存工坊、审计常驻、双锁双签、山上随时查；神使换得托管库升级与季度复核。"
+        "chapter": 509,
+        "summary": "第509章《价牌照常》禁令落地后的日常：学徒上课、工匠赶工、价牌照常、审查队出发、审计查账与产线并行；民生小事里见规矩运转，人物口语对话推进。"
       },
       {
-        "chapter": 505,
-        "summary": "第505章《落印》附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文程序、审计扩员只查账不干产线；过渡期、登记、托管逐项签认，第六城暂缓写明；禁令正式落地，工坊照常开工。"
+        "chapter": 510,
+        "summary": "第510章《审计下》工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁令执行账；雅典娜同行看运转，只讲条文；山上复核信到，定下复核时辰。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 505,
+  "last_committed_chapter": 510,
   "schema_version": 4,
-  "state_revision": 509,
+  "state_revision": 514,
   "timeline": {
     "E401": {
       "characters": [
@@ -1501,6 +1501,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业因果收网",
       "updated_chapter": 505
+    },
+    "E506": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 506,
+      "id": "E506",
+      "objective_fact": "第506章《造册》登记造册现场：猎队队长携装备首批核验，持有者留印、实测双写、审计抽查流程当众走通；扩员审计到岗磨合，查账不干产线落到实处。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 506,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 506
+    },
+    "E507": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 507,
+      "id": "E507",
+      "objective_fact": "第507章《托管库》危险材料托管库升级动工：双锁交接、墙体加厚、值守加倍，压制照常；审计全程在场登记，施工与压制互不干扰；夜里敲击异动照册登记平息。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 507,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 507
+    },
+    "E508": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 508,
+      "id": "E508",
+      "objective_fact": "第508章《挡回》行会与神殿借禁令施压，要求停供行会外工匠、祭器加价、装备优先供应；主角以细则、价牌与登记册合规挡回，审计在场作证，施压方有算盘有退路，谈成照规矩排队。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 508,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 508
+    },
+    "E509": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 509,
+      "id": "E509",
+      "objective_fact": "第509章《价牌照常》禁令落地后的日常：学徒上课、工匠赶工、价牌照常、审查队出发、审计查账与产线并行；民生小事里见规矩运转，人物口语对话推进。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 509,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 509
+    },
+    "E510": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 510,
+      "id": "E510",
+      "objective_fact": "第510章《审计下》工业网在审计下运转小结：审查争议照册处理、登记副本上送、托管升级过半、季报单列禁令执行账；雅典娜同行看运转，只讲条文；山上复核信到，定下复核时辰。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 510,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 510
     }
   },
   "wordcount_records": {
@@ -2339,6 +2404,46 @@
     "505": {
       "actual": 2262,
       "body_sha256": "4dd49ef74b7278c5886afa43df86987419e62fb498aad61192aff6e15f3e3bbe",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "506": {
+      "actual": 2076,
+      "body_sha256": "c8316df6bea92bcb71bd48b9e932dce6c72925d1c1acd2aae7e42c13d30ada7b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "507": {
+      "actual": 2003,
+      "body_sha256": "d9512d4c11d468ed126b9201955176d402d4f2353ca5d276fae3102cede97368",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "508": {
+      "actual": 2130,
+      "body_sha256": "01f930abe7a30a5310fb9e4bbb3af198d03749bc9b4128876f1dd7806324ab78",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "509": {
+      "actual": 2012,
+      "body_sha256": "c96253a2a22305caf695c0e7b96bd3a62c6ea0cf2e5d034628389e70ff639509",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "510": {
+      "actual": 2047,
+      "body_sha256": "df3fd3cd06d84616f79af4c505a83ed4faa891783e025f64249c64052321ce86",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
