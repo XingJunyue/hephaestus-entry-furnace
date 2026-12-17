@@ -49,21 +49,22 @@
       "knowledge": [
         "定价规矩立住",
         "划界文书生效",
-        "英雄投资双线十日时限"
+        "英雄投资双线落定"
       ],
-      "location": "第三城试验炉",
+      "location": "第三城议事厅封存库",
       "open_threads": [
         "熔炉来历",
         "残念污染",
         "普罗米修斯锁链",
-        "忒提斯铠甲",
-        "赫拉克勒斯装备命脉"
+        "忒提斯铠甲胚料封存",
+        "暗红矿石提坦余烬"
       ],
       "relationships": [
         "雅典娜同盟雏形",
-        "忒提斯养母"
+        "忒提斯养母",
+        "赫拉克勒斯装备命脉契约"
       ],
-      "state": "第385章《相克》槽位相克裂片付代价，分层缓冲中档胜出，使者先到钩386"
+      "state": "第390章《双线》双线十日销账合册，暗红矿石登记封存提坦余烬钩391"
     }
   },
   "context": {
@@ -80,26 +81,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第386章赫拉克勒斯试穿验货"
+      "第391章工业扩张提坦余烬初查"
     ],
     "position": {
-      "scene": "第三城试验炉",
+      "scene": "第三城议事厅封存库",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 383,
-        "summary": "第383章《截胡》价牌验货规矩截胡渠道，商行长约神殿保席匠人现结，忒提斯到礁湾钩384"
+        "chapter": 388,
+        "summary": "第388章《反扑》三册对账联名帖收回，分厂份额照规矩，压制法推广钩389"
       },
       {
-        "chapter": 384,
-        "summary": "第384章《海底》忒提斯接洽铠甲材料，恩情账本第一页翻开，冷铁词条残缺半行钩385"
+        "chapter": 389,
+        "summary": "第389章《轮值》压制法复制分厂守匣轮值首夜跑通，暗红矿石急报钩390"
       },
       {
-        "chapter": 385,
-        "summary": "第385章《相克》槽位相克裂片付代价，分层缓冲中档胜出，使者先到钩386"
+        "chapter": 390,
+        "summary": "第390章《双线》双线十日销账合册，暗红矿石登记封存提坦余烬钩391"
       }
     ]
   },
@@ -133,9 +134,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 385,
+  "last_committed_chapter": 390,
   "schema_version": 4,
-  "state_revision": 389,
+  "state_revision": 394,
   "timeline": {
     "E201": {
       "characters": [
@@ -2541,6 +2542,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 385
+    },
+    "E386": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 386,
+      "id": "E386",
+      "objective_fact": "第386章《试穿》赫拉克勒斯本人试穿验货认规矩，装备命脉契约落印，联名帖钩388",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 386,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 386
+    },
+    "E387": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 387,
+      "id": "E387",
+      "objective_fact": "第387章《封存》忒提斯铠甲胚料三匣封存，阿喀琉斯名字恩情栏远埋，联名帖对账钩388",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 387,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 387
+    },
+    "E388": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 388,
+      "id": "E388",
+      "objective_fact": "第388章《反扑》三册对账联名帖收回，分厂份额照规矩，压制法推广钩389",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 388,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 388
+    },
+    "E389": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 389,
+      "id": "E389",
+      "objective_fact": "第389章《轮值》压制法复制分厂守匣轮值首夜跑通，暗红矿石急报钩390",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 389,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 389
+    },
+    "E390": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 390,
+      "id": "E390",
+      "objective_fact": "第390章《双线》双线十日销账合册，暗红矿石登记封存提坦余烬钩391",
+      "reader_knowledge": "读者跟进英雄投资双线",
+      "reveal_chapter": 390,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 390
     }
   },
   "wordcount_records": {
@@ -4699,6 +4765,46 @@
     "385": {
       "actual": 2004,
       "body_sha256": "2d7673ad60ae2f713522566ff5cae0385ec0f94d55e80e1e863e11c0b73bc011",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "386": {
+      "actual": 2013,
+      "body_sha256": "dbf79ab32b78d2a32e2fcc63e636c889865bfca0296dd5650f9ba5fa8921eb8a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "387": {
+      "actual": 1938,
+      "body_sha256": "06d46748a4d215058078e35799ca3a78c32e4d47ba483b31d3265d0c168c6149",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "388": {
+      "actual": 1971,
+      "body_sha256": "bdcd2aa42e5722381e58a4e06cf734e2c6cfe4876d8e3c68c40dfdd3e68ef7e3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "389": {
+      "actual": 1977,
+      "body_sha256": "1c0f702038dbbefccd225fbd128ce25c0e99ac52c9b95dde8e456d36be054d31",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "390": {
+      "actual": 2035,
+      "body_sha256": "025cb1d08892255ac7fd9575716333598027fa4613f57777685791dcd0e9d39d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
