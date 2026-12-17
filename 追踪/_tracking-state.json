@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "黄昏空窗将至，小傀儡的铜指悬在墙面前",
+      "location": "首炉火苗窜起时，硫味井水正一桶桶往沉淀池里倒",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "借换班空窗以小傀儡隔墙回敲一下，封存样品残念短暂安静，远处鹰群改道；普罗米修斯因果改道迈出小步，代价为熔炉躁动且常驻记录须如实上报"
+      "state": "第五城首炉点火，硫井水经沉淀过滤处理，炭质不稳致首批胚料开裂；查明本地炭商以次充好且工坊验收有疏漏，双方担责、改验收规矩"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "山上回文到，要求季度报账提前。"
+      "首件合格农具出炉之时，远处封存样品敲了两下，间隔明显变短。"
     ],
     "position": {
-      "scene": "黄昏空窗将至，小傀儡的铜指悬在墙面前",
+      "scene": "首炉火苗窜起时，硫味井水正一桶桶往沉淀池里倒",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 453,
-        "summary": "第453章《队长》常驻巡逻队长正式入驻工坊（命名注：队长名「奥瑞斯」，与已有「塞琉斯」区分，勿混用）；他对锁链行旧礼源于早年巡逻同伴死于鹰食改道事故；双方互换登记册、划定可看与不可看的边界"
+        "chapter": 458,
+        "summary": "第458章《价牌》价牌挂进第五城，本地铁匠围堵怕压价；他公布等级价与学徒名额，本地匠人可考级入网，明确拒绝低价倾销"
       },
       {
-        "chapter": 454,
-        "summary": "第454章《驿站》锁链驿站供给账送达工坊核对，鹰食、巡逻、药品三本账的时辰互相错位；克洛伊与奥瑞斯逐行对表，找出一处可合法调整的换班空窗"
+        "chapter": 459,
+        "summary": "第459章《学校》工匠学校在第五城招生，寡妇、伤残老兵、贵族庶子同场考手稳；神殿质疑出身，他以盲考编号回应，只认手上的活"
       },
       {
-        "chapter": 455,
-        "summary": "第455章《回敲》借换班空窗以小傀儡隔墙回敲一下，封存样品残念短暂安静，远处鹰群改道；普罗米修斯因果改道迈出小步，代价为熔炉躁动且常驻记录须如实上报"
+        "chapter": 460,
+        "summary": "第460章《点火》第五城首炉点火，硫井水经沉淀过滤处理，炭质不稳致首批胚料开裂；查明本地炭商以次充好且工坊验收有疏漏，双方担责、改验收规矩"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 455,
+  "last_committed_chapter": 460,
   "schema_version": 4,
-  "state_revision": 459,
+  "state_revision": 464,
   "timeline": {
     "E201": {
       "characters": [
@@ -3451,6 +3451,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 455
+    },
+    "E456": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 456,
+      "id": "E456",
+      "objective_fact": "第456章《季报》第一次季度报账，常驻审计查出海底供货一笔真实差额，源于潮汐损耗未单列；他当场认账，补列损耗栏并自罚停一单，雅典娜只讲账理不护短",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 456,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 456
+    },
+    "E457": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 457,
+      "id": "E457",
+      "objective_fact": "第457章《第五城》第五城选址在水源、炭路、码头三处候选间抉择，贵族抬地价、行会怕抢活；他公开测算后选次优地，付更高运费换工坊自治",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 457,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 457
+    },
+    "E458": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 458,
+      "id": "E458",
+      "objective_fact": "第458章《价牌》价牌挂进第五城，本地铁匠围堵怕压价；他公布等级价与学徒名额，本地匠人可考级入网，明确拒绝低价倾销",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 458,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 458
+    },
+    "E459": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 459,
+      "id": "E459",
+      "objective_fact": "第459章《学校》工匠学校在第五城招生，寡妇、伤残老兵、贵族庶子同场考手稳；神殿质疑出身，他以盲考编号回应，只认手上的活",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 459,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 459
+    },
+    "E460": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 460,
+      "id": "E460",
+      "objective_fact": "第460章《点火》第五城首炉点火，硫井水经沉淀过滤处理，炭质不稳致首批胚料开裂；查明本地炭商以次充好且工坊验收有疏漏，双方担责、改验收规矩",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 460,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 460
     }
   },
   "wordcount_records": {
@@ -6169,6 +6234,46 @@
     "455": {
       "actual": 2120,
       "body_sha256": "17417f373fe393ea7173baa15a7f72b20174cd883001d12fb976726387d4fc59",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "456": {
+      "actual": 2112,
+      "body_sha256": "e02114093adbaad9e08cd5c44334e718ff457038eb2cb907bc0ab38973530c73",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "457": {
+      "actual": 2125,
+      "body_sha256": "7a5068f85418b2e5e637483dffcc87f7282d80e6c396fe396d3a24b7ef42a994",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "458": {
+      "actual": 2040,
+      "body_sha256": "ed346da38d08b6b41edb4db064a586e2fb4ad7d1b384bedf9238ac3305446b25",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "459": {
+      "actual": 2159,
+      "body_sha256": "4a544972f5ba2cd233d513f33921327b1ae8a7a0c9579469962d4aa45484ab5b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "460": {
+      "actual": 2034,
+      "body_sha256": "f3d9b66c7fa7026c91a726954435096c8d9f2c83387d9c78c0bd5fe2ef273c8f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
