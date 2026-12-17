@@ -40,32 +40,32 @@
     "赫菲斯托斯": {
       "abilities_resources": [
         "万物词条熔炉",
-        "两只青铜蟹",
-        "海底材料渠道",
-        "落印婚姻条文",
-        "排期表与登记册"
+        "青铜蟹",
+        "排期表与登记册",
+        "旧坊扩产",
+        "半神权柄碎片封存"
       ],
-      "goal": "守自治产能条文，婚姻账照账本走",
-      "identity": "锻造神，九岁，利姆诺斯工坊主",
+      "goal": "守自治产能条文，婚姻账照账本走，山上立足",
+      "identity": "锻造神，利姆诺斯工坊主，婚后居奥林匹斯分院",
       "knowledge": [
-        "山上盯梢",
-        "婚姻双方交易摆明",
-        "产能三成封顶照条文"
+        "产能三成封顶",
+        "通传留痕",
+        "熔炉来历未明"
       ],
-      "location": "奥林匹斯客院",
+      "location": "奥林匹斯",
       "open_threads": [
-        "婚仪筹备下月望日",
-        "军团大单产能之争",
+        "金网证据链",
         "熔炉来历",
-        "残念累积"
+        "残念累积",
+        "买图纸仆从影子"
       ],
       "relationships": [
-        "学徒五十留守照表转",
-        "阿佛洛狄忒名义夫妻条件登记",
-        "阿瑞斯压力线推进",
+        "阿佛洛狄忒名义夫妻对等登记",
+        "阿瑞斯军需对账",
+        "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "百格节点盘点双批交付验收，山腰旧坊选址登记，分院图安防改动未登记"
+      "state": "位次之争以交付记录换座次，雅典娜只讲道理"
     }
   },
   "context": {
@@ -82,26 +82,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第101章婚仪临近，分院图改动经手人查清，山上工坊实地验看"
+      "第106章照细纲推进"
     ],
     "position": {
-      "scene": "奥林匹斯客院",
-      "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+      "scene": "奥林匹斯",
+      "story_time": "婚仪筹备至婚后山上立足",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 98,
-        "summary": "三册对齐查出虚报一百二十副，阿瑞斯军法处置经手人，真实追加照排"
+        "chapter": 103,
+        "summary": "旧匠名册欠薪拆账认领，内廷甩包袱被登记顶回"
       },
       {
-        "chapter": 99,
-        "summary": "内廷破例提议被评估续页与轮班表顶回否决登记，残甲封存待拆"
+        "chapter": 104,
+        "summary": "婚仪礼单超规格照条文三成付，超额点单人签字"
       },
       {
-        "chapter": 100,
-        "summary": "百格节点盘点双批交付验收，山腰旧坊选址登记，分院图安防改动未登记"
+        "chapter": 105,
+        "summary": "位次之争以交付记录换座次，雅典娜只讲道理"
       }
     ]
   },
@@ -135,9 +135,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 100,
+  "last_committed_chapter": 105,
   "schema_version": 4,
-  "state_revision": 102,
+  "state_revision": 107,
   "timeline": {
     "E001": {
       "characters": [
@@ -1442,6 +1442,71 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余后，上山谈判，婚仪筹备",
       "updated_chapter": 100
+    },
+    "E101": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 101,
+      "id": "E101",
+      "objective_fact": "查清警铃改图经手链，复原双铃互校，改图三方签字新规落册",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 101,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 101
+    },
+    "E102": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 102,
+      "id": "E102",
+      "objective_fact": "旧坊实地验看谈价，旧炉膛纹路呼应草图陌生线",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 102,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 102
+    },
+    "E103": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 103,
+      "id": "E103",
+      "objective_fact": "旧匠名册欠薪拆账认领，内廷甩包袱被登记顶回",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 103,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 103
+    },
+    "E104": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 104,
+      "id": "E104",
+      "objective_fact": "婚仪礼单超规格照条文三成付，超额点单人签字",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 104,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 104
+    },
+    "E105": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 105,
+      "id": "E105",
+      "objective_fact": "位次之争以交付记录换座次，雅典娜只讲道理",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 105,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 105
     }
   },
   "wordcount_records": {
@@ -2640,6 +2705,66 @@
         "min": 2000
       },
       "body_sha256": "e1b2412b068f1dfcb075bb535ae9d926bf26ff45717eb5cd07d2cf13212d30c3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "101": {
+      "actual": 2065,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "cec59b255286c8a8ffa4847403dd716fc1a710428431d9cb8b3bde0a10b1e86d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "102": {
+      "actual": 2255,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "2e56e2de6937b8fac88409c7e1f59270ce2b6793de415b5a9dd87859eaf66b8e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "103": {
+      "actual": 2282,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "adb39f4b866ab5be83e0c3d7949c51f01cffcb0cfaec5f6d98c6f41270342244",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "104": {
+      "actual": 2077,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "e41367d0fcf66b59b73cb0b55edded5f8d016a1516bb0c074561a5ca1c63653d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "105": {
+      "actual": 2041,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "cf4ab7727b83b8343d94d447ad7ff704bd25b7b1668c2ed2028581fca0a88c30",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
