@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "第五城河岸",
+      "location": "工坊门口",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "他把船坞租金、学徒名额与渔具维修价逐项念明，年轻人当场算出自家省下的钱，堵路的人散了大半"
+      "state": "他验过毒蚀痕迹，开出以蛇毒样本与猎队护送换新护臂的价，信使当场按下手印"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "行会会长亲自登门，带来一封盖着神殿印的邀约"
+      "护臂内侧残留的毒液在熔炉边自行凝成细小鳞纹"
     ],
     "position": {
-      "scene": "第五城河岸",
+      "scene": "工坊门口",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 408,
-        "summary": "第408章《连笔》雅典娜以查失踪人口为由封存废纸，练字纸上找到同一连笔的草稿，线索指向行会会长的小儿子"
+        "chapter": 413,
+        "summary": "第413章《夜班表》他只派傀儡守外围记录车辙与时辰，三夜数据攒满，马车路线与旧战场驿道重合"
       },
       {
-        "chapter": 409,
-        "summary": "第409章《泄密》他当众拔掉一半木桩改走对岸滩涂，水力稍差却避开坐地起价，地主的牌子挂了三日无人问"
+        "chapter": 414,
+        "summary": "第414章《缺页》雅典娜提出先封账本再办祭典，工坊供货照常，查账时辰写进决议，贵族找不到反对的理由"
       },
       {
-        "chapter": 410,
-        "summary": "第410章《船坞》他把船坞租金、学徒名额与渔具维修价逐项念明，年轻人当场算出自家省下的钱，堵路的人散了大半"
+        "chapter": 415,
+        "summary": "第415章《求援》他验过毒蚀痕迹，开出以蛇毒样本与猎队护送换新护臂的价，信使当场按下手印"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 410,
+  "last_committed_chapter": 415,
   "schema_version": 4,
-  "state_revision": 414,
+  "state_revision": 419,
   "timeline": {
     "E201": {
       "characters": [
@@ -2866,6 +2866,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 410
+    },
+    "E411": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 411,
+      "id": "E411",
+      "objective_fact": "第411章《邀约》他回函只接受公开价牌与先付定金，祭典供货照接，定价权不让",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 411,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 411
+    },
+    "E412": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 412,
+      "id": "E412",
+      "objective_fact": "第412章《压价》他让分厂改用回收料与海底料混配，验货强度照旧，行会低价货反而被商人抢去囤积",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 412,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 412
+    },
+    "E413": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 413,
+      "id": "E413",
+      "objective_fact": "第413章《夜班表》他只派傀儡守外围记录车辙与时辰，三夜数据攒满，马车路线与旧战场驿道重合",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 413,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 413
+    },
+    "E414": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 414,
+      "id": "E414",
+      "objective_fact": "第414章《缺页》雅典娜提出先封账本再办祭典，工坊供货照常，查账时辰写进决议，贵族找不到反对的理由",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 414,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 414
+    },
+    "E415": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 415,
+      "id": "E415",
+      "objective_fact": "第415章《求援》他验过毒蚀痕迹，开出以蛇毒样本与猎队护送换新护臂的价，信使当场按下手印",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 415,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 415
     }
   },
   "wordcount_records": {
@@ -5224,6 +5289,46 @@
     "410": {
       "actual": 2042,
       "body_sha256": "da1cd25eed9b057181b64b2830cf1be52bf7975cc6d79ed7385da5efcdf4feac",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "411": {
+      "actual": 2191,
+      "body_sha256": "91cfec71799753708f8c4475cb5addc2455edd1e8a6407728d882941a461d0e0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "412": {
+      "actual": 2096,
+      "body_sha256": "bf6b59b764bbab3320d47c876568d2f2c70d26b613e3579cbc87455ed6461bfc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "413": {
+      "actual": 2149,
+      "body_sha256": "cb3e6b7c0b207a529b06461e218896523878b785f157fe3e841f940dbfdae964",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "414": {
+      "actual": 2111,
+      "body_sha256": "ee8440c1b43a09942b5e6d77e13f3804b9f086f53656f0780971271f2407f842",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "415": {
+      "actual": 2060,
+      "body_sha256": "58f2e183d35b174456ebc4f0ef033fb3109035f314bc551dd38cf1761a40af62",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
