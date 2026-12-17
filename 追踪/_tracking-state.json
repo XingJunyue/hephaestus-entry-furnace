@@ -57,7 +57,7 @@
       "relationships": [
         "学徒分组"
       ],
-      "state": "名声传上奥林匹斯"
+      "state": "拒商会独家，山上海底商会三渠道鼎立，神殿订单准时交货验货过关"
     }
   },
   "context": {
@@ -74,7 +74,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第36章：试探段开启"
+      "第40章：火的因果，普罗米修斯锁链记账"
     ],
     "position": {
       "scene": "利姆诺斯工坊",
@@ -84,16 +84,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 33,
-        "summary": "试探底线守住"
+        "chapter": 37,
+        "summary": "山上材料延后十日卡脖子，改设计秘银减半保交期，决定下海寻潮汐银替代"
       },
       {
-        "chapter": 34,
-        "summary": "自治默契谈成"
+        "chapter": 38,
+        "summary": "回海底开潮汐银矿，傀儡拖走巨鳗不伤生灵，海族三成工坊七成，潮汐银替代秘银"
       },
       {
-        "chapter": 35,
-        "summary": "名声传上奥林匹斯"
+        "chapter": 39,
+        "summary": "拒商会独家，山上海底商会三渠道鼎立，神殿订单准时交货验货过关"
       }
     ]
   },
@@ -127,9 +127,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 35,
+  "last_committed_chapter": 39,
   "schema_version": 4,
-  "state_revision": 36,
+  "state_revision": 40,
   "timeline": {
     "E001": {
       "characters": [
@@ -589,6 +589,58 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余",
       "updated_chapter": 35
+    },
+    "E036": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 36,
+      "id": "E036",
+      "objective_fact": "识破神殿铠甲认主锁扣与余料条款，按合同改双向锁扣交付，盘库预警材料卡脖子",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 36,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 36
+    },
+    "E037": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 37,
+      "id": "E037",
+      "objective_fact": "山上材料延后十日卡脖子，改设计秘银减半保交期，决定下海寻潮汐银替代",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 37,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 37
+    },
+    "E038": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 38,
+      "id": "E038",
+      "objective_fact": "回海底开潮汐银矿，傀儡拖走巨鳗不伤生灵，海族三成工坊七成，潮汐银替代秘银",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 38,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 38
+    },
+    "E039": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 39,
+      "id": "E039",
+      "objective_fact": "拒商会独家，山上海底商会三渠道鼎立，神殿订单准时交货验货过关",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 39,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 39
     }
   },
   "wordcount_records": {
@@ -1007,6 +1059,54 @@
         "min": 2000
       },
       "body_sha256": "92aa1292a6f1ca8fb9af3198c67e4bc5d87bb7a327bd3c8039737458d46b0fce",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "36": {
+      "actual": 2020,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "166cdb82b1ec574f1a6f41a21a7618873932027b42f33b6905ff6d6072dc2680",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "37": {
+      "actual": 2000,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "6112b173fd4851077be691ecf5d434066d2c7665af0c4e8fb6bbbea55ff29190",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "38": {
+      "actual": 2003,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d4c5ddf5651f1156f90a79bb0e1f16ce380f31fd1b1113a3470be2fbc11fa680",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "39": {
+      "actual": 2004,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "79b68c64133e50d409a63d2b55792b897fce09534a2eb23dd1d4ab25313330ca",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
