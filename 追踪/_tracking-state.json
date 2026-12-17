@@ -66,7 +66,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "扩产二期落印验货兑现，分级名单混进生面孔只登记"
+      "state": "通传涂改三册对照溯源，经手自保与问路影子只登记"
     }
   },
   "context": {
@@ -83,7 +83,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第161章接生面孔登记复核与扩产开工排期"
+      "第166章材料涨价供应链博弈"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -93,16 +93,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 158,
-        "summary": "内廷预算照登记册批下，惯例转登记"
+        "chapter": 163,
+        "summary": "阿瑞斯凯旋伤员甲优先连夜修复，非伤照排期加急照价"
       },
       {
-        "chapter": 159,
-        "summary": "赫拉冷账照册回复，雅典娜评估只讲条文"
+        "chapter": 164,
+        "summary": "爱神殿修缮安防造物逐件编号上墙，公私账分开"
       },
       {
-        "chapter": 160,
-        "summary": "扩产二期落印验货兑现，分级名单混进生面孔只登记"
+        "chapter": 165,
+        "summary": "通传涂改三册对照溯源，经手自保与问路影子只登记"
       }
     ]
   },
@@ -136,9 +136,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 160,
+  "last_committed_chapter": 165,
   "schema_version": 4,
-  "state_revision": 162,
+  "state_revision": 167,
   "timeline": {
     "E001": {
       "characters": [
@@ -2223,6 +2223,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 160
+    },
+    "E161": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 161,
+      "id": "E161",
+      "objective_fact": "生面孔尼科斯双签进场考试来历属实，成绩封存待补签只登记",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 161,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 161
+    },
+    "E162": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 162,
+      "id": "E162",
+      "objective_fact": "扩产三班组开工，水渠改线避通传道，工时首日结清",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 162,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 162
+    },
+    "E163": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 163,
+      "id": "E163",
+      "objective_fact": "阿瑞斯凯旋伤员甲优先连夜修复，非伤照排期加急照价",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 163,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 163
+    },
+    "E164": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 164,
+      "id": "E164",
+      "objective_fact": "爱神殿修缮安防造物逐件编号上墙，公私账分开",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 164,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 164
+    },
+    "E165": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 165,
+      "id": "E165",
+      "objective_fact": "通传涂改三册对照溯源，经手自保与问路影子只登记",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 165,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 165
     }
   },
   "wordcount_records": {
@@ -4141,6 +4206,66 @@
         "min": 2000
       },
       "body_sha256": "9861a6e9509c71c320626c1d8c29be8baae0fd8bd088146f27129565d42f7b86",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "161": {
+      "actual": 2434,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d1397172d0eaf9ae4926d2a3b1f697db5be61e8adc2c2f340c30bfb45a25a571",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "162": {
+      "actual": 2042,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "8b32a0cada65bd2936e5eba6f9c7699e7928ee9dae4dfff8d85c03f36ece661d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "163": {
+      "actual": 2112,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "94434a3a45c78a6d027362b7187a43c12e7fc95c61c4975374a20bb89bf3dbd0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "164": {
+      "actual": 2058,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a0cfeba102a2d7c0f8c084bf5df708fd89a84eb192f731b1933e12e4fa863a8b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "165": {
+      "actual": 2075,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "7586ddbe0795ee665912d770944951b1ee7ca77df2488144e20bc41d5d37ab2d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
