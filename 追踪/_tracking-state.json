@@ -49,9 +49,10 @@
       "knowledge": [
         "定价规矩立住",
         "划界文书生效",
-        "英雄投资双线落定"
+        "英雄投资双线落定",
+        "暗红矿石流向指向旧战场"
       ],
-      "location": "第三城议事厅封存库",
+      "location": "第三城封存库",
       "open_threads": [
         "熔炉来历",
         "残念污染",
@@ -64,7 +65,7 @@
         "忒提斯养母",
         "赫拉克勒斯装备命脉契约"
       ],
-      "state": "第390章《双线》双线十日销账合册，暗红矿石登记封存提坦余烬钩391"
+      "state": "第395章《异动》触碰三息残念异动陌生手影一闪灼痕付代价钩396"
     }
   },
   "context": {
@@ -81,26 +82,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第391章工业扩张提坦余烬初查"
+      "第396章城邦契约再扩与神殿登记席运转"
     ],
     "position": {
-      "scene": "第三城议事厅封存库",
+      "scene": "第三城封存库",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 388,
-        "summary": "第388章《反扑》三册对账联名帖收回，分厂份额照规矩，压制法推广钩389"
+        "chapter": 393,
+        "summary": "第393章《价牌》分厂章程推广等级考核价牌挂墙钩394"
       },
       {
-        "chapter": 389,
-        "summary": "第389章《轮值》压制法复制分厂守匣轮值首夜跑通，暗红矿石急报钩390"
+        "chapter": 394,
+        "summary": "第394章《查源》矿石流向三段登记指向旧战场只查不拆钩395"
       },
       {
-        "chapter": 390,
-        "summary": "第390章《双线》双线十日销账合册，暗红矿石登记封存提坦余烬钩391"
+        "chapter": 395,
+        "summary": "第395章《异动》触碰三息残念异动陌生手影一闪灼痕付代价钩396"
       }
     ]
   },
@@ -134,9 +135,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 390,
+  "last_committed_chapter": 395,
   "schema_version": 4,
-  "state_revision": 394,
+  "state_revision": 399,
   "timeline": {
     "E201": {
       "characters": [
@@ -2607,6 +2608,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 390
+    },
+    "E391": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 391,
+      "id": "E391",
+      "objective_fact": "第391章《选址》动力站定址支流台地水契轮灌签字钩392",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 391,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 391
+    },
+    "E392": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 392,
+      "id": "E392",
+      "objective_fact": "第392章《抚恤》猎队扩军抚恤抽一成立册家属签字钩393",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 392,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 392
+    },
+    "E393": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 393,
+      "id": "E393",
+      "objective_fact": "第393章《价牌》分厂章程推广等级考核价牌挂墙钩394",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 393,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 393
+    },
+    "E394": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 394,
+      "id": "E394",
+      "objective_fact": "第394章《查源》矿石流向三段登记指向旧战场只查不拆钩395",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 394,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 394
+    },
+    "E395": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 395,
+      "id": "E395",
+      "objective_fact": "第395章《异动》触碰三息残念异动陌生手影一闪灼痕付代价钩396",
+      "reader_knowledge": "读者跟进工业扩张与提坦余烬埋线",
+      "reveal_chapter": 395,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 395
     }
   },
   "wordcount_records": {
@@ -4805,6 +4871,46 @@
     "390": {
       "actual": 2035,
       "body_sha256": "025cb1d08892255ac7fd9575716333598027fa4613f57777685791dcd0e9d39d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "391": {
+      "actual": 2095,
+      "body_sha256": "fcf4a511eb582b630489d7538a7723dcb16c0236842c34dd50cd50742f9663e7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "392": {
+      "actual": 2128,
+      "body_sha256": "0197b7de67a41520b072ec8ce875365fbd77caf9fed83a161b270280e024488c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "393": {
+      "actual": 2092,
+      "body_sha256": "62c41a1046d5185cb66c4b21258ccdd64166aa29dcd33d3b85db96d90e82ff10",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "394": {
+      "actual": 2023,
+      "body_sha256": "3299424229ea521588769c2aa42411e8b342f62a9e6beaba325c5c4c0a1dabef",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "395": {
+      "actual": 2051,
+      "body_sha256": "f6c81b51894b9debc7c73e5a879f79d5160490a2ba9d23f9e3fa41b6d3d16eaa",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
