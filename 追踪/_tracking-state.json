@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "量环的铜尺卡进第七环，读数比上月多出一格",
+      "location": "审计官进门先看价牌墙，再看长案上的册子山",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "第七环松动一格的证据当场落地，量具、拓印、见证人齐备；代价随即找上门——样品残念回涌、神火透支、工坊停工三日"
+      "state": "第二季度报账审计开场，扩张、成本、伤亡、抚恤全摊开在长案上；审计官逐项挑刺挑不出大错，工业网观察期获延续"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "松环处掉下一片带火纹的鳞，落在拓印纸上。"
+      "审计官临走留话，下一季山上要看英雄装备账。"
     ],
     "position": {
-      "scene": "量环的铜尺卡进第七环，读数比上月多出一格",
+      "scene": "审计官进门先看价牌墙，再看长案上的册子山",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 473,
-        "summary": "第473章《赴站》队伍启程去锁链驿站核供给改革，路上过补给点、撞上巡逻换班；奥瑞斯同行，守旧礼的缘由在界石前再揭一层"
+        "chapter": 478,
+        "summary": "第478章《守厂》第五城分厂夜里遭纵火试探，守厂傀儡与学徒消防演练立功，火势压在料棚外；查明贵族管事雇人，贵族本人出面切割并赔偿，主角留后手"
       },
       {
-        "chapter": 474,
-        "summary": "第474章《鹰食》主角按驿站规矩调整鹰食供给量与巡逻时辰，全部走登记流程，合法合规地给崖上那位留出恢复空窗；隔崖对话，对方提醒改道切莫改成另一副枷锁"
+        "chapter": 479,
+        "summary": "第479章《回涌》污染回涌夜，主角幻听前世锻锁声，雅典娜守夜只递水、记时辰，守住分寸；主角在清醒间隙摸出压制新法雏形——残念分时段封存"
       },
       {
-        "chapter": 475,
-        "summary": "第475章《第七环》第七环松动一格的证据当场落地，量具、拓印、见证人齐备；代价随即找上门——样品残念回涌、神火透支、工坊停工三日"
+        "chapter": 480,
+        "summary": "第480章《二季报》第二季度报账审计开场，扩张、成本、伤亡、抚恤全摊开在长案上；审计官逐项挑刺挑不出大错，工业网观察期获延续"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 475,
+  "last_committed_chapter": 480,
   "schema_version": 4,
-  "state_revision": 479,
+  "state_revision": 484,
   "timeline": {
     "E401": {
       "characters": [
@@ -1111,6 +1111,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 475
+    },
+    "E476": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 476,
+      "id": "E476",
+      "objective_fact": "第476章《余烬片》停工三日里查火纹鳞来历，与引水渠挖出的青铜片比对纹路、材质、残温，确认同源；提坦余烬线推进一格，主角只登记封存，拒绝贪拆",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 476,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 476
+    },
+    "E477": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 477,
+      "id": "E477",
+      "objective_fact": "第477章《伏击》猎队运料途中遭拾荒团伏击，对方摸清傀儡关节与能源弱点；靠预备路线与新护具反制，俘虏供出买家只问旧战场图",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 477,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 477
+    },
+    "E478": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 478,
+      "id": "E478",
+      "objective_fact": "第478章《守厂》第五城分厂夜里遭纵火试探，守厂傀儡与学徒消防演练立功，火势压在料棚外；查明贵族管事雇人，贵族本人出面切割并赔偿，主角留后手",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 478,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 478
+    },
+    "E479": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 479,
+      "id": "E479",
+      "objective_fact": "第479章《回涌》污染回涌夜，主角幻听前世锻锁声，雅典娜守夜只递水、记时辰，守住分寸；主角在清醒间隙摸出压制新法雏形——残念分时段封存",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 479,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 479
+    },
+    "E480": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 480,
+      "id": "E480",
+      "objective_fact": "第480章《二季报》第二季度报账审计开场，扩张、成本、伤亡、抚恤全摊开在长案上；审计官逐项挑刺挑不出大错，工业网观察期获延续",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 480,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 480
     }
   },
   "wordcount_records": {
@@ -1709,6 +1774,46 @@
     "475": {
       "actual": 2070,
       "body_sha256": "8668d83a7858fe1948fc23e7308bbeb42c812ae342c4322d66e090d4351bb2d7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "476": {
+      "actual": 2106,
+      "body_sha256": "597e69abfb1e5e057616ecac3a8c333feae3301c151521416cee36553e1cb750",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "477": {
+      "actual": 2065,
+      "body_sha256": "a4a3bff49a0c3a0ac10b0434a7074213bc2aac7d3f7e22403955b8a47838138c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "478": {
+      "actual": 2083,
+      "body_sha256": "a4e04969c00ecfbb0ffa7cf269e0066ab220e5e4f4a48530b032ac9e2a38ad39",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "479": {
+      "actual": 2013,
+      "body_sha256": "00ccb8173db9b4be2dc34d21e0a5b4fd49f34caeb55f2efad649d96907e104c5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "480": {
+      "actual": 2015,
+      "body_sha256": "45331a8bf5dda93f3e813cb2dd09f260c284228f5dfac6fbe4b5679a4d66eae9",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
