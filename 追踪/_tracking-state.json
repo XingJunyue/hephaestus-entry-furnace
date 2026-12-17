@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "工坊",
+      "location": "使者的鞋底没沾泥，信匣却带着山上的凉气。",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "封存库敲击停了，样品变冷，众人反而不安；排查发现残念转入分时封存的傀儡核心，压制法意外进阶但风险未知；代价是傀儡核心隔离观察、压制轮值加倍"
+      "state": "赫拉遣使者送来亲笔信，措辞体面克制，问金椅旧账如何了结、工坊规矩凭何立住，并提醒山上风向渐紧；母子之间只算冷账，场面保持体面。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "夜里傀儡自己敲了三下墙。"
+      "信末一句问他腿还疼不疼，问法像试探。"
     ],
     "position": {
-      "scene": "工坊",
+      "scene": "使者的鞋底没沾泥，信匣却带着山上的凉气。",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 488,
-        "summary": "第488章《纠错》山上使者当众误述工业网数据，雅典娜公开纠正事实，逐项报出正确数字，不讲私情；立场松动明显，只到同行；代价是她回山要面对质询，他欠下公开的人情账"
+        "chapter": 493,
+        "summary": "第493章《反查》反查查清贵族账房欧多罗斯以塔索斯家人债务相胁，逼他改单套款；塔索斯认错受罚，家人获工坊庇护与债务重谈，账房漏洞补上双人复核；贵族切割欧多罗斯，主角留存全部证据副本。"
       },
       {
-        "chapter": 489,
-        "summary": "第489章《锁链信》普罗米修斯经鹰传回石片，警告宙斯在拟禁令、余烬借旧战场图找路；他决定提前囤料与分散封存，代价是囤料占用现金、分散封存增加守值人手"
+        "chapter": 494,
+        "summary": "第494章《投产》第五城分厂三条产线全面开工，农具、船钉、护具同日出货，本地雇工与墙上价牌逐项兑现；利润摊薄、炭路吃紧的代价摆上季报。"
       },
       {
-        "chapter": 490,
-        "summary": "第490章《静默》封存库敲击停了，样品变冷，众人反而不安；排查发现残念转入分时封存的傀儡核心，压制法意外进阶但风险未知；代价是傀儡核心隔离观察、压制轮值加倍"
+        "chapter": 495,
+        "summary": "第495章《赫拉信》赫拉遣使者送来亲笔信，措辞体面克制，问金椅旧账如何了结、工坊规矩凭何立住，并提醒山上风向渐紧；母子之间只算冷账，场面保持体面。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 490,
+  "last_committed_chapter": 495,
   "schema_version": 4,
-  "state_revision": 494,
+  "state_revision": 499,
   "timeline": {
     "E401": {
       "characters": [
@@ -1306,6 +1306,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 490
+    },
+    "E491": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 491,
+      "id": "E491",
+      "objective_fact": "第491章《换防》常驻席位轮换，继任审计官吕西马科斯到任，账目功底扎实、立场强硬；奥瑞斯交接时主动呈上历年巡逻旧账，两人以职业规矩互相致意。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 491,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 491
+    },
+    "E492": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 492,
+      "id": "E492",
+      "objective_fact": "第492章《突查》吕西马科斯清晨突查账房，揪出一笔材料款与入库单对不上，线索指向工坊内部经手人；主角拒绝全线停工，改为冻结涉事批次、其余产线照常，自查与审计并行。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 492,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 492
+    },
+    "E493": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 493,
+      "id": "E493",
+      "objective_fact": "第493章《反查》反查查清贵族账房欧多罗斯以塔索斯家人债务相胁，逼他改单套款；塔索斯认错受罚，家人获工坊庇护与债务重谈，账房漏洞补上双人复核；贵族切割欧多罗斯，主角留存全部证据副本。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 493,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 493
+    },
+    "E494": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 494,
+      "id": "E494",
+      "objective_fact": "第494章《投产》第五城分厂三条产线全面开工，农具、船钉、护具同日出货，本地雇工与墙上价牌逐项兑现；利润摊薄、炭路吃紧的代价摆上季报。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 494,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 494
+    },
+    "E495": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 495,
+      "id": "E495",
+      "objective_fact": "第495章《赫拉信》赫拉遣使者送来亲笔信，措辞体面克制，问金椅旧账如何了结、工坊规矩凭何立住，并提醒山上风向渐紧；母子之间只算冷账，场面保持体面。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 495,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 495
     }
   },
   "wordcount_records": {
@@ -2024,6 +2089,46 @@
     "490": {
       "actual": 2050,
       "body_sha256": "b9d60e299e4b2080fcec4deac24ec6aa8e139e08bfb51b2939f86abd851a7d52",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "491": {
+      "actual": 2397,
+      "body_sha256": "b0a5703180cbbb15db0f82c8f5c9a9eb5ecd70a39991dea56a6ae38f4250a6e4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "492": {
+      "actual": 2337,
+      "body_sha256": "7c62933ca54c57b3f828003e9d0a0fd7ed9f66c028089fa4ad7c78360666b54e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "493": {
+      "actual": 2165,
+      "body_sha256": "4330c9088fb43f71907be080d8607dda8a808ee015b6a037ba02ef05b4fb2451",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "494": {
+      "actual": 2073,
+      "body_sha256": "c8d23314c4e99d3c6a8cf3b841da4039324acccea2f90a6dba90d56e9b6c045d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "495": {
+      "actual": 2087,
+      "body_sha256": "66d68c4dd990a6184fad5772dcdba104e0b18192e5b02b780413fc29628d49be",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
