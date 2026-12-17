@@ -51,7 +51,7 @@
         "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、",
+      "location": "合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、冷铁边角料记恩情栏；锁链敲击回应。"
+      "state": "合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价牌、祭器公开线、分厂股权三条红线写入约文；各方各得一口、各让一步，过渡期运转落定。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "锁链三下敲击与傀儡回应、山脊金属回响，接第531章。"
+      "拓印与冷账一号纹路对上了。"
     ],
     "position": {
-      "scene": "压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、",
+      "scene": "合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价",
       "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 528,
-        "summary": "第528章《躁动》托管首轮巡查实测过关（压制与海底渠道）；夜里电激残念躁动实测，定拆解时核心远离、停产半日。"
+        "chapter": 533,
+        "summary": "第533章《入股书》三家贵族借登记过渡期资金审查，要求入股分厂换取「合规担保」；主角拒绝股权，改以公开账抵押的定息借贷应对，代价是利息高于市价且贵族得审计查阅权。"
       },
       {
-        "chapter": 529,
-        "summary": "第529章《拆解》风暴鳗脊骨拆解守熔炉四条：触碰拆解、槽位相克、神火消耗、残念污染；半行带电词条入槽不跳档，护具升级供猎队。"
+        "chapter": 534,
+        "summary": "第534章《自治票》行会、神殿、贵族三方文书措辞雷同，联手以登记截止日施压，要求三项让步打包通过；主角启动工匠自治投票与分厂联署，以契约程序逐项拆包，代价是过渡期产能让出一成排程给合规改造。"
       },
       {
-        "chapter": 530,
-        "summary": "第530章《入账》压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、冷铁边角料记恩情栏；锁链敲击回应。"
+        "chapter": 535,
+        "summary": "第535章《合规约》合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价牌、祭器公开线、分厂股权三条红线写入约文；各方各得一口、各让一步，过渡期运转落定。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 530,
+  "last_committed_chapter": 535,
   "schema_version": 4,
-  "state_revision": 534,
+  "state_revision": 539,
   "timeline": {
     "E401": {
       "characters": [
@@ -1826,6 +1826,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业因果收网",
       "updated_chapter": 530
+    },
+    "E531": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 531,
+      "id": "E531",
+      "objective_fact": "第531章《价牌席》禁令过渡期登记窗口开启，城邦工匠行会借「合规审查」要求价牌改价须经行会副署，意图夺回定价话语权；赫菲斯托斯以公开账与旧契约挡回副署权，让出一席审计观察席作代价。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 531,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 531
+    },
+    "E532": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 532,
+      "id": "E532",
+      "objective_fact": "第532章《祭器份》神殿借禁令中「祭器登记」条款要求祭器专营、工坊祭器须经神殿验印方可出售；主角以信众实际购买账与旧供货契约挡回专营，让出三成神殿验印份额并承担验印工时。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 532,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 532
+    },
+    "E533": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 533,
+      "id": "E533",
+      "objective_fact": "第533章《入股书》三家贵族借登记过渡期资金审查，要求入股分厂换取「合规担保」；主角拒绝股权，改以公开账抵押的定息借贷应对，代价是利息高于市价且贵族得审计查阅权。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 533,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 533
+    },
+    "E534": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 534,
+      "id": "E534",
+      "objective_fact": "第534章《自治票》行会、神殿、贵族三方文书措辞雷同，联手以登记截止日施压，要求三项让步打包通过；主角启动工匠自治投票与分厂联署，以契约程序逐项拆包，代价是过渡期产能让出一成排程给合规改造。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 534,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 534
+    },
+    "E535": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 535,
+      "id": "E535",
+      "objective_fact": "第535章《合规约》合规约当众签署：行会得审计观察席、神殿得三成验印份额、贵族得定息借贷与查阅权，价牌、祭器公开线、分厂股权三条红线写入约文；各方各得一口、各让一步，过渡期运转落定。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 535,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 535
     }
   },
   "wordcount_records": {
@@ -2864,6 +2929,46 @@
     "530": {
       "actual": 2142,
       "body_sha256": "77d1b4be546cd5834e4c7337838c68e487d6527908ff83de3456b0797da78142",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "531": {
+      "actual": 2138,
+      "body_sha256": "a31081ed01aef5935acc4bf5eaa74fce98246d06ba886d6a2235ae3616931b94",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "532": {
+      "actual": 2092,
+      "body_sha256": "36d7d988fa3c29f14e46108938f3f098ae8c84e93fae12a9f090811a2ef6aef5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "533": {
+      "actual": 2045,
+      "body_sha256": "0cdda11426d269751769f6a5e5dba34c11c4f0f1138b6c42e581f28a2a01f1d5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "534": {
+      "actual": 2259,
+      "body_sha256": "ad31cb51b850c009a3ace2e00c46f32099ff02253f17cb5ca6b4d934e90ca709",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "535": {
+      "actual": 2135,
+      "body_sha256": "e5514221fbe45a60df0ce22c8a411339f1cc53030c1232d4e076f8d47ab02168",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
