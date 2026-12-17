@@ -51,7 +51,7 @@
         "划界文书生效",
         "锁链探查批复边界三条"
       ],
-      "location": "锁链外围山口营地",
+      "location": "返程驿站至第三城",
       "open_threads": [
         "熔炉来历",
         "残念污染",
@@ -62,7 +62,7 @@
         "雅典娜同盟雏形",
         "忒提斯养母"
       ],
-      "state": "第375章《分账》分账式分担残念两轮跑通第三轮回涌失败，改法三条登记猎队急报"
+      "state": "第380章《急讯》返程污染压制登记成册，英雄投资名单急讯钩子接381"
     }
   },
   "context": {
@@ -79,26 +79,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第376章猎队怪物材料与完整低阶天赋拆解"
+      "第381章赫拉克勒斯装备命脉与忒提斯铠甲材料"
     ],
     "position": {
-      "scene": "锁链外围山口营地",
+      "scene": "返程驿站至第三城",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 373,
-        "summary": "第373章《盗火》普罗米修斯验来意谈盗火因果，第七环楔子松半分与供给换班没对表登记"
+        "chapter": 378,
+        "summary": "第378章《松环》第七环松动证据登记，宙斯加派巡逻博弈照账还价"
       },
       {
-        "chapter": 374,
-        "summary": "第374章《同源》碎片震频对齐验明同源，熔炉残念躁动神火透支付代价"
+        "chapter": 379,
+        "summary": "第379章《留话》普罗米修斯留话，改巡逻时辰与鹰食供给规矩因果改道第一步"
       },
       {
-        "chapter": 375,
-        "summary": "第375章《分账》分账式分担残念两轮跑通第三轮回涌失败，改法三条登记猎队急报"
+        "chapter": 380,
+        "summary": "第380章《急讯》返程污染压制登记成册，英雄投资名单急讯钩子接381"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 375,
+  "last_committed_chapter": 380,
   "schema_version": 4,
-  "state_revision": 377,
+  "state_revision": 382,
   "timeline": {
     "E201": {
       "characters": [
@@ -2410,6 +2410,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 375
+    },
+    "E376": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 376,
+      "id": "E376",
+      "objective_fact": "第376章《天赋》猎队披甲怪完整低阶天赋拆解，残念污染升级付代价",
+      "reader_knowledge": "读者跟进普罗米修斯锁链探查与污染压制法迭代",
+      "reveal_chapter": 376,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 376
+    },
+    "E377": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 377,
+      "id": "E377",
+      "objective_fact": "第377章《守匣》压制法雏形成型，工匠轮值守匣神火消耗账立册",
+      "reader_knowledge": "读者跟进普罗米修斯锁链探查与污染压制法迭代",
+      "reveal_chapter": 377,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 377
+    },
+    "E378": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 378,
+      "id": "E378",
+      "objective_fact": "第378章《松环》第七环松动证据登记，宙斯加派巡逻博弈照账还价",
+      "reader_knowledge": "读者跟进普罗米修斯锁链探查与污染压制法迭代",
+      "reveal_chapter": 378,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 378
+    },
+    "E379": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 379,
+      "id": "E379",
+      "objective_fact": "第379章《留话》普罗米修斯留话，改巡逻时辰与鹰食供给规矩因果改道第一步",
+      "reader_knowledge": "读者跟进普罗米修斯锁链探查与污染压制法迭代",
+      "reveal_chapter": 379,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 379
+    },
+    "E380": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 380,
+      "id": "E380",
+      "objective_fact": "第380章《急讯》返程污染压制登记成册，英雄投资名单急讯钩子接381",
+      "reader_knowledge": "读者跟进普罗米修斯锁链探查与污染压制法迭代",
+      "reveal_chapter": 380,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 380
     }
   },
   "wordcount_records": {
@@ -4488,6 +4553,46 @@
     "375": {
       "actual": 2119,
       "body_sha256": "a4e08213c4559a9f4bd7b94e2bb39ca201c24ad8fa7a7831348099e2b771c52f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "376": {
+      "actual": 2154,
+      "body_sha256": "f0d04fc08159f7552dd1b2d7451cd8d3b5ffde97e09dbff90c485b29e4e38b46",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "377": {
+      "actual": 2034,
+      "body_sha256": "1ad0db150453b9b6c3d3f7b8fdf98d276ec9971106d1d84907ade0f78a1ef9fe",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "378": {
+      "actual": 2056,
+      "body_sha256": "437f8fc769bd8c65983f13876ae1a88883197ee6cbf888b6f733b743835ba2cd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "379": {
+      "actual": 2003,
+      "body_sha256": "486a4487c49ce7ba8aa8a9796fc1cf6f407c1da8c39d410bf26c4fbf55bf8fa4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "380": {
+      "actual": 2014,
+      "body_sha256": "38cc264840cd9640d3ad5d4e3b8af18f69bcf6d0e701ccd10fa1409740e61ea8",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
