@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "审计官进门先看价牌墙，再看长案上的册子山",
+      "location": "工坊",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "第二季度报账审计开场，扩张、成本、伤亡、抚恤全摊开在长案上；审计官逐项挑刺挑不出大错，工业网观察期获延续"
+      "state": "贵族以地契与税额起诉第五城，证据真实有力；他认下部分旧税，分期偿付，换长期契约与水权确认；代价是现金流吃紧、两处扩厂推迟"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "审计官临走留话，下一季山上要看英雄装备账。"
+      "判决书末尾附带神殿旁听意见，措辞耐人寻味。"
     ],
     "position": {
-      "scene": "审计官进门先看价牌墙，再看长案上的册子山",
+      "scene": "工坊",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 478,
-        "summary": "第478章《守厂》第五城分厂夜里遭纵火试探，守厂傀儡与学徒消防演练立功，火势压在料棚外；查明贵族管事雇人，贵族本人出面切割并赔偿，主角留后手"
+        "chapter": 483,
+        "summary": "第483章《海猎》海底猎队与青铜蟹协同猎低阶海兽，完整天赋拆解只取低阶天赋用于护具，残念代价以压制轮值与封存分时承担；猎获护具当场试穿挡住毒刺"
       },
       {
-        "chapter": 479,
-        "summary": "第479章《回涌》污染回涌夜，主角幻听前世锻锁声，雅典娜守夜只递水、记时辰，守住分寸；主角在清醒间隙摸出压制新法雏形——残念分时段封存"
+        "chapter": 484,
+        "summary": "第484章《分校》学校分校由首届毕业生任教，家长质疑教学质量，公开考核定级：毕业生教师与老匠人同场授课、学生作品盲评；凡人教师站上讲台，代价是分校前两季学费减免、总校派督学"
       },
       {
-        "chapter": 480,
-        "summary": "第480章《二季报》第二季度报账审计开场，扩张、成本、伤亡、抚恤全摊开在长案上；审计官逐项挑刺挑不出大错，工业网观察期获延续"
+        "chapter": 485,
+        "summary": "第485章《诉讼》贵族以地契与税额起诉第五城，证据真实有力；他认下部分旧税，分期偿付，换长期契约与水权确认；代价是现金流吃紧、两处扩厂推迟"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 480,
+  "last_committed_chapter": 485,
   "schema_version": 4,
-  "state_revision": 484,
+  "state_revision": 489,
   "timeline": {
     "E401": {
       "characters": [
@@ -1176,6 +1176,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 480
+    },
+    "E481": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 481,
+      "id": "E481",
+      "objective_fact": "第481章《英雄账》二季报通过后山上审计索要英雄装备账，想把英雄装备收归神殿统一调度；他摆出赫拉克勒斯契约、维修记录与实测数据，以自愿签约和所有权归使用者顶住，代价是英雄线账目从此季度公开、维修排程受审计抽查",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 481,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 481
+    },
+    "E482": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 482,
+      "id": "E482",
+      "objective_fact": "第482章《胚甲》忒提斯铠甲胚料开锻前准备：神铁残词条与海底材料拼接试验，第一炉拼接开裂报废，付料记账；只做胚、只试拼接，离交付还隔着整套锻打与试穿",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 482,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 482
+    },
+    "E483": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 483,
+      "id": "E483",
+      "objective_fact": "第483章《海猎》海底猎队与青铜蟹协同猎低阶海兽，完整天赋拆解只取低阶天赋用于护具，残念代价以压制轮值与封存分时承担；猎获护具当场试穿挡住毒刺",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 483,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 483
+    },
+    "E484": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 484,
+      "id": "E484",
+      "objective_fact": "第484章《分校》学校分校由首届毕业生任教，家长质疑教学质量，公开考核定级：毕业生教师与老匠人同场授课、学生作品盲评；凡人教师站上讲台，代价是分校前两季学费减免、总校派督学",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 484,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 484
+    },
+    "E485": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 485,
+      "id": "E485",
+      "objective_fact": "第485章《诉讼》贵族以地契与税额起诉第五城，证据真实有力；他认下部分旧税，分期偿付，换长期契约与水权确认；代价是现金流吃紧、两处扩厂推迟",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 485,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 485
     }
   },
   "wordcount_records": {
@@ -1814,6 +1879,46 @@
     "480": {
       "actual": 2015,
       "body_sha256": "45331a8bf5dda93f3e813cb2dd09f260c284228f5dfac6fbe4b5679a4d66eae9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "481": {
+      "actual": 2216,
+      "body_sha256": "e02975637e220fa0c1d63a370990e0fbfd1647e08f6aa93cd5c6011f0fb698d6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "482": {
+      "actual": 2329,
+      "body_sha256": "7369a54eeceb9e6dda393397c38bbef1d5d8875f943f467c1f2e6da14823662d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "483": {
+      "actual": 2335,
+      "body_sha256": "20d03cb28111ed35e5cea9d922e0809821fd36dd0007082135b83764fa4adf96",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "484": {
+      "actual": 2095,
+      "body_sha256": "5ad066e11dce57fcd6c51293b2626d86ee16c32d33912ee81e329901565b9681",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "485": {
+      "actual": 2065,
+      "body_sha256": "e65fb44e60c0e9677cb653cfc0e17a8e5882b3b20806fd6b4c4c09e5efed218a",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
