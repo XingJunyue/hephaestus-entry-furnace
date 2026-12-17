@@ -66,7 +66,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "通传涂改三册对照溯源，经手自保与问路影子只登记"
+      "state": "扩产水渠通水第二炉点火，赐宴夜时辰差添进证据册"
     }
   },
   "context": {
@@ -83,7 +83,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第166章材料涨价供应链博弈"
+      "第171章订单交付周与军需验收"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -93,16 +93,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 163,
-        "summary": "阿瑞斯凯旋伤员甲优先连夜修复，非伤照排期加急照价"
+        "chapter": 168,
+        "summary": "众神订单竞价只竞加急格，定价牌挂墙"
       },
       {
-        "chapter": 164,
-        "summary": "爱神殿修缮安防造物逐件编号上墙，公私账分开"
+        "chapter": 169,
+        "summary": "宙斯赐宴恩宠升级，赐物登记入公账封顶不变"
       },
       {
-        "chapter": 165,
-        "summary": "通传涂改三册对照溯源，经手自保与问路影子只登记"
+        "chapter": 170,
+        "summary": "扩产水渠通水第二炉点火，赐宴夜时辰差添进证据册"
       }
     ]
   },
@@ -136,9 +136,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 165,
+  "last_committed_chapter": 170,
   "schema_version": 4,
-  "state_revision": 167,
+  "state_revision": 172,
   "timeline": {
     "E001": {
       "characters": [
@@ -2288,6 +2288,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 165
+    },
+    "E166": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 166,
+      "id": "E166",
+      "objective_fact": "材料涨价双渠道长约锁价，海底材料照价入账",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 166,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 166
+    },
+    "E167": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 167,
+      "id": "E167",
+      "objective_fact": "安防傀儡公开验货只拦不伤，装备代差小露",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 167,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 167
+    },
+    "E168": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 168,
+      "id": "E168",
+      "objective_fact": "众神订单竞价只竞加急格，定价牌挂墙",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 168,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 168
+    },
+    "E169": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 169,
+      "id": "E169",
+      "objective_fact": "宙斯赐宴恩宠升级，赐物登记入公账封顶不变",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 169,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 169
+    },
+    "E170": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 170,
+      "id": "E170",
+      "objective_fact": "扩产水渠通水第二炉点火，赐宴夜时辰差添进证据册",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 170,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 170
     }
   },
   "wordcount_records": {
@@ -4266,6 +4331,66 @@
         "min": 2000
       },
       "body_sha256": "7586ddbe0795ee665912d770944951b1ee7ca77df2488144e20bc41d5d37ab2d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "166": {
+      "actual": 2024,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "4ad48563e2864a48860947ee061afa0519676eaeaaf970afbceed796e9e8f35b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "167": {
+      "actual": 2118,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "c4133d0edc58d1334662bc35bb301019752088405c69c2c0a25023c583f98194",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "168": {
+      "actual": 2026,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d669b4694f2cec57a2de5ab55660c971392dbf444f312d57eb8ee4c68400d94e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "169": {
+      "actual": 2003,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "29e32537e7f117382f58876a83933820bb3f6568923ecea3c41070b623a73375",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "170": {
+      "actual": 2127,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "2610a3559c748213ff080f12398109ba8dad17e027d320a645013b28b2150315",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
