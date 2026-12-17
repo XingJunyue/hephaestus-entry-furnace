@@ -48,9 +48,9 @@
       "identity": "锻造神，利姆诺斯工坊主",
       "knowledge": [
         "定价规矩立住",
-        "划界条件摆明"
+        "划界文书生效"
       ],
-      "location": "奥林匹斯正殿",
+      "location": "第二城议事厅",
       "open_threads": [
         "熔炉来历",
         "残念污染",
@@ -61,7 +61,7 @@
         "雅典娜同盟雏形",
         "忒提斯养母"
       ],
-      "state": "第360章《离殿》离殿锁链新动静，分厂急报钩子"
+      "state": "第365章《椅子》三册同案公开对账，撤椅落空三椅钉死列席栏"
     }
   },
   "context": {
@@ -78,26 +78,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第361章分厂推广行会神殿反扑"
+      "第366章新城选址契约推广"
     ],
     "position": {
-      "scene": "奥林匹斯正殿",
+      "scene": "第二城议事厅",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 358,
-        "summary": "第358章《冷账》赫拉体面冷账交锋照册回复"
+        "chapter": 363,
+        "summary": "第363章《香火》香火账对出截留三成，神殿认登记席逐月对账"
       },
       {
-        "chapter": 359,
-        "summary": "第359章《文书》暂定划界文书落印，代价写明"
+        "chapter": 364,
+        "summary": "第364章《补给》替代料验货降档，猎队补给线排班登记"
       },
       {
-        "chapter": 360,
-        "summary": "第360章《离殿》离殿锁链新动静，分厂急报钩子"
+        "chapter": 365,
+        "summary": "第365章《椅子》三册同案公开对账，撤椅落空三椅钉死列席栏"
       }
     ]
   },
@@ -131,9 +131,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 360,
+  "last_committed_chapter": 365,
   "schema_version": 4,
-  "state_revision": 362,
+  "state_revision": 367,
   "timeline": {
     "E201": {
       "characters": [
@@ -2214,6 +2214,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 360
+    },
+    "E361": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 361,
+      "id": "E361",
+      "objective_fact": "第361章《卡料》急报核实卡料清单贴门，淬火剂放行",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 361,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 361
+    },
+    "E362": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 362,
+      "id": "E362",
+      "objective_fact": "第362章《长老》行会十七家分三档，价牌挂墙验货席授艺",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 362,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 362
+    },
+    "E363": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 363,
+      "id": "E363",
+      "objective_fact": "第363章《香火》香火账对出截留三成，神殿认登记席逐月对账",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 363,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 363
+    },
+    "E364": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 364,
+      "id": "E364",
+      "objective_fact": "第364章《补给》替代料验货降档，猎队补给线排班登记",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 364,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 364
+    },
+    "E365": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 365,
+      "id": "E365",
+      "objective_fact": "第365章《椅子》三册同案公开对账，撤椅落空三椅钉死列席栏",
+      "reader_knowledge": "读者跟进分厂推广与行会神殿反扑对账",
+      "reveal_chapter": 365,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 365
     }
   },
   "wordcount_records": {
@@ -4132,6 +4197,66 @@
         "min": 2000
       },
       "body_sha256": "1dc14f9a3c801bdb5564205c610eeca7d38ad65fa8adb4745bc1d467c7610d64",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "361": {
+      "actual": 2014,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "04506a5e9984f6304a4fc02fff225467450774f0f69e0755a29db74684956654",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "362": {
+      "actual": 2132,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "4a733c4d99e226195a975e1e7b64fc918dacd133a4f642f8d8fac92b0bf06bc0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "363": {
+      "actual": 2126,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "877b22fa13fb546c4fa0721bb0789a979ab863fc833b3ea26332aaf301fd2bc0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "364": {
+      "actual": 2013,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "77a7a491d69f188dbc5fa318823e6dc1cc2756bc4554b381572b31975032ecb9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "365": {
+      "actual": 2049,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "3ee65af6dddf532729d8be1a884bb97318de6db3d2ac3361a4edd4b5ab560429",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
