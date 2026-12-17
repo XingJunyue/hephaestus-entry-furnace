@@ -1,0 +1,10 @@
+{"story_time":"登岛近一月夜里","scene":"利姆诺斯码头与工坊",
+"delta":{"result":"赫尔墨斯座下低阶神使登岛召他回山打铁，他站着迎客摊账本开价，青铜蟹夹住金杖立威，神使带走自动渔钩样品留话还会来人",
+"character_changes":[{"name":"赫菲斯托斯","change":"与神使谈价不跪，决定回海底谈材料"}],
+"foreshadow_changes":[],
+"timeline_events":[{"action":"upsert","id":"E011","story_time":"登岛近一月","objective_fact":"低阶神使登岛试探被开价逼退，带走样品","reader_knowledge":"读者知道山上还会来人","reveal_status":"部分揭示","reveal_chapter":11,"characters":["赫菲斯托斯"]}],
+"constraints":[],"next_chapter_commitments":["第12章：回海底见忒提斯，恩情落定"],
+"retired_context_items":[],"retired_characters":[]},
+"snapshots":{"赫菲斯托斯":{"identity":"锻造神，九岁，利姆诺斯工坊主","location":"利姆诺斯工坊","goal":"回海底谈材料渠道，提产能备下一波来人","state":"立威后盘库，材料见底",
+"abilities_resources":["万物词条熔炉","青铜蟹","排满的订单"],
+"relationships":["学徒站着迎神使"],"knowledge":["神使只是探路","样品已送上山"],"open_threads":["山上下一波来人","材料缺口","熔炉来历不明"]}}}

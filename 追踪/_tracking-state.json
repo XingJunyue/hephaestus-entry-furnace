@@ -3,23 +3,21 @@
   "characters": {
     "忒提斯": {
       "abilities_resources": [
-        "海神血脉",
-        "海底宫殿"
+        "海底宫殿与材料"
       ],
-      "goal": "护着这个孩子长大",
-      "identity": "海中女神",
+      "goal": "护孩子长大",
+      "identity": "海中女神，养母",
       "knowledge": [
-        "孩子九岁就能拼出工匠做不出的轴芯"
+        "山上动作快"
       ],
       "location": "海底宫殿露台",
       "open_threads": [
-        "日后为子求铠甲",
-        "是否放他去利姆诺斯"
+        "将来开口求铠甲"
       ],
       "relationships": [
-        "赫菲斯托斯的养母"
+        "赫菲斯托斯承诺在先"
       ],
-      "state": "听他提出去人间，沉默良久"
+      "state": "望水出神"
     },
     "赫拉": {
       "abilities_resources": [
@@ -43,26 +41,24 @@
       "abilities_resources": [
         "万物词条熔炉",
         "青铜蟹",
-        "排满的订单",
-        "岛民人心"
+        "完整天赋疾游（封存）",
+        "海底材料渠道"
       ],
-      "goal": "迎接山上来客，守住工坊筹码",
+      "goal": "造第二只蟹拼疾游",
       "identity": "锻造神，九岁，利姆诺斯工坊主",
       "knowledge": [
-        "山上有人细问工坊",
-        "因果偏离前世"
+        "完整天赋残念强十倍"
       ],
-      "location": "利姆诺斯码头",
+      "location": "利姆诺斯工坊",
       "open_threads": [
-        "神使来意",
-        "熔炉来历不明",
-        "幕后买家"
+        "第二只蟹",
+        "山上来人",
+        "残念累积"
       ],
       "relationships": [
-        "议会改谈合作",
-        "学徒忠诚"
+        "岛民订单涨价仍排队"
       ],
-      "state": "站直迎客，青铜蟹待命"
+      "state": "神火消耗大，手指抽动已压住"
     }
   },
   "context": {
@@ -79,26 +75,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第11章：神使登岛试探，工坊当面应对，海底与岛上两头跑"
+      "第15章：第二只蟹立项扩产，神使回报奥林匹斯"
     ],
     "position": {
-      "scene": "利姆诺斯码头",
-      "story_time": "登岛近一月黄昏",
+      "scene": "料船航道与利姆诺斯码头",
+      "story_time": "料船首航日",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 8,
-        "summary": "城邦税吏登岛重税征调并要没收青铜蟹，赫菲斯托斯摊账本按账交税、以匠户规矩顶回征调、岛民联名作保逼退税吏"
+        "chapter": 12,
+        "summary": "乘青铜蟹回海底见忒提斯与欧律诺墨，汇报岛上局面，当面承诺日后亲手打不问缘由，恩情落定F002加深，海族工匠态度转变"
       },
       {
-        "chapter": 9,
-        "summary": "海盗夜袭抢图纸绑工坊主，青铜蟹守夜擒头子，审出有人出钱买图纸，接头者是衣着极好的仆从，因果已偏离前世"
+        "chapter": 13,
+        "summary": "与欧律诺墨敲定海底材料渠道每月一船料，海族工匠可来学艺守工坊规矩，修闸门轴示范残词条用法，欧律诺墨提醒低阶海怪闹航道"
       },
       {
-        "chapter": 10,
-        "summary": "审问海盗追查买家无果，赫菲斯托斯决定不躲放风抬价，订单排满议会改谈合作，章末神光落外海神使将至"
+        "chapter": 14,
+        "summary": "首航押船遇低阶海怪，青铜蟹夹住他亲手三锤击杀，第一次拆出完整低阶天赋疾游，残念污染显形神火烧掉七成，词条封存待第二只蟹，订单涨价两成"
       }
     ]
   },
@@ -118,8 +114,8 @@
       "planned_resolution_chapter": null,
       "planted_chapter": 1,
       "status": "已埋",
-      "summary": "忒提斯养育之恩，日后她会为儿子阿喀琉斯求铠甲",
-      "updated_chapter": 1
+      "summary": "忒提斯养育之恩，承诺已记账本第一页，日后她会为儿子阿喀琉斯求铠甲",
+      "updated_chapter": 12
     },
     "F003": {
       "id": "F003",
@@ -127,14 +123,14 @@
       "planned_resolution_chapter": null,
       "planted_chapter": 5,
       "status": "已埋",
-      "summary": "天赋与权柄词条带原主残念，拆得越强背得越重",
-      "updated_chapter": 5
+      "summary": "天赋与权柄词条带原主残念，完整天赋残念强十倍，拆得越强背得越重",
+      "updated_chapter": 14
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 10,
+  "last_committed_chapter": 14,
   "schema_version": 4,
-  "state_revision": 11,
+  "state_revision": 15,
   "timeline": {
     "E001": {
       "characters": [
@@ -268,6 +264,59 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛近一月",
       "updated_chapter": 10
+    },
+    "E011": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 11,
+      "id": "E011",
+      "objective_fact": "低阶神使登岛试探被开价逼退，带走样品",
+      "reader_knowledge": "读者知道山上还会来人",
+      "reveal_chapter": 11,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛近一月",
+      "updated_chapter": 11
+    },
+    "E012": {
+      "characters": [
+        "赫菲斯托斯",
+        "忒提斯"
+      ],
+      "first_recorded_chapter": 12,
+      "id": "E012",
+      "objective_fact": "回海底恩情落定，承诺亲手打",
+      "reader_knowledge": "读者知道忒提斯将来会开口",
+      "reveal_chapter": 12,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月",
+      "updated_chapter": 12
+    },
+    "E013": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 13,
+      "id": "E013",
+      "objective_fact": "海底材料渠道打通每月一船",
+      "reader_knowledge": "读者知道低阶海怪在航道等着",
+      "reveal_chapter": 13,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月",
+      "updated_chapter": 13
+    },
+    "E014": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 14,
+      "id": "E014",
+      "objective_fact": "亲手击杀低阶海怪拆出完整天赋疾游",
+      "reader_knowledge": "读者知道完整天赋代价",
+      "reveal_chapter": 14,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 14
     }
   },
   "wordcount_records": {
@@ -386,6 +435,54 @@
         "min": 2000
       },
       "body_sha256": "1dd5d15f2d82f9a55f1411aa87af716eb0d59c5e8eb136392b3f791daa4a1068",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "11": {
+      "actual": 2011,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "e735c6bc17879b3d2ba0fff358a4b504b46058161557574dbb659c2a8c353112",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "12": {
+      "actual": 2004,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "bafb494043cc62c0655b28632099ce3eb61adfa13db58979358b210cb648c8f1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "13": {
+      "actual": 2003,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "c179dec468e2c1f59190d80caa2b61955e29a9acfd21a72a911319cb176013cd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "14": {
+      "actual": 2006,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "b69276f1a5d2df37a3310457a07253ea285b768807711f536412825225ee5b45",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
