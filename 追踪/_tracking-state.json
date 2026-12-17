@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "山腰驿站",
+      "location": "议事厅",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "他签字前先问代价，她说代价她自己付，文书落印"
+      "state": "他提笔签字，雅典娜以见证人落印，工业网、锁链、英雄、压制、余烬五线合册"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "文书落印当夜，样品匣敲击声恢复三下，节奏稳得反常"
+      "签字墨迹未干，封存库传来敲击声，这次是两下，停顿长得像在等回音"
     ],
     "position": {
-      "scene": "山腰驿站",
+      "scene": "议事厅",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 443,
-        "summary": "第443章《问账》他抱着五册副本入殿，价牌与代价逐项摊开，先算账后谈人"
+        "chapter": 448,
+        "summary": "第448章《常驻》他答应常驻，条件是常驻者也守价牌与登记规矩，监视与被监视同册记录"
       },
       {
-        "chapter": 444,
-        "summary": "第444章《价牌还挂》他答价牌照挂，账照算，赫拉点头离去，没有多余的话"
+        "chapter": 449,
+        "summary": "第449章《补账》他登记药品来源为常驻者补账，人情记无名页，规矩与人情分开算"
       },
       {
-        "chapter": 445,
-        "summary": "第445章《见证人》他签字前先问代价，她说代价她自己付，文书落印"
+        "chapter": 450,
+        "summary": "第450章《合册》他提笔签字，雅典娜以见证人落印，工业网、锁链、英雄、压制、余烬五线合册"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 445,
+  "last_committed_chapter": 450,
   "schema_version": 4,
-  "state_revision": 449,
+  "state_revision": 454,
   "timeline": {
     "E201": {
       "characters": [
@@ -3321,6 +3321,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 445
+    },
+    "E446": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 446,
+      "id": "E446",
+      "objective_fact": "第446章《报名》他按规矩收下报名表，考核照常，身份不加分也不扣分",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 446,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 446
+    },
+    "E447": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 447,
+      "id": "E447",
+      "objective_fact": "第447章《盘点》他逐册对账，代价栏逐项念明，质询被数据一一顶回，雅典娜以见证人身份确认无误",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 447,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 447
+    },
+    "E448": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 448,
+      "id": "E448",
+      "objective_fact": "第448章《常驻》他答应常驻，条件是常驻者也守价牌与登记规矩，监视与被监视同册记录",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 448,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 448
+    },
+    "E449": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 449,
+      "id": "E449",
+      "objective_fact": "第449章《补账》他登记药品来源为常驻者补账，人情记无名页，规矩与人情分开算",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 449,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 449
+    },
+    "E450": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 450,
+      "id": "E450",
+      "objective_fact": "第450章《合册》他提笔签字，雅典娜以见证人落印，工业网、锁链、英雄、压制、余烬五线合册",
+      "reader_knowledge": "读者跟进工业网与锁链账局面",
+      "reveal_chapter": 450,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 450
     }
   },
   "wordcount_records": {
@@ -5959,6 +6024,46 @@
     "445": {
       "actual": 2030,
       "body_sha256": "a6aa27a4551f8dde129e6ef708671a00a23603af23121d9a6c0309df01f768fe",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "446": {
+      "actual": 2173,
+      "body_sha256": "602e06a9023bd46502273cb41fb20e1145f44754adcb92f09b00e7bb1b563c13",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "447": {
+      "actual": 2128,
+      "body_sha256": "29521a0671495cc625fdf6ea13ee5699507ec36bb620f453cb21cf4665e9dfed",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "448": {
+      "actual": 2158,
+      "body_sha256": "5cdc61e97c0b48ce02741782cb9dde78c57f09f10cc064e060aa392272835fc1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "449": {
+      "actual": 2091,
+      "body_sha256": "85ad08dee91f440bbcda261b91924e2761382da00a67ac24764607d988855a55",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "450": {
+      "actual": 2039,
+      "body_sha256": "2d92b9f329efb01d8858077d73ac2abf5a17832472021d35fc38882ea39b9441",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
