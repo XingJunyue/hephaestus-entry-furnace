@@ -50,7 +50,7 @@
         "痕迹逐格登记",
         "因果偏离记忆衰减"
       ],
-      "location": "分院库房",
+      "location": "分院炉房",
       "open_threads": [
         "金网布网",
         "熔炉来历",
@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "鞋印尺寸溯源对照军团靴样，只登记不结论，达蒙见证封存拓样"
+      "state": "演武伤员甲连夜修复照价，达蒙对账签字，演武夜时辰差添进证据册第十格"
     }
   },
   "context": {
@@ -79,26 +79,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第206章太阳车辐条订单"
+      "第211章扩产"
     ],
     "position": {
-      "scene": "分院库房",
+      "scene": "分院炉房",
       "story_time": "婚后山上立足，金网布网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 203,
-        "summary": "阿佛洛狄忒亲临修缮现场，谈居所体面与私产边界，双方照条文各让一步"
+        "chapter": 208,
+        "summary": "巡天报时与夜巡报数对表成规，车队书记添作见证人，阿瑞斯军团催演武装备对照名单"
       },
       {
-        "chapter": 204,
-        "summary": "阿佛洛狄忒借克洛伊递话要私产保全文书，她的算盘正面展开，他照条文开价登记"
+        "chapter": 209,
+        "summary": "校场演武阿瑞斯战力正面立住，亲卫披甲冲阵，工坊装备对照实测，夜巡傀儡只拦不伤露代差一角"
       },
       {
-        "chapter": 205,
-        "summary": "鞋印尺寸溯源对照军团靴样，只登记不结论，达蒙见证封存拓样"
+        "chapter": 210,
+        "summary": "演武伤员甲连夜修复照价，达蒙对账签字，演武夜时辰差添进证据册第十格"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 205,
+  "last_committed_chapter": 210,
   "schema_version": 4,
-  "state_revision": 207,
+  "state_revision": 212,
   "timeline": {
     "E001": {
       "characters": [
@@ -2804,6 +2804,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网",
       "updated_chapter": 205
+    },
+    "E206": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 206,
+      "id": "E206",
+      "objective_fact": "太阳车辐条裂纹送修照价接单实测，辐条残片性子与神火代价落账，赫利俄斯只报时辰不告发",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 206,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 206
+    },
+    "E207": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 207,
+      "id": "E207",
+      "objective_fact": "借辐条交付对照日照时辰表与三号铃记录，时辰差再添一格只登记，赫利俄斯话留半句只报时辰",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 207,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 207
+    },
+    "E208": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 208,
+      "id": "E208",
+      "objective_fact": "巡天报时与夜巡报数对表成规，车队书记添作见证人，阿瑞斯军团催演武装备对照名单",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 208,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 208
+    },
+    "E209": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 209,
+      "id": "E209",
+      "objective_fact": "校场演武阿瑞斯战力正面立住，亲卫披甲冲阵，工坊装备对照实测，夜巡傀儡只拦不伤露代差一角",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 209,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 209
+    },
+    "E210": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 210,
+      "id": "E210",
+      "objective_fact": "演武伤员甲连夜修复照价，达蒙对账签字，演武夜时辰差添进证据册第十格",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 210,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 210
     }
   },
   "wordcount_records": {
@@ -5262,6 +5327,66 @@
         "min": 2000
       },
       "body_sha256": "8475467d0c8bb9946aea1fc8ae88c6a8d4e677b6d717bd3d57d10d264a70818e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "206": {
+      "actual": 2217,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "46344c530ab3ebf59b16bc99ca9aa9d9dd76f12521ba0f28f68a388243658a42",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "207": {
+      "actual": 2061,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "7a8091ffde2298caa3a8d72b119ace44f118fb85508255ae29172e125ad3ccb7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "208": {
+      "actual": 2061,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "037026210a13e54acccfd481706ff2a4902abfb8aa51caa393255f77c2509669",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "209": {
+      "actual": 2001,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "cb862e38e4c57ebf9407edfe5c62c2a48a4aaa78e6688ddcb7a514ce44721a19",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "210": {
+      "actual": 2017,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "72cf929019c64d91776b7e34eea75e5cc2728cb9134439122459d57bdebe7e18",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
