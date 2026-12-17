@@ -67,7 +67,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "恩宠通行牌封存程序查册过关新痕迹登记"
+      "state": "安防升级首批造物登记落印新痕迹入册钩201"
     }
   },
   "context": {
@@ -84,7 +84,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第196章证据七格阶段合册"
+      "第201章金网布网第三段"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -94,16 +94,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 193,
-        "summary": "见证人轮值签字常态化划痕争议三册对齐"
+        "chapter": 198,
+        "summary": "五册对账差额溯源三方签字节点盘点"
       },
       {
-        "chapter": 194,
-        "summary": "箭槽藏毒实测护颈改型军团认账竞价排期"
+        "chapter": 199,
+        "summary": "雅典娜评估只讲道理缺口照改立足成立"
       },
       {
-        "chapter": 195,
-        "summary": "恩宠通行牌封存程序查册过关新痕迹登记"
+        "chapter": 200,
+        "summary": "安防升级首批造物登记落印新痕迹入册钩201"
       }
     ]
   },
@@ -137,9 +137,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 195,
+  "last_committed_chapter": 200,
   "schema_version": 4,
-  "state_revision": 197,
+  "state_revision": 202,
   "timeline": {
     "E001": {
       "characters": [
@@ -2679,6 +2679,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 195
+    },
+    "E196": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 196,
+      "id": "E196",
+      "objective_fact": "证据七格阶段合册副本回执齐只登记不发作",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 196,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 196
+    },
+    "E197": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 197,
+      "id": "E197",
+      "objective_fact": "安防修缮造物成套登记升级方案落印",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 197,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 197
+    },
+    "E198": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 198,
+      "id": "E198",
+      "objective_fact": "五册对账差额溯源三方签字节点盘点",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 198,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 198
+    },
+    "E199": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 199,
+      "id": "E199",
+      "objective_fact": "雅典娜评估只讲道理缺口照改立足成立",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 199,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 199
+    },
+    "E200": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 200,
+      "id": "E200",
+      "objective_fact": "安防升级首批造物登记落印新痕迹入册钩201",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 200,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 200
     }
   },
   "wordcount_records": {
@@ -5017,6 +5082,66 @@
         "min": 2000
       },
       "body_sha256": "80b61e69d3e0ce4a125690e8b3144d97c4115615f616f64f27036f9fa685052a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "196": {
+      "actual": 2018,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "736ddff3dd89c5e48895d686aaf46907c2af06c6ef50c9a0bdddfb6a60034bd9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "197": {
+      "actual": 2003,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "14e101418b343e9b72220f6362efc5bd338a69506fd2014009da5d8f075f157e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "198": {
+      "actual": 2012,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "27d6c27108a1c651aa0ece8d13d53734602eb40651a160e7644c2fd7d9fc0518",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "199": {
+      "actual": 2004,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "728a2e5410b0bcf4bad481eeca6a538b6b2a43bea9b69589b57493e5888cc849",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "200": {
+      "actual": 2013,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "9b8c0ac54251257f597361e56ca7d860c91498f0bd13c399bd86bbbf64501563",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
