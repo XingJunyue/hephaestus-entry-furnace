@@ -50,7 +50,7 @@
         "痕迹逐格登记",
         "因果偏离记忆衰减"
       ],
-      "location": "分院炉房",
+      "location": "分院正厅与夜廊",
       "open_threads": [
         "金网布网",
         "熔炉来历",
@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "演武伤员甲连夜修复照价，达蒙对账签字，演武夜时辰差添进证据册第十格"
+      "state": "宙斯恩宠加单照价开价，名分请落印，产能三成封顶照墙不破"
     }
   },
   "context": {
@@ -79,26 +79,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第211章扩产"
+      "第216章照第十一格登记推进"
     ],
     "position": {
-      "scene": "分院炉房",
+      "scene": "分院正厅与夜廊",
       "story_time": "婚后山上立足，金网布网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 208,
-        "summary": "巡天报时与夜巡报数对表成规，车队书记添作见证人，阿瑞斯军团催演武装备对照名单"
+        "chapter": 213,
+        "summary": "青铜与金线料涨价，供应商压价试探，双渠道长约锁价，海底材料照价入账"
       },
       {
-        "chapter": 209,
-        "summary": "校场演武阿瑞斯战力正面立住，亲卫披甲冲阵，工坊装备对照实测，夜巡傀儡只拦不伤露代差一角"
+        "chapter": 214,
+        "summary": "众神订单只竞加急格，定价牌挂墙，神殿插队被排期墙顶回，收益分账学徒"
       },
       {
-        "chapter": 210,
-        "summary": "演武伤员甲连夜修复照价，达蒙对账签字，演武夜时辰差添进证据册第十格"
+        "chapter": 215,
+        "summary": "宙斯恩宠加单照价开价，名分请落印，产能三成封顶照墙不破"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 210,
+  "last_committed_chapter": 215,
   "schema_version": 4,
-  "state_revision": 212,
+  "state_revision": 217,
   "timeline": {
     "E001": {
       "characters": [
@@ -2869,6 +2869,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网",
       "updated_chapter": 210
+    },
+    "E211": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 211,
+      "id": "E211",
+      "objective_fact": "山腰旧坊四期扩产水力锤立项实测，水渠落差测算顶回内廷占水质疑",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 211,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 211
+    },
+    "E212": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 212,
+      "id": "E212",
+      "objective_fact": "学徒分级考扩围，内廷与利姆诺斯学徒同场照级定价，独眼学徒升班组长",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 212,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 212
+    },
+    "E213": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 213,
+      "id": "E213",
+      "objective_fact": "青铜与金线料涨价，供应商压价试探，双渠道长约锁价，海底材料照价入账",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 213,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 213
+    },
+    "E214": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 214,
+      "id": "E214",
+      "objective_fact": "众神订单只竞加急格，定价牌挂墙，神殿插队被排期墙顶回，收益分账学徒",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 214,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 214
+    },
+    "E215": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 215,
+      "id": "E215",
+      "objective_fact": "宙斯恩宠加单照价开价，名分请落印，产能三成封顶照墙不破",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 215,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 215
     }
   },
   "wordcount_records": {
@@ -5387,6 +5452,66 @@
         "min": 2000
       },
       "body_sha256": "72cf929019c64d91776b7e34eea75e5cc2728cb9134439122459d57bdebe7e18",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "211": {
+      "actual": 2223,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "95ba033deb037d3ab9b1dfb79d1b645af281c86180a4413df9ba35994b1d71db",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "212": {
+      "actual": 2184,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "0c2bbc435a08b50a6f7de9867eeaff754094cc564dbf684559e55fe0d5578469",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "213": {
+      "actual": 2187,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "1ca435908f6b2920fa7eb7d0fff0b20b9c615176ea4ea116643c714446c4e5ed",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "214": {
+      "actual": 2011,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "e195213f11adf44b46a2f3f8e6451b07a55badfada121823c51cc086fefd3177",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "215": {
+      "actual": 2062,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "54df3df829e5a0e5083a012e0045d6ebbb10929be76375ee2558bea89667d85f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
