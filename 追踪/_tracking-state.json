@@ -51,7 +51,7 @@
         "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登",
+      "location": "装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登记，拒绝扩大试点，锁链线转入长期账。"
+      "state": "装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改道与英雄两线同夜推进，贵族入网帖送到。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "急单落款赫拉克勒斯，接第516章。"
+      "新记号译出火字旁的偏旁，接第521章。"
     ],
     "position": {
-      "scene": "试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登",
+      "scene": "装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改",
       "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 513,
-        "summary": "第513章《炉火图》五城工匠炉火与人间火种分布绘成一图，改道路径显形：火越旺处因果线越偏；主角定小步试点，调夜班炉次而非加码神力。"
+        "chapter": 518,
+        "summary": "第518章《登记》装备登记禁令下合规核验：逐件编号、材料来源、维护记录全摆明，吕西马科斯突查式核验，主角以托管副本与季报互证过关。"
       },
       {
-        "chapter": 514,
-        "summary": "第514章《猎队归》猎队材料线推进，带回锁链纹兽骨与新材料，护具损耗与抚恤当场结算；兽骨纹路与敲击律表互证，材料入托管登记。"
+        "chapter": 519,
+        "summary": "第519章《截胡》贵族以双倍价与人情截胡装备，契约违约条款与登记去向双挡，赫拉克勒斯亲自表态守约；贵族体面退场，转求入网谈判。"
       },
       {
-        "chapter": 515,
-        "summary": "第515章《改道账》试点首夜鹰迟一刻，敲击多传一组完整记号，改道初步见效；主角把代价、风险、上限全登记，拒绝扩大试点，锁链线转入长期账。"
+        "chapter": 520,
+        "summary": "第520章《交付》装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改道与英雄两线同夜推进，贵族入网帖送到。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 515,
+  "last_committed_chapter": 520,
   "schema_version": 4,
-  "state_revision": 519,
+  "state_revision": 524,
   "timeline": {
     "E401": {
       "characters": [
@@ -1631,6 +1631,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业因果收网",
       "updated_chapter": 515
+    },
+    "E516": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 516,
+      "id": "E516",
+      "objective_fact": "第516章《命脉》赫拉克勒斯亲至谈装备命脉：护具与武器维护契约，英雄本人开条件、验工艺、拒人情价；主角以价牌与维护周期应答，投资兑现开局。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 516,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 516
+    },
+    "E517": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 517,
+      "id": "E517",
+      "objective_fact": "第517章《契约》维护契约逐条落字：交付节点、维护周期、损坏分级、登记配合、违约条款；赫拉克勒斯亲改两条，主角让步有价，契约三方副本。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 517,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 517
+    },
+    "E518": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 518,
+      "id": "E518",
+      "objective_fact": "第518章《登记》装备登记禁令下合规核验：逐件编号、材料来源、维护记录全摆明，吕西马科斯突查式核验，主角以托管副本与季报互证过关。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 518,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 518
+    },
+    "E519": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 519,
+      "id": "E519",
+      "objective_fact": "第519章《截胡》贵族以双倍价与人情截胡装备，契约违约条款与登记去向双挡，赫拉克勒斯亲自表态守约；贵族体面退场，转求入网谈判。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 519,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 519
+    },
+    "E520": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 520,
+      "id": "E520",
+      "objective_fact": "第520章《交付》装备合规交付，赫拉克勒斯试装立威，维护契约首期款入账；锁链敲击多出一组新记号，改道与英雄两线同夜推进，贵族入网帖送到。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 520,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 520
     }
   },
   "wordcount_records": {
@@ -2549,6 +2614,46 @@
     "515": {
       "actual": 2189,
       "body_sha256": "d8c6460c03f452f53663a9705c1831bc0663e7b7362f1d47d0a97b200ec7bed0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "516": {
+      "actual": 2122,
+      "body_sha256": "e04b76795c147448fa8a82fc70afbdf7a3abbe5865f7213fab2e792f804c135c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "517": {
+      "actual": 2107,
+      "body_sha256": "39d21aa8c8a00c7de1604a4df6c02dccbc9b5b122cdb4e5e9822b4e3e6d740d8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "518": {
+      "actual": 2115,
+      "body_sha256": "31cc51c3f1853885279f07bbb8628711a4dbe71a616559c7c7d51ec1d5c58f8b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "519": {
+      "actual": 2209,
+      "body_sha256": "465191a1f12087ac8c09ec1b89b526c17d2235e2764d506b3432ced74f4b8d15",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "520": {
+      "actual": 2180,
+      "body_sha256": "19d795fa2780030c91b439cb2ed06e957d3beb75b6e91feee502a6b97ed828b1",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
