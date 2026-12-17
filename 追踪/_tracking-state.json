@@ -50,7 +50,7 @@
         "痕迹逐格登记",
         "因果偏离记忆衰减"
       ],
-      "location": "奥林匹斯分院廊柱",
+      "location": "分院库房",
       "open_threads": [
         "金网布网",
         "熔炉来历",
@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "细金线廊柱嵌线承重实测，内廷质疑用途，实测数据顶回，嵌线逐柱登记上墙"
+      "state": "鞋印尺寸溯源对照军团靴样，只登记不结论，达蒙见证封存拓样"
     }
   },
   "context": {
@@ -79,26 +79,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第202章夜巡误报排查"
+      "第206章太阳车辐条订单"
     ],
     "position": {
-      "scene": "奥林匹斯分院廊柱",
+      "scene": "分院库房",
       "story_time": "婚后山上立足，金网布网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 199,
-        "summary": "雅典娜评估只讲道理缺口照改立足成立"
+        "chapter": 203,
+        "summary": "阿佛洛狄忒亲临修缮现场，谈居所体面与私产边界，双方照条文各让一步"
       },
       {
-        "chapter": 200,
-        "summary": "安防升级首批造物登记落印新痕迹入册钩201"
+        "chapter": 204,
+        "summary": "阿佛洛狄忒借克洛伊递话要私产保全文书，她的算盘正面展开，他照条文开价登记"
       },
       {
-        "chapter": 201,
-        "summary": "细金线廊柱嵌线承重实测，内廷质疑用途，实测数据顶回，嵌线逐柱登记上墙"
+        "chapter": 205,
+        "summary": "鞋印尺寸溯源对照军团靴样，只登记不结论，达蒙见证封存拓样"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 201,
+  "last_committed_chapter": 205,
   "schema_version": 4,
-  "state_revision": 203,
+  "state_revision": 207,
   "timeline": {
     "E001": {
       "characters": [
@@ -2752,6 +2752,58 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网",
       "updated_chapter": 201
+    },
+    "E202": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 202,
+      "id": "E202",
+      "objective_fact": "夜巡傀儡误报惊动廊下，排查为风铃与猫，误报率入册并改阈值，代价工时",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 202,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 202
+    },
+    "E203": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 203,
+      "id": "E203",
+      "objective_fact": "阿佛洛狄忒亲临修缮现场，谈居所体面与私产边界，双方照条文各让一步",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 203,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 203
+    },
+    "E204": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 204,
+      "id": "E204",
+      "objective_fact": "阿佛洛狄忒借克洛伊递话要私产保全文书，她的算盘正面展开，他照条文开价登记",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 204,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 204
+    },
+    "E205": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 205,
+      "id": "E205",
+      "objective_fact": "鞋印尺寸溯源对照军团靴样，只登记不结论，达蒙见证封存拓样",
+      "reader_knowledge": "读者看着证据链逐格成型，只登记不发作",
+      "reveal_chapter": 205,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网",
+      "updated_chapter": 205
     }
   },
   "wordcount_records": {
@@ -5162,6 +5214,54 @@
         "min": 2000
       },
       "body_sha256": "cc564b67aa2dad48a5c68819ce5c84dd9a93a9eed50c7b36195b455a1c1c04ee",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "202": {
+      "actual": 2017,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "799efb83e03de8fc4945bf706b80439d4e6436f5bf65c1dede2b862188b81fa6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "203": {
+      "actual": 2130,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d57d8de6d94f910f7e8b6d0a619274e949173c1cc2fd594e296f5a0ad602c1f5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "204": {
+      "actual": 2002,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "2d7a9949b7ca2fb2438906cbe7007069489d67e2b312ff999c24d01adb7542b4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "205": {
+      "actual": 2011,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "8475467d0c8bb9946aea1fc8ae88c6a8d4e677b6d717bd3d57d10d264a70818e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
