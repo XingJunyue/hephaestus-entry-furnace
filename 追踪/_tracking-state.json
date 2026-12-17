@@ -44,12 +44,13 @@
         "工坊与工业网",
         "登记册与价目墙"
       ],
-      "goal": "结清婚姻账，推进神代工业",
+      "goal": "推进神代工业，守定价规矩与工匠自治",
       "identity": "锻造神，利姆诺斯工坊主",
       "knowledge": [
-        "定价规矩立住"
+        "定价规矩立住",
+        "划界条件摆明"
       ],
-      "location": "奥林匹斯与人间",
+      "location": "奥林匹斯正殿",
       "open_threads": [
         "熔炉来历",
         "残念污染",
@@ -60,7 +61,7 @@
         "雅典娜同盟雏形",
         "忒提斯养母"
       ],
-      "state": "第350章《鹰落》完成"
+      "state": "第355章《划界》宙斯三条划界：巡逻登记禁私拆，主角备还价"
     }
   },
   "context": {
@@ -77,26 +78,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第351章宙斯正殿摊牌"
+      "第356章主角还价"
     ],
     "position": {
-      "scene": "奥林匹斯与人间工坊",
-      "story_time": "第三卷神代工业开局",
+      "scene": "奥林匹斯正殿",
+      "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 348,
-        "summary": "第348章《余烬》完成，第三卷神代工业开局推进"
+        "chapter": 353,
+        "summary": "第353章《生计》生计账摆明禁令代价，宙斯放一放禁令"
       },
       {
-        "chapter": 349,
-        "summary": "第349章《召见》完成，第三卷神代工业开局推进"
+        "chapter": 354,
+        "summary": "第354章《碎片》鹰落锁链碎片当殿登记封存，只登记不私拆"
       },
       {
-        "chapter": 350,
-        "summary": "第350章《鹰落》完成，第三卷神代工业开局推进"
+        "chapter": 355,
+        "summary": "第355章《划界》宙斯三条划界：巡逻登记禁私拆，主角备还价"
       }
     ]
   },
@@ -130,9 +131,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 350,
+  "last_committed_chapter": 355,
   "schema_version": 4,
-  "state_revision": 352,
+  "state_revision": 357,
   "timeline": {
     "E201": {
       "characters": [
@@ -2083,6 +2084,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业开局",
       "updated_chapter": 350
+    },
+    "E351": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 351,
+      "id": "E351",
+      "objective_fact": "第351章《长案》正殿长案摆账，宙斯问工业网归属",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 351,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 351
+    },
+    "E352": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 352,
+      "id": "E352",
+      "objective_fact": "第352章《归属》契约印鉴对账，宙斯认契约留列席定价",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 352,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 352
+    },
+    "E353": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 353,
+      "id": "E353",
+      "objective_fact": "第353章《生计》生计账摆明禁令代价，宙斯放一放禁令",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 353,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 353
+    },
+    "E354": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 354,
+      "id": "E354",
+      "objective_fact": "第354章《碎片》鹰落锁链碎片当殿登记封存，只登记不私拆",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 354,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 354
+    },
+    "E355": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 355,
+      "id": "E355",
+      "objective_fact": "第355章《划界》宙斯三条划界：巡逻登记禁私拆，主角备还价",
+      "reader_knowledge": "读者跟进正殿摊牌划界与工业网",
+      "reveal_chapter": 355,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 355
     }
   },
   "wordcount_records": {
@@ -3881,6 +3947,66 @@
         "min": 2000
       },
       "body_sha256": "61afb3d42cad3ff73c55825a452a0e501fef1cb961d719ab1be7ccc1cfc58e8b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "351": {
+      "actual": 2076,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "4f84bc2f3de2be3b2d55c142c5a8f240a4532017a835bed135c62c9ec317a085",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "352": {
+      "actual": 2030,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "b9a2c42ec8cf7277c3e9f1a1a33c3b3518f887fd82d8e5a10cec183372b17e29",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "353": {
+      "actual": 2007,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "194fd0e9a05686c44ffc4f8192b2ecedece23ec609aeae02de4c4da35997f054",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "354": {
+      "actual": 2018,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "288250a80c3687d1ee958b764b35a68e56d025b443af7b3d42c1d251b708f9a7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "355": {
+      "actual": 2022,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "75e4a4c08d4a6fb889c2cc117b9040dc31f3aa1eebbb4bebb7a3d3f53c4e9255",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
