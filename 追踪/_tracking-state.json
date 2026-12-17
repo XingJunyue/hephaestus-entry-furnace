@@ -48,10 +48,10 @@
       "identity": "锻造神，利姆诺斯工坊主，工业网定价规矩立者",
       "knowledge": [
         "敲击声与鹰食时辰同源",
-        "余烬证据链指向旧战场",
+        "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "克洛伊把五百页的册子抱上案，案面沉了沉。",
+      "location": "附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "五百章节点盘点工业网——入网城邦、分厂、工匠学校、猎队、价牌、季报与常驻审计逐项成形；锁链方向敲击三下得到回应；雅典娜决定明日同行去听禁令宣读；正式禁令送达，火漆为宙斯印。"
+      "state": "附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文程序、审计扩员只查账不干产线；过渡期、登记、托管逐项签认，第六城暂缓写明；禁令正式落地，工坊照常开工。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "火漆上宙斯印，宣读在明日，接第501章。"
+      "审计副手留下造册名单，明日辰时，登记现场开册。"
     ],
     "position": {
-      "scene": "克洛伊把五百页的册子抱上案，案面沉了沉。",
-      "story_time": "第三卷神代工业城邦扩散",
+      "scene": "附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文",
+      "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 498,
-        "summary": "第498章《分核》污染压制新法实测——残念分核封存进多只傀儡核心轮值看守，压制有效；副作用是傀儡行动出现短暂迟滞，成本与风险逐项登记入册。"
+        "chapter": 503,
+        "summary": "第503章《登记》第二条英雄装备登记还价：主角当场应下并亮出现成登记册，神使与审计副手追问威力分级与持有者核验，主角以副本三处、去向登记与猎队护具账回应，谈成登记格式与核验抽查；代价是装备账向山上开放副本、接受抽查。"
       },
       {
-        "chapter": 499,
-        "summary": "第499章《禁令稿》赫尔墨斯携禁令草稿来探口风，草稿拟限制新城入网、要求英雄装备登记、危险材料上缴；主角逐条还价，雅典娜指出草稿与已签条文的冲突处。"
+        "chapter": 504,
+        "summary": "第504章《托管》第三条危险材料上缴最难谈：神使守上缴令，主角与雅典娜以已签条文、压制法运行记录、吕西马科斯常驻记录与运输风险账谈托管——材料封存工坊、审计常驻、双锁双签、山上随时查；神使换得托管库升级与季度复核。"
       },
       {
-        "chapter": 500,
-        "summary": "第500章《五百》五百章节点盘点工业网——入网城邦、分厂、工匠学校、猎队、价牌、季报与常驻审计逐项成形；锁链方向敲击三下得到回应；雅典娜决定明日同行去听禁令宣读；正式禁令送达，火漆为宙斯印。"
+        "chapter": 505,
+        "summary": "第505章《落印》附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文程序、审计扩员只查账不干产线；过渡期、登记、托管逐项签认，第六城暂缓写明；禁令正式落地，工坊照常开工。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 500,
+  "last_committed_chapter": 505,
   "schema_version": 4,
-  "state_revision": 504,
+  "state_revision": 509,
   "timeline": {
     "E401": {
       "characters": [
@@ -1436,6 +1436,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 500
+    },
+    "E501": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 501,
+      "id": "E501",
+      "objective_fact": "第501章《宣读》辰时议事厅正式宣读禁令，宙斯印火漆当众验封拆读三条；宣读神使带审计副手有备而来，逐字留痕；雅典娜同行只讲条文道理；赫菲斯托斯先听完、签收、再摆已签条文与五百页盘点册，要求逐条议。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 501,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 501
+    },
+    "E502": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 502,
+      "id": "E502",
+      "objective_fact": "第502章《第一条》逐条还价第一条新城入网限制：神使守暂停令，主角摆邻城已递文书、五城民生数据与炭路码头投入，谈出过渡期——已递文书者照规矩审、新递者排队待定，第六城暂缓；神使换得书面承诺与审结期限。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 502,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 502
+    },
+    "E503": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 503,
+      "id": "E503",
+      "objective_fact": "第503章《登记》第二条英雄装备登记还价：主角当场应下并亮出现成登记册，神使与审计副手追问威力分级与持有者核验，主角以副本三处、去向登记与猎队护具账回应，谈成登记格式与核验抽查；代价是装备账向山上开放副本、接受抽查。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 503,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 503
+    },
+    "E504": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 504,
+      "id": "E504",
+      "objective_fact": "第504章《托管》第三条危险材料上缴最难谈：神使守上缴令，主角与雅典娜以已签条文、压制法运行记录、吕西马科斯常驻记录与运输风险账谈托管——材料封存工坊、审计常驻、双锁双签、山上随时查；神使换得托管库升级与季度复核。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 504,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 504
+    },
+    "E505": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 505,
+      "id": "E505",
+      "objective_fact": "第505章《落印》附则谈判与三条落印：神使加审计扩员与违规处置附则，主角以程序对等谈成处置须经条文程序、审计扩员只查账不干产线；过渡期、登记、托管逐项签认，第六城暂缓写明；禁令正式落地，工坊照常开工。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 505,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 505
     }
   },
   "wordcount_records": {
@@ -2234,6 +2299,46 @@
     "500": {
       "actual": 2173,
       "body_sha256": "57e0c47d1087997f44ce9e4c2c364bdf61635ac83c719ae385e397565df2952d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "501": {
+      "actual": 2428,
+      "body_sha256": "1ee332e09762d78813b385ec7bac4db4ef54a978ad2a13849ff141817b0cc494",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "502": {
+      "actual": 2163,
+      "body_sha256": "89089514ad43951f1eb73538721cf4be8b61f531a0a46bd9c93166d9df426494",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "503": {
+      "actual": 2089,
+      "body_sha256": "faea08a1b45f82589a4947f464ed13ab004dbcdbcb22b140ea78077203bd9515",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "504": {
+      "actual": 2126,
+      "body_sha256": "1662e0819e7f81fe1cbfec5b9064c0981c953ccc8dec05111c13c20ae5403b89",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "505": {
+      "actual": 2262,
+      "body_sha256": "4dd49ef74b7278c5886afa43df86987419e62fb498aad61192aff6e15f3e3bbe",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
