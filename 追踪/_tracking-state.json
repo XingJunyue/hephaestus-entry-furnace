@@ -51,7 +51,7 @@
         "旧战场双锁封存",
         "前世记忆持续衰减"
       ],
-      "location": "节点盘点五项对册：守门线、量产、能源、工匠、试作；通牒到期军团未攻，门后先动，雅典娜站守线一侧；强钩701封锁与守门双线",
+      "location": "节点盘点五项对册：守门线、能源、工匠、军团、断锁逐项念数签字；战场与规矩册齐备，章末门后与山上同夜先动，强钩751。",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -64,7 +64,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "节点盘点五项对册：守门线、量产、能源、工匠、试作；通牒到期军团未攻，门后先动，雅典娜站守线一侧；强钩701封锁与守门双线决战前哨。"
+      "state": "节点盘点五项对册：守门线、能源、工匠、军团、断锁逐项念数签字；战场与规矩册齐备，章末门后与山上同夜先动，强钩751。"
     }
   },
   "context": {
@@ -81,26 +81,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "接第701章推进封锁与守门双线布局。"
+      "接第751章推进封锁与守门双线布局。"
     ],
     "position": {
-      "scene": "节点盘点五项对册：守门线、量产、能源、工匠、试作；通牒到期军团未攻，门后先动，雅典娜站守线一侧；强钩701封锁与守门双线决战前哨。",
-      "story_time": "第四卷机械神国量产与封锁",
+      "scene": "节点盘点五项对册：守门线、能源、工匠、军团、断锁逐项念数签字；战场与规矩册齐备，章末门后与山上同夜先动，强钩751。",
+      "story_time": "第四卷机械神国分化与布局",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 698,
-        "summary": "第698章《对峙》阵前谈判最后开价，价牌自治与双锁条文摆上阵前案；赫菲斯托斯付让利守底线，阿瑞斯照军团逻辑还价，谈判登记入册。"
+        "chapter": 748,
+        "summary": "第748章《工牌》工匠对册：学校、毕业生、三班表、质检签字与抚恤册逐项核对；新测绘工匠塞翁领工牌，工匠代表在决战册上签字。"
       },
       {
-        "chapter": 699,
-        "summary": "第699章《门缝》门后异动，门缝扩大兽影涌动，两军被迫同守一线；断锁撑线，替芯黑纹过半，污染代价当场付清，登记入册。"
+        "chapter": 749,
+        "summary": "第749章《成军》军团对册：岗哨傀儡、战傀儡、机动预备逐队点名演练，断锁分核轮换点验；成军数目与淘汰率公开，次品当众封存。"
       },
       {
-        "chapter": 700,
-        "summary": "第700章《七百》节点盘点五项对册：守门线、量产、能源、工匠、试作；通牒到期军团未攻，门后先动，雅典娜站守线一侧；强钩701封锁与守门双线决战前哨。"
+        "chapter": 750,
+        "summary": "第750章《对册》节点盘点五项对册：守门线、能源、工匠、军团、断锁逐项念数签字；战场与规矩册齐备，章末门后与山上同夜先动，强钩751。"
       }
     ]
   },
@@ -134,9 +134,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 700,
+  "last_committed_chapter": 750,
   "schema_version": 4,
-  "state_revision": 704,
+  "state_revision": 754,
   "timeline": {
     "E581": {
       "characters": [
@@ -1697,6 +1697,656 @@
       "reveal_status": "部分揭示",
       "story_time": "第四卷机械神国量产与封锁",
       "updated_chapter": 700
+    },
+    "E701": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 701,
+      "id": "E701",
+      "objective_fact": "第701章《先动》清晨门后小冲击先到，兽影试探外哨与水源岗；军团矛阵与工坊岗道被迫同守，断锁只开守界一匣压线；达蒙报军团损耗、克洛伊报工坊损耗，两账当场对齐。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 701,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 701
+    },
+    "E702": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 702,
+      "id": "E702",
+      "objective_fact": "第702章《同守》共守分工落成联防册：外侧、岗道、水源、粮道四格划清，互报时辰与口令写明；雅典娜在联防册见证页签字，站守线一侧夜巡一段。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 702,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 702
+    },
+    "E703": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 703,
+      "id": "E703",
+      "objective_fact": "第703章《分送》山上招安分化新动作：文书分送六城与行会，免封锁、山上工牌、单独价牌三样分开开价；一城文书动摇，赫菲斯托斯公开全册价与守线成本回击。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 703,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 703
+    },
+    "E704": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 704,
+      "id": "E704",
+      "objective_fact": "第704章《爬坡》量产爬坡：第二条装配线开线，日产由七具往八具爬；质检淘汰照旧公示，核心抽检卡住爬坡上限；新质检班长阿格拉娅拦下赶工批次。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 704,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 704
+    },
+    "E705": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 705,
+      "id": "E705",
+      "objective_fact": "第705章《能源账》能源账算到明处：守线、量产、蓄能三笔抢电；第五座动力站地火引流试炉小试，燃料封锁下联采水路补缺；停半条量产线保守门线。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 705,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 705
+    },
+    "E706": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 706,
+      "id": "E706",
+      "objective_fact": "第706章《体面》赫拉体面文书到：秩序与体面开价，招安价码抬高、措辞留足台阶；阿佛洛狄忒中立归档回函附到，体面收束；雅典娜夜里并肩守线，只到同行。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 706,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 706
+    },
+    "E707": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 707,
+      "id": "E707",
+      "objective_fact": "第707章《敲击》门后敲击节奏变，兽影夜探岗道缺口；战傀儡首批十二具夜演练封口，代差显形；熔炉共鸣陌生线再动，污染低语顺替芯爬，神火透支登记。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 707,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 707
+    },
+    "E708": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 708,
+      "id": "E708",
+      "objective_fact": "第708章《对账》达蒙带军团粮草与伤员账来对：封锁耗粮、守线耗矛，军团甲胄修缮照价牌排队；阿瑞斯军团逻辑摊明，山上再议拖一日军团多耗一日。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 708,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 708
+    },
+    "E709": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 709,
+      "id": "E709",
+      "objective_fact": "第709章《再议前夜》山上再议前夜：站队四栏微动，暂缓那城回签、行会续签、爱神殿中立归档复核；量产在册数与能源余量最后一遍对册；雅典娜背书页补签。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 709,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 709
+    },
+    "E710": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 710,
+      "id": "E710",
+      "objective_fact": "第710章《文书》顺延第十日，山上再议结果文书抵达：共守登记承认、封锁保留、招安最后价与图谱共管要求并列，拒则封锁转攻、日期写明；两军同守登记续签，抉择压到711。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 710,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 710
+    },
+    "E711": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 711,
+      "id": "E711",
+      "objective_fact": "第711章《铜铃》文书抵达次日清晨守门线铜铃换防，登记册合拢量产爬坡账：岗哨傀儡新批四十二具验核、四具淘汰公示，在册由二百八十六具增至三百二十四具；双线前哨对峙克制，门后敲击留痕。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 711,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 711
+    },
+    "E712": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 712,
+      "id": "E712",
+      "objective_fact": "第712章《战傀儡》战傀儡第二批十二具核心由赫菲斯托斯亲手拼装验核，九具过验、三具回炉，首批与第二批合计二十一具成型列队；工时硬限写明，量产不拿次品充数。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 712,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 712
+    },
+    "E713": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 713,
+      "id": "E713",
+      "objective_fact": "第713章《续航账》第五座动力站半载试火，能源续航账落册：蓄能匣存量、守线与量产日耗、战时全开十八日与节流三十日两条线写明；燃料矿料储备与海路补给对账。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 713,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 713
+    },
+    "E714": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 714,
+      "id": "E714",
+      "objective_fact": "第714章《海路》封锁升级到海路：封港令扣船，联采船队改走忒提斯指的浅滩航道，分股夜行；一船被扣照条文登记索赔，其余矿料粮船抵港，运费与引水钱照牌付清。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 714,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 714
+    },
+    "E715": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 715,
+      "id": "E715",
+      "objective_fact": "第715章《价牌》神殿囤料抬价、价牌被涂，联采价牌当众重立：六城联采照牌、商户照牌供货、爱神殿订单照牌排队不加塞；让利一成换小商户入册，封锁价战守住。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 715,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 715
+    },
+    "E716": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 716,
+      "id": "E716",
+      "objective_fact": "第716章《山议》顺延将满，山上议事抉择前兆：宙斯要封锁加码，赫拉主登记与体面收束，阿瑞斯请战被军团粮道与门后异动压住；议事未决，决战布局文书开始起草。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 716,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 716
+    },
+    "E717": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 717,
+      "id": "E717",
+      "objective_fact": "第717章《一格》众神站队表推进一格：赫斯提亚签下守门线灶火与伤员粥棚照册供给，名字从观望栏移到同行栏；粮价照牌、供给照册，山上反应登记。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 717,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 717
+    },
+    "E718": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 718,
+      "id": "E718",
+      "objective_fact": "第718章《并肩》雅典娜同行守夜：陪巡三道岗、亲手扶断锁替芯架、核对替芯黑纹与污染账；道理上并肩，关系只到同行；门后敲击与熔炉陌生线只埋不揭。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 718,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 718
+    },
+    "E719": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 719,
+      "id": "E719",
+      "objective_fact": "第719章《到期》攻城期限日到期，双线前哨对峙升级：军团列阵、守门线备战，提谟克勒斯与克洛伊阵前对册；门后异动再起，两军克制同守，山上文书在途。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 719,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 719
+    },
+    "E720": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 720,
+      "id": "E720",
+      "objective_fact": "第720章《落册》第二段盘点总册落定：岗哨三百二十四具、战傀儡二十一具、能源续航双线、海路价牌、站队一格逐项签字；山上决战布局文书抵达，战场与规矩邀约摆上案，钩721分化与布局段。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 720,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 720
+    },
+    "E721": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 721,
+      "id": "E721",
+      "objective_fact": "第721章《表态》量产段收官后站队表推进，海神殿使者帕诺佩携殿印到工坊，询价十一家首家正式表态：签海岸守线租岗契约，站守线一侧，站队栏落印。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 721,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 721
+    },
+    "E722": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 722,
+      "id": "E722",
+      "objective_fact": "第722章《算盘》观望者逐家算账：酒神殿签中立与订单续约，农神殿空栏续签水车，丰收神殿压价试探被明价挡回。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 722,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 722
+    },
+    "E723": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 723,
+      "id": "E723",
+      "objective_fact": "第723章《验货》断锁试作当众验货一角：完整中阶开三息挡下军团试射与落石，代差显形；只露一角，主槽全貌封存。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 723,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 723
+    },
+    "E724": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 724,
+      "id": "E724",
+      "objective_fact": "第724章《代价》验货余波：图谱询价被拒，守线服务明码出租；代价册公开换信用，污染与替芯账摆明处。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 724,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 724
+    },
+    "E725": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 725,
+      "id": "E725",
+      "objective_fact": "第725章《成军》战傀儡成军落数：三十六具编三队，核心亲手拼、抽检签字、淘汰入册，工时与神火排班写明。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 725,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 725
+    },
+    "E726": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 726,
+      "id": "E726",
+      "objective_fact": "第726章《校场》战傀儡首演：夺旗演练显代差，指挥信号短板暴露，雅典娜同行指出并补铜铃信号规矩。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 726,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 726
+    },
+    "E727": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 727,
+      "id": "E727",
+      "objective_fact": "第727章《空栏》站队表推进至空栏三家：太阳神殿中立落印，山上施压使者到访，赫拉体面账以文书形式逼近。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 727,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 727
+    },
+    "E728": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 728,
+      "id": "E728",
+      "objective_fact": "第728章《守夜》守门线守夜：门缝敲击与熔炉陌生线同频一角，污染清算方案付代价成型，雅典娜并肩守夜只到同行。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 728,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 728
+    },
+    "E729": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 729,
+      "id": "E729",
+      "objective_fact": "第729章《收官》询价十一家收官盘点：落印、中立、空栏逐项对册；阿佛洛狄忒体面表态签订单与中立，体面保全。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 729,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 729
+    },
+    "E730": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 730,
+      "id": "E730",
+      "objective_fact": "第730章《落印》波塞冬亲自抵海岸岗，站队落印签守线契约，重要神祇站队落定；段末赫拉体面账新文书抵达。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 730,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 730
+    },
+    "E731": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 731,
+      "id": "E731",
+      "objective_fact": "第731章《抉择桌》赫拉的条文送到工坊，决战前夜抉择桌的座次与价码摆上长案；他逐条拆账，只认册子规矩。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 731,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 731
+    },
+    "E732": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 732,
+      "id": "E732",
+      "objective_fact": "第732章《体面账》赫拉借伊里斯传话守秩序立场，母子账只谈定价；阿佛洛狄忒的站位登记体面收尾。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 732,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 732
+    },
+    "E733": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 733,
+      "id": "E733",
+      "objective_fact": "第733章《三线》共鸣记录、陌生线图、敲击节奏表三份册子并排，间隔对上同一数；成因栏继续空置。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 733,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 733
+    },
+    "E734": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 734,
+      "id": "E734",
+      "objective_fact": "第734章《分核》污染清算方案试行分核分置迭代，替芯轮换提速，小臂纹路与神火账当场付代价。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 734,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 734
+    },
+    "E735": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 735,
+      "id": "E735",
+      "objective_fact": "第735章《续签实战》赫拉克勒斯续签后首战守门线，战傀儡成军配合封口，兽影退回门缝。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 735,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 735
+    },
+    "E736": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 736,
+      "id": "E736",
+      "objective_fact": "第736章《铠甲消息》阿喀琉斯铠甲交付后的消息送达，只登记不展开；忒提斯的信压进恩账册。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 736,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 736
+    },
+    "E737": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 737,
+      "id": "E737",
+      "objective_fact": "第737章《夜巡》雅典娜夜巡并肩守线，签字背书添新页，道理上把站队表最后一格算清。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 737,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 737
+    },
+    "E738": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 738,
+      "id": "E738",
+      "objective_fact": "第738章《最后一格》抉择桌名单送达，站队表最后一格空着；赫拉的秩序价与新册子价正面摆开。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 738,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 738
+    },
+    "E739": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 739,
+      "id": "E739",
+      "objective_fact": "第739章《神火账》清算方案付代价成型：停线半日、神火透支、替芯报废，方案逐条落数。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 739,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 739
+    },
+    "E740": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 740,
+      "id": "E740",
+      "objective_fact": "第740章《新句》污染清算方案落印封册；夜里门后敲击换了节奏，像一句新话，陌生线指向抉择桌方向。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 740,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 740
+    },
+    "E741": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 741,
+      "id": "E741",
+      "objective_fact": "第741章《选址》决战战场选址落册：避开六城与粮道、贴近守门线外侧荒原，测绘、退路、水源逐项登记；山上使者当场挑地势，赫菲斯托斯以册子与实测回价。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 741,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 741
+    },
+    "E742": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 742,
+      "id": "E742",
+      "objective_fact": "第742章《条文》决战规矩写进册子：不攻城池粮道、不拿凡人工匠抵线、伤者后送、门后异动时先守门；逐条签字，副本送山上与六城。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 742,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 742
+    },
+    "E743": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 743,
+      "id": "E743",
+      "objective_fact": "第743章《山算》山上议事：宙斯算盘逐项摆开，招安、封锁、请战三条线互相牵制；赫拉守体面与秩序，阿佛洛狄忒体面表态，站队表再落一格。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 743,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 743
+    },
+    "E744": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 744,
+      "id": "E744",
+      "objective_fact": "第744章《军令》阿瑞斯军团逻辑：请战、布阵、粮道与伤亡账逐项算清；他认规矩条文里的军人账，军团前锋与守门线保持登记距离。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 744,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 744
+    },
+    "E745": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 745,
+      "id": "E745",
+      "objective_fact": "第745章《并肩》雅典娜同行再进一步：与赫菲斯托斯共签选址与规矩册、共巡守门线夜岗，道理上并肩；抉择留决战前夜，只到同行。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 745,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 745
+    },
+    "E746": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 746,
+      "id": "E746",
+      "objective_fact": "第746章《守线册》守门线对册：三道岗轮换、岗哨与外哨夜巡实演，门缝敲击时断锁守界短撑，替芯轮换与污染清算照方案执行。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 746,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 746
+    },
+    "E747": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 747,
+      "id": "E747",
+      "objective_fact": "第747章《满匣》能源对册：动力站、蓄能匣轮换、燃料矿料储备逐项点数，战时续航按日入册；封锁下联采与水路再确认。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 747,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 747
+    },
+    "E748": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 748,
+      "id": "E748",
+      "objective_fact": "第748章《工牌》工匠对册：学校、毕业生、三班表、质检签字与抚恤册逐项核对；新测绘工匠塞翁领工牌，工匠代表在决战册上签字。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 748,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 748
+    },
+    "E749": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 749,
+      "id": "E749",
+      "objective_fact": "第749章《成军》军团对册：岗哨傀儡、战傀儡、机动预备逐队点名演练，断锁分核轮换点验；成军数目与淘汰率公开，次品当众封存。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 749,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 749
+    },
+    "E750": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 750,
+      "id": "E750",
+      "objective_fact": "第750章《对册》节点盘点五项对册：守门线、能源、工匠、军团、断锁逐项念数签字；战场与规矩册齐备，章末门后与山上同夜先动，强钩751。",
+      "reader_knowledge": "读者跟进封锁守门双线、站队分化与决战布局",
+      "reveal_chapter": 750,
+      "reveal_status": "部分揭示",
+      "story_time": "第四卷机械神国分化与布局",
+      "updated_chapter": 750
     }
   },
   "wordcount_records": {
@@ -2655,6 +3305,406 @@
     "700": {
       "actual": 2020,
       "body_sha256": "dd8bc68b43d9af9057d886b840496095c6470fcb40a652869461b566dd641c9a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "701": {
+      "actual": 2154,
+      "body_sha256": "512f9477cb2b9d65e5a13277d152ea42849d2f9c62555fd05cc483f1471ec327",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "702": {
+      "actual": 2018,
+      "body_sha256": "2bbd415769d3a02242ed428cb797fe2ba3fa2a59dae5135a277d29a975835b7b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "703": {
+      "actual": 2061,
+      "body_sha256": "fd09b22b66c2fb571704a5f93d3740e04e5bf9a679284a28b5f56a6970554377",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "704": {
+      "actual": 2029,
+      "body_sha256": "d4bd8bb8db33ae6738b810cef4b6b3f26e0a5b077251e5a033fc7d8b309c1108",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "705": {
+      "actual": 2023,
+      "body_sha256": "5885749a347393c7f4f128a81e997312fadda8ed0ca4133cb2bffd7f5d8a371a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "706": {
+      "actual": 2021,
+      "body_sha256": "92ae3ef84c46b0d86cfaec0af45d118bb4369004893f98f1f1c54c3ce1709778",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "707": {
+      "actual": 2041,
+      "body_sha256": "5246eebc602280374ab58de94e84b62392ca3001d6c0bedc45b9a85b08d13203",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "708": {
+      "actual": 2021,
+      "body_sha256": "405930484c2489b9c2566c3f125134dbdc01a40dad429d3f82c75205994c5639",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "709": {
+      "actual": 2010,
+      "body_sha256": "7d7336fce8ee766b2485794a8c84b888b5782cf08be395d94dd3b20495105c24",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "710": {
+      "actual": 2034,
+      "body_sha256": "e6c51ba7f79354a953c5043824f75288badd335e5d99aff54efba422b445c609",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "711": {
+      "actual": 2072,
+      "body_sha256": "4e09aaf120f4edd1f703e6a5b3cc4af8e802b5abba494d5e4a6345dc456233dc",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "712": {
+      "actual": 2125,
+      "body_sha256": "ff653cde9463d2c09a2c3ba6bb4b7a904d2457da7353c0722b8641a16af62dc8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "713": {
+      "actual": 1960,
+      "body_sha256": "6810970f227f8986b277f84b1fc6b927d82f2516abecca6183dd988012f6c588",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "714": {
+      "actual": 2077,
+      "body_sha256": "3e26dd5f33e4db58b1b8cabc8445f837cf5e1c343da3611490a2127b3b809d97",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "715": {
+      "actual": 2035,
+      "body_sha256": "5a3837f5cc6ed9fa8e8319a88cf4091b2488349b922ef744c8423f041ac40c40",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "716": {
+      "actual": 1973,
+      "body_sha256": "aee6a96e0a2187acac4753c64e2782aa430171020b96ad0f530981c79540d2e6",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "717": {
+      "actual": 2012,
+      "body_sha256": "4d6c0b437ed17f17f88686e517a5a50907dda63ac49a586f3c7a136a69a8e3ee",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "718": {
+      "actual": 1974,
+      "body_sha256": "2818679d32aa23e6da0f399a8c2c39ec504fc72a09a631c828894c9308f407fd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "719": {
+      "actual": 1975,
+      "body_sha256": "753d981cad32a4b2042503d7e22ae3c625e60b2c09c5949f1840d02a08389f85",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "720": {
+      "actual": 2042,
+      "body_sha256": "ca69d3c9053f0c38db709c38c0c9845b0103cd1399ed202bbb4db67d87b45a71",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "721": {
+      "actual": 2116,
+      "body_sha256": "5665283eb97aa453761b29503ad61a17e2b50be37489b6136da0c1180826ece8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "722": {
+      "actual": 2122,
+      "body_sha256": "00a18933ebaa8b6dbbe9e28d5d54b35dfb1dae9c0f1d14ab3f3f50c881e256b9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "723": {
+      "actual": 2090,
+      "body_sha256": "802a41dfbd9a52450c1f212a2110b68e4dc747504ab6987f29e178602ce0dcbb",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "724": {
+      "actual": 2017,
+      "body_sha256": "761fcab407558dec55f3f3870319309da06fa5c3d3c291374ba968e398207a46",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "725": {
+      "actual": 2004,
+      "body_sha256": "3da8e47f0f4dc2a5f4d1c32c18d8d979d82d18d1b0efe4a8c619b7d6273fe914",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "726": {
+      "actual": 1980,
+      "body_sha256": "3a79cb11c55f68e6a5c2598adc5b91ece7f20fbb0a9ba661523f59b1c24a501a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "727": {
+      "actual": 1998,
+      "body_sha256": "305924011bab209750af0f4556d61b04865c7323e0ab730db576aa64ce316825",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "728": {
+      "actual": 1975,
+      "body_sha256": "0dabab617aca5146a5dd7ad73a1f83442a086a39861bc9e2d5a9c760e0a24358",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "729": {
+      "actual": 1999,
+      "body_sha256": "22323376c6a52859ec9d2c73a2e1f740b08dbb5dbcc72f8b0c472059b7fa2324",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "730": {
+      "actual": 2041,
+      "body_sha256": "058b2eaef878c2b91b21d8bf965aebde471725129b07ecd50aa337a998713aa2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "731": {
+      "actual": 2105,
+      "body_sha256": "a5d54a837a43a82934e395754117e411ea9c47fc01517926d70964fb4a8b2a9b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "732": {
+      "actual": 2100,
+      "body_sha256": "e27381ac306b0f1b9a26d10aa72f0d161dfd15166565053e779e84ae348cf78e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "733": {
+      "actual": 2074,
+      "body_sha256": "0e314002aec9ad08a8da40e10e61d9e930f785f516119b3ee1c36214f09db9a9",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "734": {
+      "actual": 2101,
+      "body_sha256": "8a3e3ee6e617ec25414e0f8d5e8df55f6df73df443a0a83ead88bf3c43edb9b7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "735": {
+      "actual": 2047,
+      "body_sha256": "157d2740ed15fe50264ff51db7ddb67ca6c53fe1ea37bad1787215376750e798",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "736": {
+      "actual": 2047,
+      "body_sha256": "2d57a8ab0d83d5b975ca1379bac39fc6fbf1cc3a7f255fe1bd678cf549e843bb",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "737": {
+      "actual": 2006,
+      "body_sha256": "78802cbc0e6000ed460b164b9b2cb7141a2caefbe9eae4e8fe30ea2c4dbacda4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "738": {
+      "actual": 2007,
+      "body_sha256": "4d17b257da4cd3766409855627397eda754d0698fa4adb48a242eb74b43753fb",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "739": {
+      "actual": 2075,
+      "body_sha256": "76d26ce14dee746f04b7f16f8d06c3994fe1441a26088ce4fa3b525d97a7fe59",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "740": {
+      "actual": 2129,
+      "body_sha256": "19c939d6bea30043203fef39e5ef78d15f7c7c27766ba208fb6d2dff2937e06e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "741": {
+      "actual": 2131,
+      "body_sha256": "91d223aa0a9432b3cbf39a6c7255931dc6579719dd942e4eb74e2c5ad38fa11d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "742": {
+      "actual": 2128,
+      "body_sha256": "7f4d23d5cba31c00e4931dadbe47fbe5ec5d05148168e010d84c279154706cd8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "743": {
+      "actual": 2056,
+      "body_sha256": "b82c48c424076f8405faa79bceb877d476a1ee02d7a30e2bd356b0bffb69b5f1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "744": {
+      "actual": 2229,
+      "body_sha256": "00a030dfe7566a6f1f93fe14299aff6c8e0b39f893abf62d1dc7bb1c46edb60a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "745": {
+      "actual": 2122,
+      "body_sha256": "5db2f7ccec6e7b7010a2c1cec3b93f774cd210cc0bc11e922d95b57027997d3d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "746": {
+      "actual": 2011,
+      "body_sha256": "9b4d95a9981a3f4afbc2202cd8e8e250caf8909b7324c74b4b16c628c9075547",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "747": {
+      "actual": 2039,
+      "body_sha256": "94661d347a44b208d61e224b3afa60e2ee0d08f32c1ea432aaaaa3693985159d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "748": {
+      "actual": 1956,
+      "body_sha256": "8604f6d66424dfd165a736d21518db6e3a0bbe47c123e7f2499f7bf1e8bddad7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "749": {
+      "actual": 2023,
+      "body_sha256": "9c2f5f963b23b54c1bc93f633678acce6535704f1375e5e54864de2f28d7d048",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "750": {
+      "actual": 2366,
+      "body_sha256": "22a22e9d55b3ab1e6b884ba30af7a4ca0aeb89d75bb17590b849d04c3b5956c4",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
