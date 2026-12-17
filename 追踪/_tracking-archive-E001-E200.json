@@ -1,0 +1,5010 @@
+{
+ "timeline": {
+  "E001": {
+   "characters": [
+    "赫菲斯托斯",
+    "赫拉",
+    "忒提斯"
+   ],
+   "first_recorded_chapter": 1,
+   "id": "E001",
+   "objective_fact": "赫拉将赫菲斯托斯扔下奥林匹斯，他坠海被忒提斯接住",
+   "reader_knowledge": "读者知道他本尊重生带前世记忆并觉醒熔炉，众神只当弃子已死",
+   "reveal_chapter": 1,
+   "reveal_status": "已揭示",
+   "story_time": "出生当日",
+   "updated_chapter": 1
+  },
+  "E002": {
+   "characters": [
+    "赫菲斯托斯",
+    "忒提斯"
+   ],
+   "first_recorded_chapter": 2,
+   "id": "E002",
+   "objective_fact": "赫菲斯托斯拼出词条轴芯合拢宫门，决定迁往利姆诺斯岛",
+   "reader_knowledge": "读者知道词条拼接要试相性配比，他缺材料人手炉子",
+   "reveal_chapter": 2,
+   "reveal_status": "已揭示",
+   "story_time": "海底九年后",
+   "updated_chapter": 2
+  },
+  "E003": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 3,
+   "id": "E003",
+   "objective_fact": "赫菲斯托斯赢下岛上铁匠铺并立工坊规矩，夜里不明船只停在礁石外侧",
+   "reader_knowledge": "读者知道规矩是主题落地，船只来历未明",
+   "reveal_chapter": 3,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛当日",
+   "updated_chapter": 3
+  },
+  "E004": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 4,
+   "id": "E004",
+   "objective_fact": "工坊第一单交货分账，管事警告城邦税吏迟早登岛",
+   "reader_knowledge": "读者知道他税照交人一个不给的底线",
+   "reveal_chapter": 4,
+   "reveal_status": "已揭示",
+   "story_time": "登岛次日",
+   "updated_chapter": 4
+  },
+  "E005": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 5,
+   "id": "E005",
+   "objective_fact": "拆出天赋词条深海之怒，熔炉闪过陌生锻造记忆",
+   "reader_knowledge": "读者知道天赋词条活且带残念，熔炉来历更可疑",
+   "reveal_chapter": 5,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛数日后",
+   "updated_chapter": 5
+  },
+  "E006": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 6,
+   "id": "E006",
+   "objective_fact": "火水相克炸炉，蒸汽动力草图画成，草图出现陌生线条",
+   "reader_knowledge": "读者知道蒸汽线开启，熔炉记忆在干预",
+   "reveal_chapter": 6,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛数日后",
+   "updated_chapter": 6
+  },
+  "E007": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 7,
+   "id": "E007",
+   "objective_fact": "青铜蟹下海打捞并驱赶海兽救渔民",
+   "reader_knowledge": "读者知道残念躁动是傀儡隐患",
+   "reveal_chapter": 7,
+   "reveal_status": "已揭示",
+   "story_time": "登岛十余日后",
+   "updated_chapter": 7
+  },
+  "E008": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 8,
+   "id": "E008",
+   "objective_fact": "税吏按账收税，征调与没收被顶回，回去禀报议会",
+   "reader_knowledge": "读者知道议会不会善罢甘休",
+   "reveal_chapter": 8,
+   "reveal_status": "已揭示",
+   "story_time": "登岛半月后",
+   "updated_chapter": 8
+  },
+  "E009": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 9,
+   "id": "E009",
+   "objective_fact": "海盗夜袭被傀儡守夜击退，幕后买家通过仆从出钱买图纸",
+   "reader_knowledge": "读者知道山上的人提前投来目光",
+   "reveal_chapter": 9,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛半月后夜里",
+   "updated_chapter": 9
+  },
+  "E010": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 10,
+   "id": "E010",
+   "objective_fact": "工坊放风抬价订单排满，神光落利姆诺斯外海",
+   "reader_knowledge": "读者知道山上来客身份未明",
+   "reveal_chapter": 10,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛近一月",
+   "updated_chapter": 10
+  },
+  "E011": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 11,
+   "id": "E011",
+   "objective_fact": "低阶神使登岛试探被开价逼退，带走样品",
+   "reader_knowledge": "读者知道山上还会来人",
+   "reveal_chapter": 11,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛近一月",
+   "updated_chapter": 11
+  },
+  "E012": {
+   "characters": [
+    "赫菲斯托斯",
+    "忒提斯"
+   ],
+   "first_recorded_chapter": 12,
+   "id": "E012",
+   "objective_fact": "回海底恩情落定，承诺亲手打",
+   "reader_knowledge": "读者知道忒提斯将来会开口",
+   "reveal_chapter": 12,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月",
+   "updated_chapter": 12
+  },
+  "E013": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 13,
+   "id": "E013",
+   "objective_fact": "海底材料渠道打通每月一船",
+   "reader_knowledge": "读者知道低阶海怪在航道等着",
+   "reveal_chapter": 13,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月",
+   "updated_chapter": 13
+  },
+  "E014": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 14,
+   "id": "E014",
+   "objective_fact": "亲手击杀低阶海怪拆出完整天赋疾游",
+   "reader_knowledge": "读者知道完整天赋代价",
+   "reveal_chapter": 14,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 14
+  },
+  "E015": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 15,
+   "id": "E015",
+   "objective_fact": "第二只蟹壳体成型，奥林匹斯命人盯紧工坊",
+   "reader_knowledge": "读者知道山上在盯梢",
+   "reveal_chapter": 15,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 15
+  },
+  "E016": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 16,
+   "id": "E016",
+   "objective_fact": "装核心拼完整天赋疾游，第二只蟹试航速度翻倍，议会书记官明日登岛谈合作",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 16,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 16
+  },
+  "E017": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 17,
+   "id": "E017",
+   "objective_fact": "议会书记官谈合作，他守牌价加优先两成、税照交、学徒不登记，谈下长约自治默契",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 17,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 17
+  },
+  "E018": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 18,
+   "id": "E018",
+   "objective_fact": "邻岛商会拦料船，双蟹护航逼退",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 18,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 18
+  },
+  "E019": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 19,
+   "id": "E019",
+   "objective_fact": "海族工匠登岛学艺产能涨四成",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 19,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 19
+  },
+  "E020": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 20,
+   "id": "E020",
+   "objective_fact": "傀儡小队成形陶会长被拒",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 20,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 20
+  },
+  "E021": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 21,
+   "id": "E021",
+   "objective_fact": "商会断盐海底盐田破局",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 21,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 21
+  },
+  "E022": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 22,
+   "id": "E022",
+   "objective_fact": "商会挖学徒失败",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 22,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 22
+  },
+  "E023": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 23,
+   "id": "E023",
+   "objective_fact": "商会仿货拆穿",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 23,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 23
+  },
+  "E024": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 24,
+   "id": "E024",
+   "objective_fact": "陶会长账目",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 24,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 24
+  },
+  "E025": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 25,
+   "id": "E025",
+   "objective_fact": "神使征调令被逼退",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 25,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 25
+  },
+  "E026": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 26,
+   "id": "E026",
+   "objective_fact": "第四只蟹残骸被扣",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 26,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 26
+  },
+  "E027": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 27,
+   "id": "E027",
+   "objective_fact": "海底老人契约破局",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 27,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 27
+  },
+  "E028": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 28,
+   "id": "E028",
+   "objective_fact": "船队验货",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 28,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 28
+  },
+  "E029": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 29,
+   "id": "E029",
+   "objective_fact": "陶会长服软",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 29,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 29
+  },
+  "E030": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 30,
+   "id": "E030",
+   "objective_fact": "奥林匹斯评估招安",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 30,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 30
+  },
+  "E031": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 31,
+   "id": "E031",
+   "objective_fact": "高阶神使招安",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 31,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 31
+  },
+  "E032": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 32,
+   "id": "E032",
+   "objective_fact": "招安拉锯",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 32,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 32
+  },
+  "E033": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 33,
+   "id": "E033",
+   "objective_fact": "试探底线守住",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 33,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 33
+  },
+  "E034": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 34,
+   "id": "E034",
+   "objective_fact": "自治默契谈成",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 34,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 34
+  },
+  "E035": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 35,
+   "id": "E035",
+   "objective_fact": "名声传上奥林匹斯",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 35,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 35
+  },
+  "E036": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 36,
+   "id": "E036",
+   "objective_fact": "识破神殿铠甲认主锁扣与余料条款，按合同改双向锁扣交付，盘库预警材料卡脖子",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 36,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 36
+  },
+  "E037": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 37,
+   "id": "E037",
+   "objective_fact": "山上材料延后十日卡脖子，改设计秘银减半保交期，决定下海寻潮汐银替代",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 37,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 37
+  },
+  "E038": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 38,
+   "id": "E038",
+   "objective_fact": "回海底开潮汐银矿，傀儡拖走巨鳗不伤生灵，海族三成工坊七成，潮汐银替代秘银",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 38,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 38
+  },
+  "E039": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 39,
+   "id": "E039",
+   "objective_fact": "拒商会独家，山上海底商会三渠道鼎立，神殿订单准时交货验货过关",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 39,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 39
+  },
+  "E040": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 40,
+   "id": "E040",
+   "objective_fact": "老人讲普罗米修斯盗火，闪回前世锻锁链记账，山上材料补齐，雅典娜以观摩官身份登岛",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 40,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 40
+  },
+  "E041": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 41,
+   "id": "E041",
+   "objective_fact": "雅典娜按规矩观摩三日，问分账分工核心失控，他以账本事实作答守核心",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 41,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 41
+  },
+  "E042": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 42,
+   "id": "E042",
+   "objective_fact": "雅典娜指出产能材料存续三真问题，他承认并亮预案，道理赢半分",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 42,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 42
+  },
+  "E043": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 43,
+   "id": "E043",
+   "objective_fact": "雅典娜同行巡岛看渠道打捞与渔民生活并警告更硬试探将至",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 43,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 43
+  },
+  "E044": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 44,
+   "id": "E044",
+   "objective_fact": "近海神血矿砂多方争夺，他以按功绩分配规矩破局，雅典娜见证并在道理上输半分",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 44,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 44
+  },
+  "E045": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 45,
+   "id": "E045",
+   "objective_fact": "雅典娜按牌价付钱带走编号造物样品并评估他是变量，夜里神血矿砂权柄气息躁动",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 45,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 45
+  },
+  "E046": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 46,
+   "id": "E046",
+   "objective_fact": "开采得提丰残骸碎片，拆得带污染的提丰之怒·残，残念反噬初显险伤学徒",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 46,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 46
+  },
+  "E047": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 47,
+   "id": "E047",
+   "objective_fact": "残念借梦境炉火显形，青铜蟹躁动，他透支神火强压、腿伤复发，停工三日赔付三百四十银币",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 47,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 47
+  },
+  "E048": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 48,
+   "id": "E048",
+   "objective_fact": "分槽隔离、封存匣、深海水镇压与守夜监测立起，跨时代武装雏形封存禁用，失控谣言传单送到",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 48,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 48
+  },
+  "E049": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 49,
+   "id": "E049",
+   "objective_fact": "赫拉眼线散布失控谣言，神殿登岛检查，他公开演示封存规矩与守夜记录，雅典娜评估批复间接背书，逼退收缴",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 49,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 49
+  },
+  "E050": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 50,
+   "id": "E050",
+   "objective_fact": "禁忌材料登记封存新规落地，账本结清试探段得失，赫拉征集新宝座文书送到，规格藏机关位与赴山陷阱",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 50,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 50
+  },
+  "E051": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 51,
+   "id": "E051",
+   "objective_fact": "连夜拆解宝座规格，模型验出导能纹路槽、后倾承重与自锁锁扣三处机关位，前世记忆细节对不上，定调应征报价附公开条款",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 51,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 51
+  },
+  "E052": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 52,
+   "id": "E052",
+   "objective_fact": "材料工时风险逐项算账，风险费对应问罪条款单列，报价附公开见证验收责任对等四条，报价单送神殿",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 52,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 52
+  },
+  "E053": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 53,
+   "id": "E053",
+   "objective_fact": "伊里斯登岛逐项挑价被牌价先例堵回，问罪条款当众念出风险费站住，赴山量尺改为公开量尺方案带回山上",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 53,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 53
+  },
+  "E054": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 54,
+   "id": "E054",
+   "objective_fact": "山上删改公开条款被先例顶回，雅典娜批注挑验收漏洞认账补严，保证金押上，公开契约文本与三方见证人定稿",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 54,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 54
+  },
+  "E055": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 55,
+   "id": "E055",
+   "objective_fact": "公开契约码头落印双印并排，预付款金料验货裂纹宝石记附件顺延工期，金料天后印记残片显形，工期四十三日倒计时",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 55,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 55
+  },
+  "E056": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 56,
+   "id": "E056",
+   "objective_fact": "开工分金隔离图纸避印记，机关内芯走自备秘银，座框脱模成型，工期剩四十日",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 56,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 56
+  },
+  "E057": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 57,
+   "id": "E057",
+   "objective_fact": "导能纹路表层照规格底层分流灌锁扣，雅典娜观摩挑弯加测温度，同行试探推进",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 57,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 57
+  },
+  "E058": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 58,
+   "id": "E058",
+   "objective_fact": "自锁锁扣排齿试扣越挣越紧，总簧藏椅背夹层，采购使突击巡查被明账堵回",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 58,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 58
+  },
+  "E059": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 59,
+   "id": "E059",
+   "objective_fact": "椅背合框宝座雏形立起，换料宝石嵌完压石合格，责任对等附件闭环",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 59,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 59
+  },
+  "E060": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 60,
+   "id": "E060",
+   "objective_fact": "三机关联动闭环试运行通过解扣只认其手，山上定交付验收日天后亲坐，工期剩二十四日",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 60,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 60
+  },
+  "E061": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 61,
+   "id": "E061",
+   "objective_fact": "抛光终核四项自测全合，温度高一格修平，记录三份封存，工期剩二十二日",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 61,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 61
+  },
+  "E062": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 62,
+   "id": "E062",
+   "objective_fact": "交付排练合格，山上欲改山上内验，补充契约四条堵回，工期剩十九日",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 62,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 62
+  },
+  "E063": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 63,
+   "id": "E063",
+   "objective_fact": "提前接管改三方封条双锁，尾款当场结清程序不变，工期剩十四日",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 63,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 63
+  },
+  "E064": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 64,
+   "id": "E064",
+   "objective_fact": "尾款分配表公开按手艺分账，雅典娜示警温度加压演练合格，工期剩四日",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 64,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 64
+  },
+  "E065": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 65,
+   "id": "E065",
+   "objective_fact": "封存双锁验收前夜，验收团抵岛天后銮驾到港，工期最后一日",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 65,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 65
+  },
+  "E066": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 66,
+   "id": "E066",
+   "objective_fact": "天后銮驾到港站着迎接，三方验封拆封宝座亮相，四项同测将启",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 66,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 66
+  },
+  "E067": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 67,
+   "id": "E067",
+   "objective_fact": "量尺拓片压石温度加压四项同测项项合格，记录落纸天后起身亲坐",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 67,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 67
+  },
+  "E068": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 68,
+   "id": "E068",
+   "objective_fact": "赫拉亲坐锁扣闭环咬合困住天后，契约账当场结清，他开价自治与材料渠道",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 68,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 68
+  },
+  "E069": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 69,
+   "id": "E069",
+   "objective_fact": "困椅后各方算盘分化，他开价自治与渠道拒招安，山上派使者下山谈",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 69,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 69
+  },
+  "E070": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 70,
+   "id": "E070",
+   "objective_fact": "谈判拉锯定价体系反噬，分账兑现，赫尔墨斯带宙斯条件与使者船队到港",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 70,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 70
+  },
+  "E071": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 71,
+   "id": "E071",
+   "objective_fact": "赫尔墨斯摊宙斯三项算盘逐条压价，主角让口径措辞不让记录与自治",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 71,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 71
+  },
+  "E072": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 72,
+   "id": "E072",
+   "objective_fact": "四方使者各表立场，赫拉许诺分化，主角以透明换自治分化应对",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 72,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 72
+  },
+  "E073": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 73,
+   "id": "E073",
+   "objective_fact": "自治与渠道条文逐字抠定，雅典娜评估可执行，落印先后之争起",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 73,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 73
+  },
+  "E074": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 74,
+   "id": "E074",
+   "objective_fact": "分步落印解扣机制成形，草案定稿送山，赫拉言语分化未成",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 74,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 74
+  },
+  "E075": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 75,
+   "id": "E075",
+   "objective_fact": "自治明文落印，试松一齿赫拉手腕能动，宙斯最后一项条件待摊",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 75,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 75
+  },
+  "E076": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 76,
+   "id": "E076",
+   "objective_fact": "宙斯最后一项条件摊开，名分订单抠定四句，渠道印船到港",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 76,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 76
+  },
+  "E077": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 77,
+   "id": "E077",
+   "objective_fact": "渠道条文落印，解第二序松半边，神殿材料进港登记三栏开册",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 77,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 77
+  },
+  "E078": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 78,
+   "id": "E078",
+   "objective_fact": "登记查账边界抠定，试查查出旧料缺保管人当场认赔补登",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 78,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 78
+  },
+  "E079": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 79,
+   "id": "E079",
+   "objective_fact": "登记查账落印齿排只剩一齿，最后一齿绑定牌匾刻成与首单交付，使者立场结算",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 79,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 79
+  },
+  "E080": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 80,
+   "id": "E080",
+   "objective_fact": "首单逐项报价定金过秤入账，牌匾刻字抠定，谈判收官基本落定只剩最后一齿",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 80,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 80
+  },
+  "E081": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 81,
+   "id": "E081",
+   "objective_fact": "牌角自治明文编号先刻与正文同深，渠道材料首船进港登记，扩产添炉招学徒，铰链夜班赶工",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 81,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 81
+  },
+  "E082": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 82,
+   "id": "E082",
+   "objective_fact": "铰链赶工夜班，勒翁预检挑出轴套油槽真问题，工坊认账连夜整改开合测试过关，报废件熔炉回收",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 82,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 82
+  },
+  "E083": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 83,
+   "id": "E083",
+   "objective_fact": "正式验收勒翁挑刺标注口径，工坊认账返工，铰链承重加压两成合格签字，分账添数",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 83,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 83
+  },
+  "E084": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 84,
+   "id": "E084",
+   "objective_fact": "牌匾验牌逐字核对挂上正门编号公示，商队加价插队照产能封顶回绝，试工学徒四人留名上墙",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 84,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 84
+  },
+  "E085": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 85,
+   "id": "E085",
+   "objective_fact": "导火槽宝座配件总验收合格余款过秤入账分账兑现，牌匾首单两样齐全解扣定明日辰时",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 85,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 85
+  },
+  "E086": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 86,
+   "id": "E086",
+   "objective_fact": "辰时当众解最后一齿赫拉起身，母子对手定价反噬，仪仗送行起步",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 86,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 86
+  },
+  "E087": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 87,
+   "id": "E087",
+   "objective_fact": "赫拉仪仗离岛说法与记录各行，金椅封存登记工坊撤场复工",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 87,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 87
+  },
+  "E088": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 88,
+   "id": "E088",
+   "objective_fact": "自治盘点五十学徒订单渠道公账公示，忒提斯捎话封存匣换水伏笔结算",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 88,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 88
+  },
+  "E089": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 89,
+   "id": "E089",
+   "objective_fact": "雅典娜同行巡坊卷末小结只讲道理，评估改措辞，虹光金筒忽至",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 89,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 89
+  },
+  "E090": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 90,
+   "id": "E090",
+   "objective_fact": "宙斯赐婚阿佛洛狄忒文书到岛逐项算账回文条件，第一卷完婚姻账开盘",
+   "reader_knowledge": "读者跟进工坊局面",
+   "reveal_chapter": 90,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余",
+   "updated_chapter": 90
+  },
+  "E091": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 91,
+   "id": "E091",
+   "objective_fact": "回批四条落印留两条面谈，安排留守携账本上山登殿，爱神战神气息压殿",
+   "reader_knowledge": "读者跟进婚姻账局面",
+   "reveal_chapter": 91,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判",
+   "updated_chapter": 91
+  },
+  "E092": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 92,
+   "id": "E092",
+   "objective_fact": "殿内谈判婚姻条文逐项落印，自治产能查账当众认下，婚仪担三成",
+   "reader_knowledge": "读者跟进婚姻账局面",
+   "reveal_chapter": 92,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判",
+   "updated_chapter": 92
+  },
+  "E093": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 93,
+   "id": "E093",
+   "objective_fact": "阿佛洛狄忒正式出场私下摊牌，双方条件登记交易摆明",
+   "reader_knowledge": "读者跟进婚姻账局面",
+   "reveal_chapter": 93,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判",
+   "updated_chapter": 93
+  },
+  "E094": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 94,
+   "id": "E094",
+   "objective_fact": "阿瑞斯正式出场军需压产能，排期表与工时账顶回订单排队",
+   "reader_knowledge": "读者跟进婚姻账局面",
+   "reveal_chapter": 94,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判",
+   "updated_chapter": 94
+  },
+  "E095": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 95,
+   "id": "E095",
+   "objective_fact": "婚仪清单出资空白逐项填数落印，安防造物登记，军团大单压排期",
+   "reader_knowledge": "读者跟进婚姻账局面",
+   "reveal_chapter": 95,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判",
+   "updated_chapter": 95
+  },
+  "E096": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 96,
+   "id": "E096",
+   "objective_fact": "军团追加翻倍照排期分级排，加急价落纸登记，产能三成未破",
+   "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+   "reveal_chapter": 96,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+   "updated_chapter": 96
+  },
+  "E097": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 97,
+   "id": "E097",
+   "objective_fact": "爱神验货挑中偏纹铰链认账返工，不借婚姻压单条文顶回提前，加急签字",
+   "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+   "reveal_chapter": 97,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+   "updated_chapter": 97
+  },
+  "E098": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 98,
+   "id": "E098",
+   "objective_fact": "三册对齐查出虚报一百二十副，阿瑞斯军法处置经手人，真实追加照排",
+   "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+   "reveal_chapter": 98,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+   "updated_chapter": 98
+  },
+  "E099": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 99,
+   "id": "E099",
+   "objective_fact": "内廷破例提议被评估续页与轮班表顶回否决登记，残甲封存待拆",
+   "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+   "reveal_chapter": 99,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+   "updated_chapter": 99
+  },
+  "E100": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 100,
+   "id": "E100",
+   "objective_fact": "百格节点盘点双批交付验收，山腰旧坊选址登记，分院图安防改动未登记",
+   "reader_knowledge": "读者跟进婚姻账与产能之争局面",
+   "reveal_chapter": 100,
+   "reveal_status": "部分揭示",
+   "story_time": "登岛一月余后，上山谈判，婚仪筹备",
+   "updated_chapter": 100
+  },
+  "E101": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 101,
+   "id": "E101",
+   "objective_fact": "查清警铃改图经手链，复原双铃互校，改图三方签字新规落册",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 101,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 101
+  },
+  "E102": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 102,
+   "id": "E102",
+   "objective_fact": "旧坊实地验看谈价，旧炉膛纹路呼应草图陌生线",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 102,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 102
+  },
+  "E103": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 103,
+   "id": "E103",
+   "objective_fact": "旧匠名册欠薪拆账认领，内廷甩包袱被登记顶回",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 103,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 103
+  },
+  "E104": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 104,
+   "id": "E104",
+   "objective_fact": "婚仪礼单超规格照条文三成付，超额点单人签字",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 104,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 104
+  },
+  "E105": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 105,
+   "id": "E105",
+   "objective_fact": "位次之争以交付记录换座次，雅典娜只讲道理",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 105,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 105
+  },
+  "E106": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 106,
+   "id": "E106",
+   "objective_fact": "对等通传谈成，双方同等登记只记时辰",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 106,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 106
+  },
+  "E107": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 107,
+   "id": "E107",
+   "objective_fact": "军需催货格内调序加急价，阿瑞斯认价不破封顶",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 107,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 107
+  },
+  "E108": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 108,
+   "id": "E108",
+   "objective_fact": "残甲评估定级半神权柄碎片，婚仪后拆预算登记",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 108,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 108
+  },
+  "E109": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 109,
+   "id": "E109",
+   "objective_fact": "婚仪彩排赫拉冷账，安防编号上墙",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 109,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 109
+  },
+  "E110": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 110,
+   "id": "E110",
+   "objective_fact": "无名信登记封存退回，无登记不入院规矩立",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 110,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 110
+  },
+  "E111": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 111,
+   "id": "E111",
+   "objective_fact": "宙斯贺礼青铜器登记封存不拆",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 111,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 111
+  },
+  "E112": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 112,
+   "id": "E112",
+   "objective_fact": "婚仪前夜安防复核三册对齐",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 112,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 112
+  },
+  "E113": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 113,
+   "id": "E113",
+   "objective_fact": "婚仪望日落地，金帐骨架撑场站稳",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 113,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 113
+  },
+  "E114": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 114,
+   "id": "E114",
+   "objective_fact": "婚宴对词照条文回应，话头转向订单",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 114,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 114
+  },
+  "E115": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 115,
+   "id": "E115",
+   "objective_fact": "分院入住通传登记运转首日",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 115,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 115
+  },
+  "E116": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 116,
+   "id": "E116",
+   "objective_fact": "爱神殿开支分栏对账，超额签字制",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 116,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 116
+  },
+  "E117": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 117,
+   "id": "E117",
+   "objective_fact": "内廷转嫁婚仪余款被签字链顶回",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 117,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 117
+  },
+  "E118": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 118,
+   "id": "E118",
+   "objective_fact": "中损军甲交付达蒙签字，阿瑞斯认排期",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 118,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 118
+  },
+  "E119": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 119,
+   "id": "E119",
+   "objective_fact": "神殿插队照排期加急价，定价权立住",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 119,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 119
+  },
+  "E120": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 120,
+   "id": "E120",
+   "objective_fact": "婚仪账对账三册对齐，内廷白嫖划退，旧坊扩产批文下",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 120,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 120
+  },
+  "E121": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 121,
+   "id": "E121",
+   "objective_fact": "水渠用水谈成分时共用修渠分账，旧坊开工",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 121,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 121
+  },
+  "E122": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 122,
+   "id": "E122",
+   "objective_fact": "学徒上山轮换工时工钱贴墙，双线并转",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 122,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 122
+  },
+  "E123": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 123,
+   "id": "E123",
+   "objective_fact": "赫尔墨斯订单照市价排期，渠道价值显形",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 123,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 123
+  },
+  "E124": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 124,
+   "id": "E124",
+   "objective_fact": "阿波罗挑刺逐项对规格，认返工退无据",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 124,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 124
+  },
+  "E125": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 125,
+   "id": "E125",
+   "objective_fact": "青铜蟹山上公开验货，订单排队",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 125,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 125
+  },
+  "E126": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 126,
+   "id": "E126",
+   "objective_fact": "内廷征用傀儡被条文租金顶回改租赁",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 126,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 126
+  },
+  "E127": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 127,
+   "id": "E127",
+   "objective_fact": "猎具材料竞价登记，低阶词条评估不跳档",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 127,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 127
+  },
+  "E128": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 128,
+   "id": "E128",
+   "objective_fact": "农具分批赶农时产能守封顶",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 128,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 128
+  },
+  "E129": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 129,
+   "id": "E129",
+   "objective_fact": "非登记造物查源侍女私单，照册退回留痕",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 129,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 129
+  },
+  "E130": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 130,
+   "id": "E130",
+   "objective_fact": "军团二期阶梯价分批材料抵账框架签字",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 130,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 130
+  },
+  "E131": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 131,
+   "id": "E131",
+   "objective_fact": "雅典娜评估残甲拆解三笔预算，停炉线立",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 131,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 131
+  },
+  "E132": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 132,
+   "id": "E132",
+   "objective_fact": "拆残甲剥出半神权柄碎片，残念代价显形",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 132,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 132
+  },
+  "E133": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 133,
+   "id": "E133",
+   "objective_fact": "碎片槽位相克封存登记不硬拼",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 133,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 133
+  },
+  "E134": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 134,
+   "id": "E134",
+   "objective_fact": "战利品归属抵账对清，阿瑞斯签字",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 134,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 134
+  },
+  "E135": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 135,
+   "id": "E135",
+   "objective_fact": "二期排产产能再平衡工时上限守死",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 135,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 135
+  },
+  "E136": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 136,
+   "id": "E136",
+   "objective_fact": "爱神殿预算谈判照条文签字",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 136,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 136
+  },
+  "E137": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 137,
+   "id": "E137",
+   "objective_fact": "通传册涂改查清留痕，证据链第一格",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 137,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 137
+  },
+  "E138": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 138,
+   "id": "E138",
+   "objective_fact": "赫拉体面复盘照记录回应冷账不撕破",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 138,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 138
+  },
+  "E139": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 139,
+   "id": "E139",
+   "objective_fact": "宙斯召见照条文报数三成再认",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 139,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 139
+  },
+  "E140": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 140,
+   "id": "E140",
+   "objective_fact": "渠道船被扣远程对账派人下山，仆从影子呼应",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 140,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 140
+  },
+  "E141": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 141,
+   "id": "E141",
+   "objective_fact": "派学徒带登记册下山双线调度",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 141,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 141
+  },
+  "E142": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 142,
+   "id": "E142",
+   "objective_fact": "照商队规矩反制赎船价，船放行照册",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 142,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 142
+  },
+  "E143": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 143,
+   "id": "E143",
+   "objective_fact": "线索登记封存，安防编号升级",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 143,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 143
+  },
+  "E144": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 144,
+   "id": "E144",
+   "objective_fact": "旧坊一期投产验收产能落地",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 144,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 144
+  },
+  "E145": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 145,
+   "id": "E145",
+   "objective_fact": "排期加急价贴墙内廷插队碰壁认价",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 145,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 145
+  },
+  "E146": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 146,
+   "id": "E146",
+   "objective_fact": "军团二期首批交付，阿瑞斯试甲立战力",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 146,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 146
+  },
+  "E147": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 147,
+   "id": "E147",
+   "objective_fact": "爱神殿夜宴体面，通传时辰差只登记",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 147,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 147
+  },
+  "E148": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 148,
+   "id": "E148",
+   "objective_fact": "雅典娜评估续页讲道理不站队",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 148,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 148
+  },
+  "E149": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 149,
+   "id": "E149",
+   "objective_fact": "三册合册复核证据链雏形",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 149,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 149
+  },
+  "E150": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 150,
+   "id": "E150",
+   "objective_fact": "150节点盘点对账，通传警铃时辰对不上只登记不发作",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 150,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 150
+  },
+  "E151": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 151,
+   "id": "E151",
+   "objective_fact": "时辰差复核结论空，双人签到与警铃编号立规",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 151,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 151
+  },
+  "E152": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 152,
+   "id": "E152",
+   "objective_fact": "爱神殿开支照登记册划虚报，公私账边界签字",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 152,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 152
+  },
+  "E153": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 153,
+   "id": "E153",
+   "objective_fact": "军需二期格内调剂伤员甲，三成封顶照墙",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 153,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 153
+  },
+  "E154": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 154,
+   "id": "E154",
+   "objective_fact": "宙斯恩宠加单照价开价，名分请落印",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 154,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 154
+  },
+  "E155": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 155,
+   "id": "E155",
+   "objective_fact": "双签与编号警铃首夜跑通，扩产图送到",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 155,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 155
+  },
+  "E156": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 156,
+   "id": "E156",
+   "objective_fact": "旧坊扩产二期立项，工时账与材料账分册",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 156,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 156
+  },
+  "E157": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 157,
+   "id": "E157",
+   "objective_fact": "学徒分级实测，工钱分账照级签字",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 157,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 157
+  },
+  "E158": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 158,
+   "id": "E158",
+   "objective_fact": "内廷预算照登记册批下，惯例转登记",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 158,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 158
+  },
+  "E159": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 159,
+   "id": "E159",
+   "objective_fact": "赫拉冷账照册回复，雅典娜评估只讲条文",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 159,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 159
+  },
+  "E160": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 160,
+   "id": "E160",
+   "objective_fact": "扩产二期落印验货兑现，分级名单混进生面孔只登记",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 160,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 160
+  },
+  "E161": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 161,
+   "id": "E161",
+   "objective_fact": "生面孔尼科斯双签进场考试来历属实，成绩封存待补签只登记",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 161,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 161
+  },
+  "E162": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 162,
+   "id": "E162",
+   "objective_fact": "扩产三班组开工，水渠改线避通传道，工时首日结清",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 162,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 162
+  },
+  "E163": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 163,
+   "id": "E163",
+   "objective_fact": "阿瑞斯凯旋伤员甲优先连夜修复，非伤照排期加急照价",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 163,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 163
+  },
+  "E164": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 164,
+   "id": "E164",
+   "objective_fact": "爱神殿修缮安防造物逐件编号上墙，公私账分开",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 164,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 164
+  },
+  "E165": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 165,
+   "id": "E165",
+   "objective_fact": "通传涂改三册对照溯源，经手自保与问路影子只登记",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 165,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 165
+  },
+  "E166": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 166,
+   "id": "E166",
+   "objective_fact": "材料涨价双渠道长约锁价，海底材料照价入账",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 166,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 166
+  },
+  "E167": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 167,
+   "id": "E167",
+   "objective_fact": "安防傀儡公开验货只拦不伤，装备代差小露",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 167,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 167
+  },
+  "E168": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 168,
+   "id": "E168",
+   "objective_fact": "众神订单竞价只竞加急格，定价牌挂墙",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 168,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 168
+  },
+  "E169": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 169,
+   "id": "E169",
+   "objective_fact": "宙斯赐宴恩宠升级，赐物登记入公账封顶不变",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 169,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 169
+  },
+  "E170": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 170,
+   "id": "E170",
+   "objective_fact": "扩产水渠通水第二炉点火，赐宴夜时辰差添进证据册",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 170,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 170
+  },
+  "E171": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 171,
+   "id": "E171",
+   "objective_fact": "三份加急订单同日交付验货尾款结清",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 171,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 171
+  },
+  "E172": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 172,
+   "id": "E172",
+   "objective_fact": "军需二期验收达蒙签字阿瑞斯照牌出价",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 172,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 172
+  },
+  "E173": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 173,
+   "id": "E173",
+   "objective_fact": "尼科斯补签逾期成绩作废重考排期工时照结",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 173,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 173
+  },
+  "E174": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 174,
+   "id": "E174",
+   "objective_fact": "婚姻账季度对账公私分列签字落定",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 174,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 174
+  },
+  "E175": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 175,
+   "id": "E175",
+   "objective_fact": "证据副本异地封存见证人签字成套空白第二例浮现",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 175,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 175
+  },
+  "E176": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 176,
+   "id": "E176",
+   "objective_fact": "空白格第二例编号入册克洛伊补旁注自保",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 176,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 176
+  },
+  "E177": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 177,
+   "id": "E177",
+   "objective_fact": "产能三成再谈判照工时账顶回加急照价",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 177,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 177
+  },
+  "E178": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 178,
+   "id": "E178",
+   "objective_fact": "赫拉完美继承人程序施压照册顶回",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 178,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 178
+  },
+  "E179": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 179,
+   "id": "E179",
+   "objective_fact": "雅典娜条文评估只讲道理缺口照改",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 179,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 179
+  },
+  "E180": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 180,
+   "id": "E180",
+   "objective_fact": "扩产节点兑现证据册合册盘点新线头浮现",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 180,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 180
+  },
+  "E181": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 181,
+   "id": "E181",
+   "objective_fact": "新订单三册对照溢价退回第六格登记",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 181,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 181
+  },
+  "E182": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 182,
+   "id": "E182",
+   "objective_fact": "炉房吊梁裂纹剖开停工敲检立规",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 182,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 182
+  },
+  "E183": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 183,
+   "id": "E183",
+   "objective_fact": "招募分级扩围阿加莎头名尼科斯落格",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 183,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 183
+  },
+  "E184": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 184,
+   "id": "E184",
+   "objective_fact": "爱神殿审计克洛伊呈重复项公私账稳格",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 184,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 184
+  },
+  "E185": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 185,
+   "id": "E185",
+   "objective_fact": "通传双签合规抢格规矩立墙",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 185,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 185
+  },
+  "E186": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 186,
+   "id": "E186",
+   "objective_fact": "封存碎片边界实测残念代价停手",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 186,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 186
+  },
+  "E187": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 187,
+   "id": "E187",
+   "objective_fact": "安防网雏形登记上墙夜巡联动",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 187,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 187
+  },
+  "E188": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 188,
+   "id": "E188",
+   "objective_fact": "宙斯名分诱饵照账还价请落印",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 188,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 188
+  },
+  "E189": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 189,
+   "id": "E189",
+   "objective_fact": "演武场装备对照情报小兑现",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 189,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 189
+  },
+  "E190": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 190,
+   "id": "E190",
+   "objective_fact": "证据六格成串安防登记完成钩191",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 190,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 190
+  },
+  "E191": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 191,
+   "id": "E191",
+   "objective_fact": "扩产三期点火试产军需提前竞价定价权再兑现",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 191,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 191
+  },
+  "E192": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 192,
+   "id": "E192",
+   "objective_fact": "婚姻体面照条文维护挑刺无处落席位登记",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 192,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 192
+  },
+  "E193": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 193,
+   "id": "E193",
+   "objective_fact": "见证人轮值签字常态化划痕争议三册对齐",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 193,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 193
+  },
+  "E194": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 194,
+   "id": "E194",
+   "objective_fact": "箭槽藏毒实测护颈改型军团认账竞价排期",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 194,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 194
+  },
+  "E195": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 195,
+   "id": "E195",
+   "objective_fact": "恩宠通行牌封存程序查册过关新痕迹登记",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 195,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 195
+  },
+  "E196": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 196,
+   "id": "E196",
+   "objective_fact": "证据七格阶段合册副本回执齐只登记不发作",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 196,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 196
+  },
+  "E197": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 197,
+   "id": "E197",
+   "objective_fact": "安防修缮造物成套登记升级方案落印",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 197,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 197
+  },
+  "E198": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 198,
+   "id": "E198",
+   "objective_fact": "五册对账差额溯源三方签字节点盘点",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 198,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 198
+  },
+  "E199": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 199,
+   "id": "E199",
+   "objective_fact": "雅典娜评估只讲道理缺口照改立足成立",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 199,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 199
+  },
+  "E200": {
+   "characters": [
+    "赫菲斯托斯"
+   ],
+   "first_recorded_chapter": 200,
+   "id": "E200",
+   "objective_fact": "安防升级首批造物登记落印新痕迹入册钩201",
+   "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+   "reveal_chapter": 200,
+   "reveal_status": "部分揭示",
+   "story_time": "第二卷金网",
+   "updated_chapter": 200
+  }
+ },
+ "wordcount_records": {
+  "1": {
+   "actual": 2085,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "c44fad867e5e3f738553ec02e6ffb785a9d00c51d8aa0dbc43ec27732fa83e6e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "2": {
+   "actual": 2013,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "0c60ca7086fb999ddfb8377240fcaceb39c0d7f1b0eb2f7aa6753bd2d52a9408",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "3": {
+   "actual": 2165,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "491944849f946d1c16c534cb981f3457ac5be8d5ddbfc5a7dada8d2970e8913b",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "4": {
+   "actual": 2035,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "eb15986e8c0083a8c16cab1deed59789b8b86250947d2a0dda8302bab35aab67",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "5": {
+   "actual": 2017,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "0d59d56dfd52dca73d0729178f951bbb784808574a99667beda72b2e0ad9fb07",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "6": {
+   "actual": 2146,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "7680e2b9549a9a6bc37ca6a16b88bdf0b1e12c8477a7e0bc20703a68beb07b41",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "7": {
+   "actual": 2086,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "723fa0d57f76d9bd263261be2f33466da33be38cda825154ede672f634d80238",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "8": {
+   "actual": 2014,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "673905f6f5055004484f00c5fc1b2b1f4ee1227cd6e294fce43c9b521a318b15",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "9": {
+   "actual": 2017,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "825f0be4299bad828d9001c37a771f4aeb591f80a29afccbff45993a33dff4b6",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "10": {
+   "actual": 2016,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "1dd5d15f2d82f9a55f1411aa87af716eb0d59c5e8eb136392b3f791daa4a1068",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "11": {
+   "actual": 2011,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "e735c6bc17879b3d2ba0fff358a4b504b46058161557574dbb659c2a8c353112",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "12": {
+   "actual": 2004,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "bafb494043cc62c0655b28632099ce3eb61adfa13db58979358b210cb648c8f1",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "13": {
+   "actual": 2003,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "c179dec468e2c1f59190d80caa2b61955e29a9acfd21a72a911319cb176013cd",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "14": {
+   "actual": 2006,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b69276f1a5d2df37a3310457a07253ea285b768807711f536412825225ee5b45",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "15": {
+   "actual": 2000,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ace0a9e8c9e86837e2136264411b983e5a5c99240ee4755e798d261d84d4600d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "16": {
+   "actual": 2001,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "772125361424ceb622fc7998e8aafa3d54f91addcba7a500133c168327732198",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "17": {
+   "actual": 2062,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "67d9ed415f6287b7b52359eed2f871bb1229aa26fc87b4ff6e7c872769bb2e9d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "18": {
+   "actual": 2000,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "0c9deb109dfc2b4c409ff33933fee253b1eb74870e7d03e010e47679779a8011",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "19": {
+   "actual": 2003,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "3c3f5d8b697591d5dc96064ab9543856094b70580023422c69e3b04e0aec3a2f",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "20": {
+   "actual": 2000,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "4e11fe7f8b12f84be88575c13d1f47f63746b14ac8b2bd95118905e14cefdb7f",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "21": {
+   "actual": 2010,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f0880abcd4338481f3f2c431f641bc7d9f52897806bb989bb976ed0451327535",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "22": {
+   "actual": 2015,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "89f827866864ac63b00dcc07a15ee2ec31bb1e5ac035bcf947422db2ac6d01db",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "23": {
+   "actual": 2006,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f78a300bdfbbf1e1fe9c72bd94f0a42b0dcb395d85d4ef3fb60dbaa9a6c27a5a",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "24": {
+   "actual": 2019,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "05f17d01828740d0307f18ed20a3618be7f0736692b283c355e51cd0dd4e1d4b",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "25": {
+   "actual": 2003,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f84ed4c1b9eb53a79c26a91080d4cd54745afe51a49601e6e49a6c9b1b3b0bce",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "26": {
+   "actual": 2006,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f191c1a6d7928481d82ed58eea66f0caee5ba4fc03b021171c1a05191204eed7",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "27": {
+   "actual": 2025,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "a6db7061ce4c06f8c540fd6652b590ad80150ceb9aba2629f1fbb96c03a0136c",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "28": {
+   "actual": 2011,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "da6042215e0244f31a7a3e79f40e8c83bc96565346f6ae73d9137d7d8e387eb0",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "29": {
+   "actual": 2003,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "bb441096214802f50f7f1d79c6168a2b299beeca8d59b43ae411177e12e1b1b0",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "30": {
+   "actual": 2016,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "05f4586761e72c09a962a3cf55c4ba51f81e57af7853363b29bbd50eab41a927",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "31": {
+   "actual": 2013,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "84a05270c400ad83bc7c1b3e67a6828686fe143407cd23fdefb23d742af84116",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "32": {
+   "actual": 2006,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "fbe1305958c97f9745879a3953f53ffd36ddb980c4ce6f2f8cfdfb83dfa2efab",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "33": {
+   "actual": 2002,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "9ba97f91fe445880660d32331c6bed3951f85165511a3d943b818bc8eeb73aa6",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "34": {
+   "actual": 2008,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ab97c7a77b2e7482d885a84ef08eae92644c2b01bdf4ac389fd8175f012bd938",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "35": {
+   "actual": 2006,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "92aa1292a6f1ca8fb9af3198c67e4bc5d87bb7a327bd3c8039737458d46b0fce",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "36": {
+   "actual": 2020,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "166cdb82b1ec574f1a6f41a21a7618873932027b42f33b6905ff6d6072dc2680",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "37": {
+   "actual": 2000,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "6112b173fd4851077be691ecf5d434066d2c7665af0c4e8fb6bbbea55ff29190",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "38": {
+   "actual": 2003,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "d4c5ddf5651f1156f90a79bb0e1f16ce380f31fd1b1113a3470be2fbc11fa680",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "39": {
+   "actual": 2004,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "79b68c64133e50d409a63d2b55792b897fce09534a2eb23dd1d4ab25313330ca",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "40": {
+   "actual": 2001,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "0841e632b2952c18abb6ff3c7b72e35df16d60e8d6ba8dc38d09853916e5b5f5",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "41": {
+   "actual": 2000,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "44b12d49eeb5b7c06e9115ffbbf2b5e893bec5cd63b5c5358c8129a81c22e9a4",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "42": {
+   "actual": 2018,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "5befd14e0197a6e2738452ddc839794bd6f26ae808f0eea44b759fc7b9b5f35f",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "43": {
+   "actual": 2442,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "3639ec7097a0ef312988f300c0b3d6b88194990e9b97f774c1c827ed5329231d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "44": {
+   "actual": 2493,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "d5a17cf2dc480bfb4257d2aa0ffb6d97d77c3327cf63f872d81d4359b8f21bba",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "45": {
+   "actual": 2136,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "07fe9ec7ec104e3657dee897387b2d729218aadedc7f3987b6a7d8fa0a645228",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "46": {
+   "actual": 2139,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ffe7ebbb7a906bea58da2d3084123e9e4e545aac0843313dfb8a699234abe4c5",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "47": {
+   "actual": 2111,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ada1b8c845e2a74c14663ea77a6b96a570a7ee43795e53faa684878341d3517d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "48": {
+   "actual": 2101,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "3364f8965c8b9a5c01f1c1394caacdc17d01bf811adbcd6ad128951c6b3065a8",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "49": {
+   "actual": 2151,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "91a54138e5a5c6b41192e13bbae78de9ce55f1f0e640f501353aa2a18949cfac",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "50": {
+   "actual": 2082,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ddf0dd250b73498ee5708b86574dd5bc7ce331f0d7498829d3d6ce221c6455e2",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "51": {
+   "actual": 2052,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "41a876f864ef70b164aeb6629a583801cca8987cd812612c592e3df04642760a",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "52": {
+   "actual": 2024,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b953d292791857c2a5e742e5d5985f9d725c57c03f94bc630be6e234813c3e47",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "53": {
+   "actual": 2004,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "072bc5b93071ba01c5bfe31e899b865d63e9975427a41cb17537361026354a93",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "54": {
+   "actual": 2002,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "95f59205b18624d21dc3551ff075feebedc976f1a4e2a4b71ee073639e338ea0",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "55": {
+   "actual": 2005,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "01c65954f0c6342d7efe00c882c7730dc290335888bfb80e690782a8b7245357",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "56": {
+   "actual": 2115,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "db56d8e2a9d84e69a13e9885cbfb5390336be2512de8da051d94e034bc5dd5ee",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "57": {
+   "actual": 2268,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "66bedf6623f2e47a71916469d4234d1275f71d5df6ebf50e2933f03bf736f133",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "58": {
+   "actual": 2021,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "a72794d803c394b945d7b22b1db08e6f25f7d84b3744987c67fc939bfab10ebd",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "59": {
+   "actual": 2024,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "d3f654d695235f72826b0517c3adbda0ba7e3bc5d596bfa1217b2d8c5ef6183d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "60": {
+   "actual": 2007,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "e4a5204eb28196c460440f9b873c0b8bff7f1c2698340540ee3385845a5e8544",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "61": {
+   "actual": 2136,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b9db403b7694b6f9ec551d9b84b4f8cdeeca4a666d473d142aed9c46aa9304c0",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "62": {
+   "actual": 2208,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "9ed9bea569b1db8e7d5ea5c64f963d3af3fd8bd5ba8f9785a247f4e18d630228",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "63": {
+   "actual": 2167,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "cfa34a30fc21336fd299f1d94acbe357bee063232f3c8258e79e5c6f14291919",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "64": {
+   "actual": 2044,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "3e9dd646f76e5a7c3f802219095072dc49c43e24bb053dc41b1930ca8a3c4e53",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "65": {
+   "actual": 2056,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b4d26456657336fe270e1ca4775a29abf622d30e36bdb4334979d7f11e2ce9c6",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "66": {
+   "actual": 2056,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ff7e35b75e17b724fef83d59ef4cdc802bdfd9288798a327436e97e140c54a9e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "67": {
+   "actual": 2031,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "44e69600705d4ec3123447deb330f82745bbe922a3d125ff37344cf31b553069",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "68": {
+   "actual": 2090,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "04e27307d33d6f058b015509c0fa36707419b8de96079974f3e1f8d926688d83",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "69": {
+   "actual": 2032,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "63951c375d061f23334622af606414255db206748181e1d086e84d221388bee4",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "70": {
+   "actual": 2014,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ab8df4a73d60efd1faceded961325c8554a9666b327c6a3c1256555fc75dcf16",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "71": {
+   "actual": 2166,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "95b4036bd9a71af8e7eaae9f91b787b5aea249c7690c2ea8155bb0e06756ef58",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "72": {
+   "actual": 2037,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "91779d5c27d9449874892e5f8ad04203d1b5ed99300a245f0cbae6a4bb31e033",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "73": {
+   "actual": 2315,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "423ed33539ba44cfb1724e418bd315a9f9c8e6f6b07bab229c7bfeb63eb2f8ea",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "74": {
+   "actual": 2142,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "4e8721f1addc1f4208bab9520d6a3849c5bc644c6cd5bedd3a22423be2932edd",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "75": {
+   "actual": 2421,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "68375310d665f5ba7f6066550020973c742083e65b805d0426e4100a7b40b189",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "76": {
+   "actual": 2164,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "a887694fcf5903795b2b5355111325cc4708fe231acd42c9ec3a93919a5a0b99",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "77": {
+   "actual": 2172,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "c527f885a955ffdf2af28e17fa5871660fa51d9de48c3bc8297f95ecb0883a99",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "78": {
+   "actual": 2143,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "71789b8fbbcf52413d5643b5f8dadde4a13b9fb41ce12362c40faecab304e208",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "79": {
+   "actual": 2135,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b98e449f48834a4231723d57ad14ad024089db79f2920eb92922419595a4dc88",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "80": {
+   "actual": 2184,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "837afc505d77ca1fe74e65f848aa6717403c979729ec13e56e112b89d7dc539e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "81": {
+   "actual": 2184,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "028294a0f8e06248bb1ad1ac001a0e03f95adf4b536ee46b4bfc6d822f5ff1cd",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "82": {
+   "actual": 2156,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "cefeb8968d95db23ffb28a004c58b428121c8cc4ee32871f1fa3fe8e51a8be6a",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "83": {
+   "actual": 2129,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "04d7fdfb3d530e6ea02ceb4dd0a85790dc056d43b0a9439189b20bc0733cde05",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "84": {
+   "actual": 2138,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "4f060867df551b9c7b3d5e274eb9aaa41c5661184a7849fe1bba31100c3d0dc0",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "85": {
+   "actual": 2123,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ed28c531491c57ce16442e7894fff1ba859ade4a010061ea646659d1d29feaa4",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "86": {
+   "actual": 2105,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "e6c959bb9cffa6421e91bd6fc5ab61e9aa40f7ac370d1eb8e4366fcf42fd5bdd",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "87": {
+   "actual": 2005,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "62dba816d24a0175277f6bc4fd0baeb8fb6892d968dbda5727b34a20cfbb7aa4",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "88": {
+   "actual": 2011,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "db43bfb691cf4cfc98d965c97b1203d181e44ba72e591d738cd8d56271798db8",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "89": {
+   "actual": 2097,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "7948680618cb89944f6c3d56488f3c2a91034deabd11190a67ce2ec06398d735",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "90": {
+   "actual": 2052,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "321f3e4cffad61a83d3c04e4aa910b0757486ecc2e23be7016057e7c3d5ec035",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "91": {
+   "actual": 2071,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "aa8455a349fe3649903c26bafc8357d73a9aebdc6e64599c4aa71b153f928e5c",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "92": {
+   "actual": 2012,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "d62a5600246081ae44eeda189d69739acd1cfdac5058079f39641ce91e493a2f",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "93": {
+   "actual": 2074,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "74b8120e81d00056f25e500ad1f5026984b2939151556b9f5e929147e5555830",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "94": {
+   "actual": 2012,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "18916046ddd406b1d4593163a325263866112c6ffed6db2facf647bd8292d566",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "95": {
+   "actual": 2026,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "464aa8e4f376212dd881840b1c15377b98c3c466e9d330e9c9b15c6030bac077",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "96": {
+   "actual": 2151,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "1bacb3e3d13cfffb137628a98e07140775f52fbef90e2c01fb81034082b86192",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "97": {
+   "actual": 2143,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "4ebdadcbd798c8c1eded51a424d673ea9fbe437351fddf9a5b1c2a4ff3b0b077",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "98": {
+   "actual": 2105,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "4d31a9e42dce4ee1699bdc0e3d0a018a418f75d1a856059e2a4e2658558ee05f",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "99": {
+   "actual": 2023,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "8fe91b6a9d0a71823355fb6837be79e0e26fbe3e351a8c65df25e58e59389f6c",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "100": {
+   "actual": 2078,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "e1b2412b068f1dfcb075bb535ae9d926bf26ff45717eb5cd07d2cf13212d30c3",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "101": {
+   "actual": 2065,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "cec59b255286c8a8ffa4847403dd716fc1a710428431d9cb8b3bde0a10b1e86d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "102": {
+   "actual": 2255,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "2e56e2de6937b8fac88409c7e1f59270ce2b6793de415b5a9dd87859eaf66b8e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "103": {
+   "actual": 2282,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "adb39f4b866ab5be83e0c3d7949c51f01cffcb0cfaec5f6d98c6f41270342244",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "104": {
+   "actual": 2077,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "e41367d0fcf66b59b73cb0b55edded5f8d016a1516bb0c074561a5ca1c63653d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "105": {
+   "actual": 2041,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "cf4ab7727b83b8343d94d447ad7ff704bd25b7b1668c2ed2028581fca0a88c30",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "106": {
+   "actual": 2057,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "3eec939e6cda8bf3cb1fb1b813bc2083554c9e6138769d1eecabe1d295ecc618",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "107": {
+   "actual": 2014,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "e301febbda97268443756e4f5ca160c6456fca002f21439291a3c55be20c55a8",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "108": {
+   "actual": 2061,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "40b7eeb8cea499c974528863d217d6895fda213fe9e8b2bbc6298b32666a5170",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "109": {
+   "actual": 2005,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "7571d134e80a77c67c42c55f259d9c49eb161dc01cd46c68644b8c07b37665e4",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "110": {
+   "actual": 2040,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "d04608d77a6f42889b20c8f367f3c992ef94f5d11b92f0da972440331df8d72b",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "111": {
+   "actual": 2334,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "dbff297e12ba9abbc3249bca9d976bcbc21b305067c615518aae87adf7875e3e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "112": {
+   "actual": 2219,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "d65ca4ae73aa28383275c8bb3aeba4129f610f7a26b59e2a5aa9d0e87feb6148",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "113": {
+   "actual": 2118,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "c8a4bd6879ded6ce53416d9ba0939756967f7827b5c8e1608fb70177cb3eb1c2",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "114": {
+   "actual": 2087,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "7392c3f4277e67e48d3765fbf0119fb960363dfefd2dc38e57cd8a694b680671",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "115": {
+   "actual": 2099,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "940c8e864f455ea6215800c0655a7b6581ad0ace210f01a25e865c36a8279146",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "116": {
+   "actual": 2027,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "66abad0465c91edc5c909a30499aa9bd56935c9f52abf069c78d222f24411c25",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "117": {
+   "actual": 2104,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "397cfe441335e4ee666f2b8676ffae51d80daf597f2f64276f41c52f2a093ae1",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "118": {
+   "actual": 2095,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "6fe65bd735df36ff5c131eb35b24911c882474e105c86f22bc86989124801c85",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "119": {
+   "actual": 2028,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "a5cf8611123a68ccc7f31d12b1fac79e2c8febe2db26bd7ef301e9d85f8c33f8",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "120": {
+   "actual": 2042,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "00853f939cdf4332dc9da28df23ac33fa639c4fc84e1f603a784f5af9d881dde",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "121": {
+   "actual": 2199,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "27cc4098c96a7636c5ebfb20da4b494c857183141baa72ee39fd44ad5e82e67e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "122": {
+   "actual": 2043,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f9a381d6b5198fce5c3296aadca7cef3910f46a76e3af395abf8c8df3e3bca3b",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "123": {
+   "actual": 2106,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "5460278c333d109ad5124ea063ed3e5318cdf7a2ef53954eef1e2f064523def9",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "124": {
+   "actual": 2040,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "1a1ca81c7441d13bd2e691599207d09095ffab7dd39aa933aea717936d81d7ff",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "125": {
+   "actual": 2109,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "2a248928e7f4088bf36edcdfd537d5a48bf57ca0a69c1e8e4f9e1a67866b8fe7",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "126": {
+   "actual": 2137,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b9064c5c5fbb1f912e2d9f79ed844c8e7702098d7d7ce0dc3d661ef2bcd1bb80",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "127": {
+   "actual": 2132,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "de19b4d84fbd27c181f95397cf6e86991eb50ca205f342460ecce352732a29ac",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "128": {
+   "actual": 2057,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "e5f5b13f7e3856df4883e05b8b03e00449fd7c2696283ed9f773fb144ba33a8e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "129": {
+   "actual": 2099,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "3f40a904a6a7772a60d7f32a2033f549309e1be13b328a2587ae327b1ba87104",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "130": {
+   "actual": 2123,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "378f56635d25618ef0b4a8becc289f6c401f88f3f1e67076c00536b3aa6ed764",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "131": {
+   "actual": 2264,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ae2b551813ab59c1b78b01ec56e46277cf9ea0cc2978c30fa7a0110d4050efb2",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "132": {
+   "actual": 2146,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "78b4e34a9f90556eaa34a1e613f7fbbc85d76138cf1783b24693511f519548c9",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "133": {
+   "actual": 2030,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "1020ad945108cdde6f57ae7c47487bf8728c21d0b1ad8f0c287b572620959a09",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "134": {
+   "actual": 2053,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "a502050a4a123ca636d50dc8200db6ef7daad8590c9102f7f1b0111361e739e8",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "135": {
+   "actual": 2032,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ed9715fb58be3ecfd3e05c63930020495b20e2893e273ba565ac49eb78f7b78d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "136": {
+   "actual": 2032,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "19cc7ffeb40f88669d775b335cc6ee466daca59884c468917d0f2e55a5141f4e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "137": {
+   "actual": 2048,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "72cae7c6bd9e11a725df1a3d92e3cc6fb94d60e5a1bbffdf7ba396472430ae8c",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "138": {
+   "actual": 2001,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f6065ea8be5b0a4b293b6c8a435af6316c88a2c5d566e9a0fefbfc6417e974b6",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "139": {
+   "actual": 2007,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "fe79aa3867f00f715a31278bb42d8c3d1c7828cfa2958f0c8a7bd28c5c3a94e5",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "140": {
+   "actual": 2012,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "212bba76cdcf8e8d9ef18ccb81ee2d0d031929496103855c7157f10f5296b558",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "141": {
+   "actual": 2164,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "1e9378327f69eba3b753dd4ed6f9cb7d0240eb30363af9f8473ead5c5db9a070",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "142": {
+   "actual": 2215,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "702eb452c1281967a66e180ff1cc5b625f17b21ed7f351fa1a0b72062912ee97",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "143": {
+   "actual": 2189,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "5f2bbe276e13cba977b9df1d2545d5416326060dca0b29300b32143271c9b954",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "144": {
+   "actual": 2045,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "de6d7461a7120067a9fb67ac59c00365f079eaca100a5e90c2c5b910532caea7",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "145": {
+   "actual": 2158,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "268ea6eefeb64b4d9e975cb9270365d4d2a5652134097630fd8283facee40989",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "146": {
+   "actual": 2033,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ff64841a4ea660579ef0ff24476fa3b71bd8371353e74068b24868d40be3e68d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "147": {
+   "actual": 2052,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "049475430dffd60b28daf8f93aed9b101c5e2c6e0f9a72a85afd81f594f932f0",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "148": {
+   "actual": 2126,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "2015a4daec715b07d220e9bbf1680588dd17ee116d960459fe6de0579d55129e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "149": {
+   "actual": 2084,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "4c75fafcb79e0ca6f252ee248c1f749211560174eb1d3af884cdbd3efc023ab7",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "150": {
+   "actual": 2088,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "0308258297e9fe89b08f6f63e9dac99b50b16313e2309cecd7e65a22be19f630",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "151": {
+   "actual": 2193,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "a763e2891d1cd7aed4e1395fcba46430a9405f7721367d5f1115c17986fe5314",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "152": {
+   "actual": 2213,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b6710a5680b1ddd1356c7fa5b6148b2aa2f0eeef548323d5e352d81dd472c147",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "153": {
+   "actual": 2060,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "13faa427db6972c019ed5ae10475e8bc48b03aa910f2a0ce26605011b3760613",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "154": {
+   "actual": 2043,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "83c4e07cad121191d3db619809d9f19612ae42d92041ee4f37acf7937effa237",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "155": {
+   "actual": 2037,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f8a9c685507d027c56e0fc3a444aaef4a1b56d281f002917bdc4dd7e1848c145",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "156": {
+   "actual": 2019,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "312841a2db26d473c97b4fce71a51e6d21d55e2552ab1f594c3c4e760d534600",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "157": {
+   "actual": 2054,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b9f68874050d77a07822d1770a1d5cdeb2012152ddf0000d01028e828a8162f5",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "158": {
+   "actual": 2022,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "ef0f226e8ffcd57815a7a31fb16e4685b4efc2a09d80f87557db1392d5ae5a4f",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "159": {
+   "actual": 2028,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "0432cba9bab30689ccfc3ccc0678897803c050ca213abe62acd2b7e2a9e085c6",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "160": {
+   "actual": 2042,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "9861a6e9509c71c320626c1d8c29be8baae0fd8bd088146f27129565d42f7b86",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "161": {
+   "actual": 2434,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "d1397172d0eaf9ae4926d2a3b1f697db5be61e8adc2c2f340c30bfb45a25a571",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "162": {
+   "actual": 2042,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "8b32a0cada65bd2936e5eba6f9c7699e7928ee9dae4dfff8d85c03f36ece661d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "163": {
+   "actual": 2112,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "94434a3a45c78a6d027362b7187a43c12e7fc95c61c4975374a20bb89bf3dbd0",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "164": {
+   "actual": 2058,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "a0cfeba102a2d7c0f8c084bf5df708fd89a84eb192f731b1933e12e4fa863a8b",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "165": {
+   "actual": 2075,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "7586ddbe0795ee665912d770944951b1ee7ca77df2488144e20bc41d5d37ab2d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "166": {
+   "actual": 2024,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "4ad48563e2864a48860947ee061afa0519676eaeaaf970afbceed796e9e8f35b",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "167": {
+   "actual": 2118,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "c4133d0edc58d1334662bc35bb301019752088405c69c2c0a25023c583f98194",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "168": {
+   "actual": 2026,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "d669b4694f2cec57a2de5ab55660c971392dbf444f312d57eb8ee4c68400d94e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "169": {
+   "actual": 2003,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "29e32537e7f117382f58876a83933820bb3f6568923ecea3c41070b623a73375",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "170": {
+   "actual": 2127,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "2610a3559c748213ff080f12398109ba8dad17e027d320a645013b28b2150315",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "171": {
+   "actual": 2099,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "7b5f2d5dbd1624519dc44e9f097de37f7b91c5a08858d9403556dab9d960cc7a",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "172": {
+   "actual": 2110,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "c1a81cc27a5175aeacab7ef85e00fbed51a2dae21c3d8d7b83ec2f1bb61d59c1",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "173": {
+   "actual": 2012,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "48c81ccf91efb0e2e807c19bd00d306717ce1df9168c016cf6364a66dbeb8405",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "174": {
+   "actual": 2026,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b8453d0a930b665db7eda1a379fbb1f485f0e9240181b03bc46e2f4b536dfb94",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "175": {
+   "actual": 2008,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "9ba18c883557e8d44b4d30645354b48423e6297d0536d8787bcc62a8b5e60ce5",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "176": {
+   "actual": 2036,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "9bcaf8bc99cce66c50d62c1ec638e71fa8bc931c2b7a29e949526b33790d7a2a",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "177": {
+   "actual": 2017,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f76861588308e77107b47cc1c921bca7865ef10ae75e2be5a0a8536922cb65fa",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "178": {
+   "actual": 2005,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f39b5f2754bea7fdfe18677d8c6d227c2ba3119394b55eefe8468f843dfe321f",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "179": {
+   "actual": 2007,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "2da1785b063488bb9967e41b379d23eed67a4fdc12cdd1291081b4614f06b5a7",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "180": {
+   "actual": 2014,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "32aa8d0d4e24caa3ff1509b3dff0f6394ccecd53b9d9d1a456511d7c8fb6f633",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "181": {
+   "actual": 2148,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "970c35a0829c6bb687e5909d38e7bbf2284c7f511c0ec9883f1c46543d9e1115",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "182": {
+   "actual": 2105,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "02a569ada6310d8260d0ba6f86426dd37bd88bb0c306337e8c76aca8f0986da5",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "183": {
+   "actual": 2014,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "c1c165d9eed8b94984a950b644fd8e588c7c2b7f4704c06e6849ddacd234d331",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "184": {
+   "actual": 2049,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "24762d3b3340a2a7c3a065ae25610bd9fd4edc0796262beb7736b66ed18b4d40",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "185": {
+   "actual": 2022,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "fac3b520933354e179ea5584fa89bcfa4354b4282f10c2c074941f8a2b833a93",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "186": {
+   "actual": 2048,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "e1868381b521df0a930edb7821c989e7c17a9d9d98e7cab680a56cdb43941854",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "187": {
+   "actual": 2016,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "6dfd84ca0eb68895b4172f1cfead25749911cd3a5c8cd6d439f814337bb85d7c",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "188": {
+   "actual": 2003,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "6648f38670302c43f40d8b5090906679151bdec246b8506d652d48230533e00d",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "189": {
+   "actual": 2051,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "f6f39a6d1bf3f815dcebfef783006d52ac3a4ae31f5ffc59842d8b7ddd3f7866",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "190": {
+   "actual": 2061,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "9b191d07fc610bab3f8e906ec0a237267191ad87185a68dde58f174b364f61a3",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "191": {
+   "actual": 2135,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "9bb28ff4c2a552d69ae0c5f102a4f5fa381916913610ea12d9bfa289274d02ed",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "192": {
+   "actual": 2070,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "8c44ae097207bfad9e62b145c09f34a38c569ce09f9617b4f4cf739866160563",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "193": {
+   "actual": 2074,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "3a8903eb3536a6374a6c0b6bba6c4e9e3ac9cfbde94e5f958ff5c2885395c0d0",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "194": {
+   "actual": 2032,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "b343b06fe32a0ee01875976a43862da61c0b24d34e6518a9d07c5bbfe4bd5910",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "195": {
+   "actual": 2014,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "80b61e69d3e0ce4a125690e8b3144d97c4115615f616f64f27036f9fa685052a",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "196": {
+   "actual": 2018,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "736ddff3dd89c5e48895d686aaf46907c2af06c6ef50c9a0bdddfb6a60034bd9",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "197": {
+   "actual": 2003,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "14e101418b343e9b72220f6362efc5bd338a69506fd2014009da5d8f075f157e",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "198": {
+   "actual": 2012,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "27d6c27108a1c651aa0ece8d13d53734602eb40651a160e7644c2fd7d9fc0518",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "199": {
+   "actual": 2004,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "728a2e5410b0bcf4bad481eeca6a538b6b2a43bea9b69589b57493e5888cc849",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  },
+  "200": {
+   "actual": 2013,
+   "author_range": {
+    "max": 2500,
+    "min": 2000
+   },
+   "body_sha256": "9b8c0ac54251257f597361e56ca7d860c91498f0bd13c399bd86bbbf64501563",
+   "metric": "visible_chars_v1",
+   "resolution": "within_user_band",
+   "status": "internal_pass",
+   "target": 2200
+  }
+ }
+}
