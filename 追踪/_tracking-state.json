@@ -51,7 +51,7 @@
         "余烬证据链指向旧战场",
         "前世记忆持续衰减"
       ],
-      "location": "使者的鞋底没沾泥，信匣却带着山上的凉气。",
+      "location": "克洛伊把五百页的册子抱上案，案面沉了沉。",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "赫拉遣使者送来亲笔信，措辞体面克制，问金椅旧账如何了结、工坊规矩凭何立住，并提醒山上风向渐紧；母子之间只算冷账，场面保持体面。"
+      "state": "五百章节点盘点工业网——入网城邦、分厂、工匠学校、猎队、价牌、季报与常驻审计逐项成形；锁链方向敲击三下得到回应；雅典娜决定明日同行去听禁令宣读；正式禁令送达，火漆为宙斯印。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "信末一句问他腿还疼不疼，问法像试探。"
+      "火漆上宙斯印，宣读在明日，接第501章。"
     ],
     "position": {
-      "scene": "使者的鞋底没沾泥，信匣却带着山上的凉气。",
+      "scene": "克洛伊把五百页的册子抱上案，案面沉了沉。",
       "story_time": "第三卷神代工业城邦扩散",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 493,
-        "summary": "第493章《反查》反查查清贵族账房欧多罗斯以塔索斯家人债务相胁，逼他改单套款；塔索斯认错受罚，家人获工坊庇护与债务重谈，账房漏洞补上双人复核；贵族切割欧多罗斯，主角留存全部证据副本。"
+        "chapter": 498,
+        "summary": "第498章《分核》污染压制新法实测——残念分核封存进多只傀儡核心轮值看守，压制有效；副作用是傀儡行动出现短暂迟滞，成本与风险逐项登记入册。"
       },
       {
-        "chapter": 494,
-        "summary": "第494章《投产》第五城分厂三条产线全面开工，农具、船钉、护具同日出货，本地雇工与墙上价牌逐项兑现；利润摊薄、炭路吃紧的代价摆上季报。"
+        "chapter": 499,
+        "summary": "第499章《禁令稿》赫尔墨斯携禁令草稿来探口风，草稿拟限制新城入网、要求英雄装备登记、危险材料上缴；主角逐条还价，雅典娜指出草稿与已签条文的冲突处。"
       },
       {
-        "chapter": 495,
-        "summary": "第495章《赫拉信》赫拉遣使者送来亲笔信，措辞体面克制，问金椅旧账如何了结、工坊规矩凭何立住，并提醒山上风向渐紧；母子之间只算冷账，场面保持体面。"
+        "chapter": 500,
+        "summary": "第500章《五百》五百章节点盘点工业网——入网城邦、分厂、工匠学校、猎队、价牌、季报与常驻审计逐项成形；锁链方向敲击三下得到回应；雅典娜决定明日同行去听禁令宣读；正式禁令送达，火漆为宙斯印。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 495,
+  "last_committed_chapter": 500,
   "schema_version": 4,
-  "state_revision": 499,
+  "state_revision": 504,
   "timeline": {
     "E401": {
       "characters": [
@@ -1371,6 +1371,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业城邦扩散",
       "updated_chapter": 495
+    },
+    "E496": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 496,
+      "id": "E496",
+      "objective_fact": "第496章《回信》主角回信只谈账目与规矩，附价牌拓印与季报摘要，措辞平直；雅典娜读完判断此信会在山上引起争论；赫拉随后回赠一段旧金链残段，主角登记封存、拒绝拆解。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 496,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 496
+    },
+    "E497": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 497,
+      "id": "E497",
+      "objective_fact": "第497章《旧金》旧金链残段勾起出生闪回，他压住拆解冲动，将其登记为冷账物证单独封存；熔炉中陌生手影再度浮现，只埋不揭。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 497,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 497
+    },
+    "E498": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 498,
+      "id": "E498",
+      "objective_fact": "第498章《分核》污染压制新法实测——残念分核封存进多只傀儡核心轮值看守，压制有效；副作用是傀儡行动出现短暂迟滞，成本与风险逐项登记入册。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 498,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 498
+    },
+    "E499": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 499,
+      "id": "E499",
+      "objective_fact": "第499章《禁令稿》赫尔墨斯携禁令草稿来探口风，草稿拟限制新城入网、要求英雄装备登记、危险材料上缴；主角逐条还价，雅典娜指出草稿与已签条文的冲突处。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 499,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 499
+    },
+    "E500": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 500,
+      "id": "E500",
+      "objective_fact": "第500章《五百》五百章节点盘点工业网——入网城邦、分厂、工匠学校、猎队、价牌、季报与常驻审计逐项成形；锁链方向敲击三下得到回应；雅典娜决定明日同行去听禁令宣读；正式禁令送达，火漆为宙斯印。",
+      "reader_knowledge": "读者跟进工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 500,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业城邦扩散",
+      "updated_chapter": 500
     }
   },
   "wordcount_records": {
@@ -2129,6 +2194,46 @@
     "495": {
       "actual": 2087,
       "body_sha256": "66d68c4dd990a6184fad5772dcdba104e0b18192e5b02b780413fc29628d49be",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "496": {
+      "actual": 2100,
+      "body_sha256": "a4ceec1ec677cbe820b82760fdfbf466777e872d5ec676f87b203aa398d5beed",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "497": {
+      "actual": 2129,
+      "body_sha256": "e448d6664b51607c0756a88cec8c3c983133d8e6700c18f04ce40d7d9ed8ca03",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "498": {
+      "actual": 2109,
+      "body_sha256": "29e4911838fe6f7ceb0f1ed73b8bc0bc6383528415b4e401e9dfc9a1fd32242d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "499": {
+      "actual": 2184,
+      "body_sha256": "d9645ddcd8e21de55b9b7e7bc1d90d6a1471c0a1bb7af2a659aa11c32fcdad1e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "500": {
+      "actual": 2173,
+      "body_sha256": "57e0c47d1087997f44ce9e4c2c364bdf61635ac83c719ae385e397565df2952d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
