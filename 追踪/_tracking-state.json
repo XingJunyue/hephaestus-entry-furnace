@@ -65,7 +65,7 @@
         "雅典娜只讲道理",
         "达蒙军团对账人"
       ],
-      "state": "分院入住通传登记运转首日"
+      "state": "婚仪账对账三册对齐，内廷白嫖划退，旧坊扩产批文下"
     }
   },
   "context": {
@@ -82,7 +82,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第116章照细纲推进"
+      "第121章照细纲推进"
     ],
     "position": {
       "scene": "奥林匹斯",
@@ -92,16 +92,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 113,
-        "summary": "婚仪望日落地，金帐骨架撑场站稳"
+        "chapter": 118,
+        "summary": "中损军甲交付达蒙签字，阿瑞斯认排期"
       },
       {
-        "chapter": 114,
-        "summary": "婚宴对词照条文回应，话头转向订单"
+        "chapter": 119,
+        "summary": "神殿插队照排期加急价，定价权立住"
       },
       {
-        "chapter": 115,
-        "summary": "分院入住通传登记运转首日"
+        "chapter": 120,
+        "summary": "婚仪账对账三册对齐，内廷白嫖划退，旧坊扩产批文下"
       }
     ]
   },
@@ -135,9 +135,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 115,
+  "last_committed_chapter": 120,
   "schema_version": 4,
-  "state_revision": 117,
+  "state_revision": 122,
   "timeline": {
     "E001": {
       "characters": [
@@ -1637,6 +1637,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第二卷金网",
       "updated_chapter": 115
+    },
+    "E116": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 116,
+      "id": "E116",
+      "objective_fact": "爱神殿开支分栏对账，超额签字制",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 116,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 116
+    },
+    "E117": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 117,
+      "id": "E117",
+      "objective_fact": "内廷转嫁婚仪余款被签字链顶回",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 117,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 117
+    },
+    "E118": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 118,
+      "id": "E118",
+      "objective_fact": "中损军甲交付达蒙签字，阿瑞斯认排期",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 118,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 118
+    },
+    "E119": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 119,
+      "id": "E119",
+      "objective_fact": "神殿插队照排期加急价，定价权立住",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 119,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 119
+    },
+    "E120": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 120,
+      "id": "E120",
+      "objective_fact": "婚仪账对账三册对齐，内廷白嫖划退，旧坊扩产批文下",
+      "reader_knowledge": "读者跟进婚姻账与山上立足局面",
+      "reveal_chapter": 120,
+      "reveal_status": "部分揭示",
+      "story_time": "第二卷金网",
+      "updated_chapter": 120
     }
   },
   "wordcount_records": {
@@ -3015,6 +3080,66 @@
         "min": 2000
       },
       "body_sha256": "940c8e864f455ea6215800c0655a7b6581ad0ace210f01a25e865c36a8279146",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "116": {
+      "actual": 2027,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "66abad0465c91edc5c909a30499aa9bd56935c9f52abf069c78d222f24411c25",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "117": {
+      "actual": 2104,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "397cfe441335e4ee666f2b8676ffae51d80daf597f2f64276f41c52f2a093ae1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "118": {
+      "actual": 2095,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "6fe65bd735df36ff5c131eb35b24911c882474e105c86f22bc86989124801c85",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "119": {
+      "actual": 2028,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a5cf8611123a68ccc7f31d12b1fac79e2c8febe2db26bd7ef301e9d85f8c33f8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "120": {
+      "actual": 2042,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "00853f939cdf4332dc9da28df23ac33fa639c4fc84e1f603a784f5af9d881dde",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
