@@ -51,7 +51,7 @@
         "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山",
+      "location": "五百五十章节点盘点收束——五城入网、一城供货、学校猎队价牌季报审计逐项更新入册；",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山传来锁链环扣松动的回响；主角只登记、只探路，克制硬救冲动，听证名单定稿。"
+      "state": "五百五十章节点盘点收束——五城入网、一城供货、学校猎队价牌季报审计逐项更新入册；陈述人队伍登山抵议事殿，雅典娜同行站在陈述人一侧，赫拉目光复杂克制；殿门开启，明面摊牌临近，强钩接第551章听证正式开场。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "名单末尾，主角添上自己的名字，陈述人头一个。"
+      "宙斯声音传出，听证开始，接第551章。"
     ],
     "position": {
-      "scene": "听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山",
+      "scene": "五百五十章节点盘点收束——五城入网、一城供货、学校猎队价牌季报审计逐项更新入册；",
       "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 543,
-        "summary": "第543章《季报上山》审计季报编制送山上——出货、雇工、工钱、利润、第六城供货契约与互供调度逐项入册，常驻审计签字封匣，赫尔墨斯携报上山；工坊内部为听证提前一月做准备，账目自查先行。"
+        "chapter": 548,
+        "summary": "第548章《过渡期将满》过渡期将满，市面出现抢购与观望，工坊以价牌不变、库存公示、契约照常稳住人心；五城分厂与第六城供货点同步贴出告示，听证前夜的准备逐项落定。"
       },
       {
-        "chapter": 544,
-        "summary": "第544章《山上评估》季报在奥林匹斯议事殿宣读，宙斯一方评估工业网——雇工规模、五城互供、第六城供货变通、英雄装备登记逐项摆上台面；赫拉言辞克制而分量重，雅典娜以条文与事实说话；宙斯定下听证基调，明面摊牌临近。"
+        "chapter": 549,
+        "summary": "第549章《听证前夜》听证前夜山上议程传来——危险材料清单、英雄装备总册、第六城契约审查三项摆明；雅典娜夜来对条文，行会、神殿、贵族表态文书先后送到，博弈在明处展开；陈述人队伍整装。"
       },
       {
-        "chapter": 545,
-        "summary": "第545章《锁链回应》听证准备间隙，夜里锁链方向敲击再起，节奏比以往更清晰、更完整，傀儡核心回应后远山传来锁链环扣松动的回响；主角只登记、只探路，克制硬救冲动，听证名单定稿。"
+        "chapter": 550,
+        "summary": "第550章《五百五十》五百五十章节点盘点收束——五城入网、一城供货、学校猎队价牌季报审计逐项更新入册；陈述人队伍登山抵议事殿，雅典娜同行站在陈述人一侧，赫拉目光复杂克制；殿门开启，明面摊牌临近，强钩接第551章听证正式开场。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 545,
+  "last_committed_chapter": 550,
   "schema_version": 4,
-  "state_revision": 549,
+  "state_revision": 554,
   "timeline": {
     "E401": {
       "characters": [
@@ -2021,6 +2021,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业因果收网",
       "updated_chapter": 545
+    },
+    "E546": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 546,
+      "id": "E546",
+      "objective_fact": "第546章《同行视察》雅典娜同行视察工匠学校与猎队抚恤册，亲眼看凡人工匠改命——首届毕业生当教习、猎队家属靠抚恤册立住、第六城学徒入学；她立场明显松动，主动提出听证时同行上山，只到非他不可的同行，不落点。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 546,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 546
+    },
+    "E547": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 547,
+      "id": "E547",
+      "objective_fact": "第547章《站在这一侧》视察下半场看产线、库房与封存库，神殿祭司当面质疑工业网侵夺祭器生意与神殿体面，雅典娜以条文与价牌事实回应，公开站到陈述人这一侧；行会与贵族闻风调整姿态。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 547,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 547
+    },
+    "E548": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 548,
+      "id": "E548",
+      "objective_fact": "第548章《过渡期将满》过渡期将满，市面出现抢购与观望，工坊以价牌不变、库存公示、契约照常稳住人心；五城分厂与第六城供货点同步贴出告示，听证前夜的准备逐项落定。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 548,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 548
+    },
+    "E549": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 549,
+      "id": "E549",
+      "objective_fact": "第549章《听证前夜》听证前夜山上议程传来——危险材料清单、英雄装备总册、第六城契约审查三项摆明；雅典娜夜来对条文，行会、神殿、贵族表态文书先后送到，博弈在明处展开；陈述人队伍整装。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 549,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 549
+    },
+    "E550": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 550,
+      "id": "E550",
+      "objective_fact": "第550章《五百五十》五百五十章节点盘点收束——五城入网、一城供货、学校猎队价牌季报审计逐项更新入册；陈述人队伍登山抵议事殿，雅典娜同行站在陈述人一侧，赫拉目光复杂克制；殿门开启，明面摊牌临近，强钩接第551章听证正式开场。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 550,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 550
     }
   },
   "wordcount_records": {
@@ -3179,6 +3244,46 @@
     "545": {
       "actual": 2055,
       "body_sha256": "7a845828de0da14b72a6a608362b91c3cde5dcb33ebb162720b2a9049b27f7f0",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "546": {
+      "actual": 2081,
+      "body_sha256": "59b1a33142c85b1283f83e2d2758dca909f0d702a4f4a7d2cdb1aabfbb37e896",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "547": {
+      "actual": 2014,
+      "body_sha256": "58e46d2897c4c4696b6a1ae3fff1643dff5b01d82675ea059ebd1257860593b7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "548": {
+      "actual": 2016,
+      "body_sha256": "5361035774401d73b979736271edd5eb63bbb9b5a728cad29b01af6ba1aa7c9f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "549": {
+      "actual": 2015,
+      "body_sha256": "9e846339b6463c910dbc97d85654182571ab01217ff60946cb8471d95cd60b2c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "550": {
+      "actual": 2005,
+      "body_sha256": "05de8c48b26158dfd9fee9fd32b7bff857231773eb417ba8285453563dc1463c",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
