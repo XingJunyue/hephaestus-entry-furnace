@@ -62,7 +62,7 @@
         "达蒙军团对账人",
         "克洛伊爱神殿经手人"
       ],
-      "state": "证据第十九格，夜宴见证窗口标上网图"
+      "state": "见证人五席跨方锁定，三方就位"
     }
   },
   "context": {
@@ -79,7 +79,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "第261章接续"
+      "第266章接续"
     ],
     "position": {
       "scene": "奥林匹斯分院与工坊",
@@ -89,16 +89,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 258,
-        "summary": "雅典娜查图指出见证缺口，付代价补齐"
+        "chapter": 263,
+        "summary": "阿佛洛狄忒摊开算盘，照自己的账走"
       },
       {
-        "chapter": 259,
-        "summary": "阿瑞斯校场立战力，傀儡拦阻数据落册"
+        "chapter": 264,
+        "summary": "安防四路联动演练，误报认赔改阈值"
       },
       {
-        "chapter": 260,
-        "summary": "证据第十九格，夜宴见证窗口标上网图"
+        "chapter": 265,
+        "summary": "见证人五席跨方锁定，三方就位"
       }
     ]
   },
@@ -132,9 +132,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 260,
+  "last_committed_chapter": 265,
   "schema_version": 4,
-  "state_revision": 262,
+  "state_revision": 267,
   "timeline": {
     "E001": {
       "characters": [
@@ -3519,6 +3519,71 @@
       "reveal_status": "部分揭示",
       "story_time": "金网布网深化",
       "updated_chapter": 260
+    },
+    "E261": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 261,
+      "id": "E261",
+      "objective_fact": "退路文书终版三方封存，双向对等落明",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 261,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 261
+    },
+    "E262": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 262,
+      "id": "E262",
+      "objective_fact": "私产逐件点验，克洛伊双签留痕",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 262,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 262
+    },
+    "E263": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 263,
+      "id": "E263",
+      "objective_fact": "阿佛洛狄忒摊开算盘，照自己的账走",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 263,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 263
+    },
+    "E264": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 264,
+      "id": "E264",
+      "objective_fact": "安防四路联动演练，误报认赔改阈值",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 264,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 264
+    },
+    "E265": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 265,
+      "id": "E265",
+      "objective_fact": "见证人五席跨方锁定，三方就位",
+      "reader_knowledge": "读者跟进金网局推进",
+      "reveal_chapter": 265,
+      "reveal_status": "部分揭示",
+      "story_time": "金网布网深化",
+      "updated_chapter": 265
     }
   },
   "wordcount_records": {
@@ -6637,6 +6702,66 @@
         "min": 2000
       },
       "body_sha256": "f9af222968e3240c329be2d832cc1dae6bd410cfd3af9ebde59ecf267bb7b3ca",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "261": {
+      "actual": 2269,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d05b5abedd5e1237149a3c02a79a14818b235b4363fbb49c87fe4be58d532000",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "262": {
+      "actual": 2117,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "7b0362c32b94b4d82a1f2a8bd662630b7a99c5e78272ade30dca83b53299d166",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "263": {
+      "actual": 2174,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "65aa48d5aa119a6242d5531f74454d93b6ed52c5e3593f2a9ebe3588b1b3ab15",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "264": {
+      "actual": 2022,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "9d5f384b447ba7bdd9fcfcaab433b6447af3eb071675b6073d3e5de8c613cd77",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "265": {
+      "actual": 2017,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a28c97f86b0332994bc64884a3ecf112d13e756792b750d8678cd932ba07c8a6",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
