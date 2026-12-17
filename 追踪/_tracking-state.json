@@ -51,7 +51,7 @@
         "禁令条文与过渡期托管细则",
         "前世记忆持续衰减"
       ],
-      "location": "母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟",
+      "location": "压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、",
       "open_threads": [
         "熔炉来历",
         "普罗米修斯锁链",
@@ -63,7 +63,7 @@
         "忒提斯恩情账第一页",
         "赫拉母子冷账"
       ],
-      "state": "母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟滞过上限急报。"
+      "state": "压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、冷铁边角料记恩情栏；锁链敲击回应。"
     }
   },
   "context": {
@@ -80,26 +80,26 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "核心三号迟滞六息停用，接第526章。"
+      "锁链三下敲击与傀儡回应、山脊金属回响，接第531章。"
     ],
     "position": {
-      "scene": "母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟",
+      "scene": "压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、",
       "story_time": "第三卷神代工业因果收网",
       "volume": "第一卷 坠海之火",
       "volume_start_chapter": 1
     },
     "recent_chapters": [
       {
-        "chapter": 523,
-        "summary": "第523章《海账》裂纹定性为冷却太急；与欧律诺墨谈海底渠道报备、船期窗口、料目大类、海族工匠抚恤入册；巡查提前三日信到。"
+        "chapter": 528,
+        "summary": "第528章《躁动》托管首轮巡查实测过关（压制与海底渠道）；夜里电激残念躁动实测，定拆解时核心远离、停产半日。"
       },
       {
-        "chapter": 524,
-        "summary": "第524章《封胚》巡查提前仍先开炉：胸甲背甲两块胚成形、温砂慢冷却、三把钥匙封匣留海底，匣面只刻日期料目与未交付。"
+        "chapter": 529,
+        "summary": "第529章《拆解》风暴鳗脊骨拆解守熔炉四条：触碰拆解、槽位相克、神火消耗、残念污染；半行带电词条入槽不跳档，护具升级供猎队。"
       },
       {
-        "chapter": 525,
-        "summary": "第525章《灯下》母子晚饭与珊瑚林散步，忒提斯谈赫拉探价牌、旧账新账各算；赠海螺记恩情栏；回岸得迟滞过上限急报。"
+        "chapter": 530,
+        "summary": "第530章《入账》压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、冷铁边角料记恩情栏；锁链敲击回应。"
       }
     ]
   },
@@ -133,9 +133,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 525,
+  "last_committed_chapter": 530,
   "schema_version": 4,
-  "state_revision": 529,
+  "state_revision": 534,
   "timeline": {
     "E401": {
       "characters": [
@@ -1761,6 +1761,71 @@
       "reveal_status": "部分揭示",
       "story_time": "第三卷神代工业因果收网",
       "updated_chapter": 525
+    },
+    "E526": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 526,
+      "id": "E526",
+      "objective_fact": "第526章《迟滞》回工坊治理迟滞：查载重与清晨规律，空载热身、载重分档、巡逻双组错开，成本单列备巡查；猎队风暴鳗脊骨夜到。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 526,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 526
+    },
+    "E527": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 527,
+      "id": "E527",
+      "objective_fact": "第527章《轮值》核心轮换表：六核三班、上岗休整各四时辰、交接签字、看守夜班加钱；雅典娜定明早巡查同行。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 527,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 527
+    },
+    "E528": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 528,
+      "id": "E528",
+      "objective_fact": "第528章《躁动》托管首轮巡查实测过关（压制与海底渠道）；夜里电激残念躁动实测，定拆解时核心远离、停产半日。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 528,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 528
+    },
+    "E529": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 529,
+      "id": "E529",
+      "objective_fact": "第529章《拆解》风暴鳗脊骨拆解守熔炉四条：触碰拆解、槽位相克、神火消耗、残念污染；半行带电词条入槽不跳档，护具升级供猎队。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 529,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 529
+    },
+    "E530": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 530,
+      "id": "E530",
+      "objective_fact": "第530章《入账》压制与拆解成本入总账贴墙，托管照旧回话；海底料船提前到，忒提斯亲笔信报胚料性稳、冷铁边角料记恩情栏；锁链敲击回应。",
+      "reader_knowledge": "读者跟进禁令博弈、工业网、锁链、英雄与污染压制局面",
+      "reveal_chapter": 530,
+      "reveal_status": "部分揭示",
+      "story_time": "第三卷神代工业因果收网",
+      "updated_chapter": 530
     }
   },
   "wordcount_records": {
@@ -2759,6 +2824,46 @@
     "525": {
       "actual": 2122,
       "body_sha256": "8878b3d751723cee17826693524ebdd15b3dbe58811bd095e2cd0ec9cb9d9ed2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "526": {
+      "actual": 2022,
+      "body_sha256": "906f64561bec6eb37fb8e732734e313a6bcd11bdac96166c823dde091ed222c4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "527": {
+      "actual": 2136,
+      "body_sha256": "b85a100afda665a7b8919866a7b8d04c1acc8fc937d3a059cbb4f4e9997c9cb7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "528": {
+      "actual": 2193,
+      "body_sha256": "07e76e827c512b085173f08542ab903e8ec93b49f812d876e98ec0b139266db8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "529": {
+      "actual": 2150,
+      "body_sha256": "e8268de855c1f4592dacc6c598358922b518b4c7329ac3620ec12b8945624771",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "530": {
+      "actual": 2142,
+      "body_sha256": "77d1b4be546cd5834e4c7337838c68e487d6527908ff83de3456b0797da78142",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
