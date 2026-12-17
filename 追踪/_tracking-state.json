@@ -57,7 +57,7 @@
       "relationships": [
         "学徒分组"
       ],
-      "state": "公开契约码头落印双印并排，预付款金料验货裂纹宝石记附件顺延工期，金料天后印记残片显形，工期四十三日倒"
+      "state": "三机关联动闭环试运行通过解扣只认其手，山上定交付验收日天后亲坐，工期剩二十四日"
     }
   },
   "context": {
@@ -74,7 +74,7 @@
       "雅典娜单女主慢热同盟"
     ],
     "next_chapter_commitments": [
-      "开工打造宝座，机关位反用，接第56章金椅局"
+      "抛光终核交付排练验收临近，接第61章成型交付"
     ],
     "position": {
       "scene": "利姆诺斯工坊",
@@ -84,16 +84,16 @@
     },
     "recent_chapters": [
       {
-        "chapter": 53,
-        "summary": "伊里斯登岛逐项挑价被牌价先例堵回，问罪条款当众念出风险费站住，赴山量尺改为公开量尺方案带回山上"
+        "chapter": 58,
+        "summary": "自锁锁扣排齿试扣越挣越紧，总簧藏椅背夹层，采购使突击巡查被明账堵回"
       },
       {
-        "chapter": 54,
-        "summary": "山上删改公开条款被先例顶回，雅典娜批注挑验收漏洞认账补严，保证金押上，公开契约文本与三方见证人定稿"
+        "chapter": 59,
+        "summary": "椅背合框宝座雏形立起，换料宝石嵌完压石合格，责任对等附件闭环"
       },
       {
-        "chapter": 55,
-        "summary": "公开契约码头落印双印并排，预付款金料验货裂纹宝石记附件顺延工期，金料天后印记残片显形，工期四十三日倒计时"
+        "chapter": 60,
+        "summary": "三机关联动闭环试运行通过解扣只认其手，山上定交付验收日天后亲坐，工期剩二十四日"
       }
     ]
   },
@@ -127,9 +127,9 @@
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 55,
+  "last_committed_chapter": 60,
   "schema_version": 4,
-  "state_revision": 56,
+  "state_revision": 61,
   "timeline": {
     "E001": {
       "characters": [
@@ -849,6 +849,71 @@
       "reveal_status": "部分揭示",
       "story_time": "登岛一月余",
       "updated_chapter": 55
+    },
+    "E056": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 56,
+      "id": "E056",
+      "objective_fact": "开工分金隔离图纸避印记，机关内芯走自备秘银，座框脱模成型，工期剩四十日",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 56,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 56
+    },
+    "E057": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 57,
+      "id": "E057",
+      "objective_fact": "导能纹路表层照规格底层分流灌锁扣，雅典娜观摩挑弯加测温度，同行试探推进",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 57,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 57
+    },
+    "E058": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 58,
+      "id": "E058",
+      "objective_fact": "自锁锁扣排齿试扣越挣越紧，总簧藏椅背夹层，采购使突击巡查被明账堵回",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 58,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 58
+    },
+    "E059": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 59,
+      "id": "E059",
+      "objective_fact": "椅背合框宝座雏形立起，换料宝石嵌完压石合格，责任对等附件闭环",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 59,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 59
+    },
+    "E060": {
+      "characters": [
+        "赫菲斯托斯"
+      ],
+      "first_recorded_chapter": 60,
+      "id": "E060",
+      "objective_fact": "三机关联动闭环试运行通过解扣只认其手，山上定交付验收日天后亲坐，工期剩二十四日",
+      "reader_knowledge": "读者跟进工坊局面",
+      "reveal_chapter": 60,
+      "reveal_status": "部分揭示",
+      "story_time": "登岛一月余",
+      "updated_chapter": 60
     }
   },
   "wordcount_records": {
@@ -1507,6 +1572,66 @@
         "min": 2000
       },
       "body_sha256": "01c65954f0c6342d7efe00c882c7730dc290335888bfb80e690782a8b7245357",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "56": {
+      "actual": 2115,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "db56d8e2a9d84e69a13e9885cbfb5390336be2512de8da051d94e034bc5dd5ee",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "57": {
+      "actual": 2268,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "66bedf6623f2e47a71916469d4234d1275f71d5df6ebf50e2933f03bf736f133",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "58": {
+      "actual": 2021,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "a72794d803c394b945d7b22b1db08e6f25f7d84b3744987c67fc939bfab10ebd",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "59": {
+      "actual": 2024,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "d3f654d695235f72826b0517c3adbda0ba7e3bc5d596bfa1217b2d8c5ef6183d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "60": {
+      "actual": 2007,
+      "author_range": {
+        "max": 2500,
+        "min": 2000
+      },
+      "body_sha256": "e4a5204eb28196c460440f9b873c0b8bff7f1c2698340540ee3385845a5e8544",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
